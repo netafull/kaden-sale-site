@@ -3471,12 +3471,12 @@
     },
     "B0GXXPFGKH": {
      "last_seen": "2026-11-29",
-     "pct": 4,
+     "pct": 3,
      "points_pct": 0
     },
     "B0GXXT392W": {
      "last_seen": "2026-11-29",
-     "pct": 4,
+     "pct": 3,
      "points_pct": 0
     },
     "B0GXXT3J7Q": {
@@ -4443,8 +4443,8 @@
     },
     "B0HJBL7HVL": {
      "last_seen": "2026-11-29",
-     "pct": 15,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     }
    },
    "no_variations": false,

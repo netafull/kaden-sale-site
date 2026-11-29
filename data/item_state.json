@@ -229,16 +229,6 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0HJBL7HVL": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T23:14:40+09:00",
-    "last_seen": "2026-11-29",
-    "title": "Apple Watch Series 12（GPSモデル） | 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 61000
-  },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -2161,6 +2151,16 @@
     "genre": "モニター・ディスプレイ",
     "price": 42980
   },
+  "B0DNKC8HXP": {
+    "first_seen": "2026-08-02",
+    "first_seen_at": "2026-08-02T11:33:18+09:00",
+    "last_seen": "2026-11-29",
+    "title": "INNOCN ゲーミングモニター 24.5インチ 200Hz IPS 1ms(GTG) フルHD 非光沢 フレームレス PS5/Xbox対応 Adaptive-Sync VESA100×100 HDMI2.0/DP1.4接続 25G2G",
+    "percent_off": 24,
+    "brand": "INNOCN",
+    "genre": "モニター・ディスプレイ",
+    "price": 12943
+  },
   "B0F9WJLW45": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T09:15:07+09:00",
@@ -2622,16 +2622,6 @@
     "brand": "XREAL",
     "genre": "XR・ARグラス",
     "price": 57780
-  },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-11-29",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
   },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
@@ -3628,6 +3618,26 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0HJBL7HVL": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T23:14:40+09:00",
+    "last_seen": "2026-11-29",
+    "title": "Apple Watch Series 12（GPSモデル） | 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 61000
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-11-29",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
+  },
   "B0CJY37RT3": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T19:13:33+09:00",
@@ -3647,16 +3657,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 5425
-  },
-  "B0DNKC8HXP": {
-    "first_seen": "2026-08-02",
-    "first_seen_at": "2026-08-02T11:33:18+09:00",
-    "last_seen": "2026-11-29",
-    "title": "INNOCN ゲーミングモニター 24.5インチ 200Hz IPS 1ms(GTG) フルHD 非光沢 フレームレス PS5/Xbox対応 Adaptive-Sync VESA100×100 HDMI2.0/DP1.4接続 25G2G",
-    "percent_off": 24,
-    "brand": "INNOCN",
-    "genre": "モニター・ディスプレイ",
-    "price": 12943
   },
   "B0HJB2SJHN": {
     "first_seen": "2026-11-20",
