@@ -674,7 +674,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 16 (128 GB) - ブラック SIMフリー 5",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0DGJ3R51V": {
      "last_seen": "2026-11-16",
@@ -770,7 +770,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPad mini(A17 Pro):Apple Intellige",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0DK434GZL": {
      "last_seen": "2026-11-29",
@@ -873,7 +873,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "iPad(A16と第10世代)用Magic Keyboard Folio - 日",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0BJN7ZJF6": {
      "last_seen": "2026-11-29",
@@ -889,7 +889,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Pro（M5）用Magic Keyboard -",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0D3J6Y26W": {
      "last_seen": "2026-11-29",
@@ -913,8 +913,8 @@
     },
     "B0D3J7HJYN": {
      "last_seen": "2026-11-29",
-     "pct": null,
-     "points_pct": null
+     "pct": 9,
+     "points_pct": 1
     },
     "B0D3J7KJSD": {
      "last_seen": "2026-11-29",
@@ -1071,7 +1071,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 11 インチ iPad (A16): 11 インチモデル、Liqui",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0DZ7VR1V5": {
      "last_seen": "2026-11-29",
@@ -1094,7 +1094,7 @@
      "points_pct": 1
     },
     "B0DZ7ZTQ1L": {
-     "last_seen": "2026-11-27",
+     "last_seen": "2026-11-29",
      "pct": 0,
      "points_pct": 1
     },
@@ -1194,7 +1194,7 @@
      "points_pct": 0
     },
     "B0F4WLMQZP": {
-     "last_seen": "2026-11-27",
+     "last_seen": "2026-11-29",
      "pct": 0,
      "points_pct": 0
     },
@@ -1259,7 +1259,7 @@
      "points_pct": 0
     },
     "B0GXXLX6N4": {
-     "last_seen": "2026-11-27",
+     "last_seen": "2026-11-29",
      "pct": 2,
      "points_pct": 0
     },
@@ -1321,13 +1321,13 @@
    },
    "no_variations": false,
    "seed": "B0DZ7VR1V5",
-   "variation_count": 9
+   "variation_count": 12
   },
   "B0F5GPBW6S": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Pencil (USB-C): ピクセルレベルの精度。傾きを感知する",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0CL7Z6M4J": {
      "last_seen": "2026-11-29",
@@ -1378,7 +1378,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Magic Trackpad (USB-C) - ホワイト(Multi-Touc",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0DL6WXF1G": {
      "last_seen": "2026-11-29",
@@ -1539,7 +1539,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Series 11(GPSモデル)- 42mmローズゴー",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0FQFJ1XJN": {
      "last_seen": "2026-11-29",
@@ -1600,7 +1600,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0HJ9ZMG17": {
      "last_seen": "2026-11-29",
@@ -1625,13 +1625,13 @@
    },
    "no_variations": false,
    "seed": "B0HJ9ZMG17",
-   "variation_count": 3
+   "variation_count": 4
   },
   "B0FQHYFRBJ": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPSモデル）",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0FQFQ5BGS": {
      "last_seen": "2026-11-29",
@@ -1697,7 +1697,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - モダンバックル - （42mm）ケース用 ",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0FQFJFZ44": {
      "last_seen": "2026-11-29",
@@ -1813,7 +1813,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツバンド - （40mm）ケース用 ",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0FQFM1QKM": {
      "last_seen": "2026-11-29",
@@ -2265,7 +2265,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツループ - （46mm）ケース用 ",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0FQFJY7M5": {
      "last_seen": "2026-11-29",
@@ -2622,7 +2622,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバ",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0FWD9841J": {
      "last_seen": "2026-11-29",
@@ -2669,6 +2669,11 @@
      "pct": 0,
      "points_pct": 1
     },
+    "B0FWDMFHXG": {
+     "last_seen": "2026-11-29",
+     "pct": 0,
+     "points_pct": 1
+    },
     "B0FWDQR9JF": {
      "last_seen": "2026-11-26",
      "pct": 0,
@@ -2697,6 +2702,11 @@
     "B0FX3ZS9G2": {
      "last_seen": "2026-11-29",
      "pct": 1,
+     "points_pct": 0
+    },
+    "B0FX43NK7T": {
+     "last_seen": "2026-11-29",
+     "pct": 33,
      "points_pct": 0
     },
     "B0FX43Q2CW": {
@@ -2764,6 +2774,11 @@
      "pct": 1,
      "points_pct": 0
     },
+    "B0GXXQQ2L4": {
+     "last_seen": "2026-11-29",
+     "pct": 0,
+     "points_pct": 0
+    },
     "B0GXXTDCQ3": {
      "last_seen": "2026-11-29",
      "pct": 3,
@@ -2792,7 +2807,7 @@
    },
    "no_variations": false,
    "seed": "B0FX46NSHB",
-   "variation_count": 18
+   "variation_count": 21
   },
   "B0FWJR4K4Q": {
    "aliases": {
@@ -2939,7 +2954,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0GQW2939K": {
      "last_seen": "2026-11-29",
@@ -3349,7 +3364,7 @@
    },
    "no_variations": false,
    "seed": "B0GQWWWH1T",
-   "variation_count": 72
+   "variation_count": 69
   },
   "B0GQZ3GLB6": {
    "aliases": {
@@ -3357,7 +3372,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0GQW7QF6T": {
      "last_seen": "2026-11-27",
@@ -3436,12 +3451,12 @@
     },
     "B0GRTSQ5TR": {
      "last_seen": "2026-11-29",
-     "pct": 1,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GRTSV89Q": {
      "last_seen": "2026-11-29",
-     "pct": 1,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GRTWGZLS": {
@@ -3512,7 +3527,7 @@
    },
    "no_variations": false,
    "seed": "B0GQWS3S1F",
-   "variation_count": 24
+   "variation_count": 21
   },
   "B0GR526ZC3": {
    "aliases": {
@@ -3626,7 +3641,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-11-29",
@@ -4262,8 +4277,8 @@
     },
     "B0HJB6PK4C": {
      "last_seen": "2026-11-29",
-     "pct": 0,
-     "points_pct": 4
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB7NN4W": {
      "last_seen": "2026-11-29",
@@ -4609,7 +4624,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro Max (2 TB) - バーガンディ",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0HJ9ZYXPV": {
      "last_seen": "2026-11-17",
@@ -4660,7 +4675,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレス",
-   "last_sweep_at": "2026-11-29T14:07:15+09:00",
+   "last_sweep_at": "2026-11-29T21:07:19+09:00",
    "members": {
     "B0DGJ63QY8": {
      "last_seen": "2026-11-29",
