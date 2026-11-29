@@ -1203,16 +1203,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 22000
   },
-  "B0F4VK1ZJN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-11-29",
-    "title": "【Amazon.co.jp限定】 Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大30W PD高速充電対応 PPS対応 iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 メーカー保証2年 ブルー BPB024fqBL-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 69,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 1612
-  },
   "B0FLQ2HL2S": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -1222,6 +1212,16 @@
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
     "price": 1540
+  },
+  "B0F4VK5HY6": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-11-29",
+    "title": "【Amazon.co.jp限定】 Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応 iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 メーカー保証2年 ブラック BPB024fqBK-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 56,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 2276
   },
   "B0FB9JHXTX": {
     "first_seen": "2026-11-10",
@@ -1464,16 +1464,6 @@
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
     "price": 4041
-  },
-  "B0F4VL7XFR": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
-    "last_seen": "2026-11-29",
-    "title": "【アマゾン限定】Belkin モバイルバッテリー 3C認証 軽量 10000mAh 20W USB-Cケーブル内蔵 2台同時充電 ブラック | BoostCharge ccc認証 モバイルバッテリー PD対応 PPS対応 iPhone18，17〜12対応 Android対応 PSE認証 機内持込可能 コンパクト アウトドア 災害対策 2年保証 2500ドルのCEW補償",
-    "percent_off": 18,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 2317
   },
   "B0FTZ63967": {
     "first_seen": "2026-11-21",
@@ -3315,6 +3305,16 @@
       }
     ]
   },
+  "B08TGDD1R4": {
+    "first_seen": "2026-11-22",
+    "first_seen_at": "2026-11-22T20:13:11+09:00",
+    "last_seen": "2026-11-29",
+    "title": "エレコム ワイヤレスキーボード TK-FDM110TKBK 薄型 メンブレン式 抗菌 テンキー付 ブラック",
+    "percent_off": 20,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1600
+  },
   "B0DPF33WVV": {
     "first_seen": "2026-09-17",
     "first_seen_at": "2026-09-17T00:14:58+09:00",
@@ -3535,6 +3535,36 @@
     "genre": "キーボード・マウス",
     "price": 3050
   },
+  "B08CRN2P44": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-11-29",
+    "title": "バッファロー キーボード ワイヤレス BSKBW125BK | 高耐久 電池長持ち リモート テレワーク 疲れにくいデザイン 簡単接続 安心サポート",
+    "percent_off": 15,
+    "brand": "バッファロー",
+    "genre": "キーボード・マウス",
+    "price": 1410
+  },
+  "B07NDM4CQZ": {
+    "first_seen": "2026-10-08",
+    "first_seen_at": "2026-10-08T22:14:47+09:00",
+    "last_seen": "2026-11-29",
+    "title": "エレコム USB キーボード ワイヤレス (レシーバー付属) メンブレン コンパクトキーボード ブラック TK-FDM105TXBK",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1600
+  },
+  "B0DJLR71PB": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-11-29",
+    "title": "バッファロー キーボード ワイヤレス ミニ 薄型 持ち運び USB レシーバー付属 日本語 ブラック BSKBW355BK",
+    "percent_off": 15,
+    "brand": "バッファロー",
+    "genre": "キーボード・マウス",
+    "price": 1850
+  },
   "B0HJCLWQJN": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3638,55 +3668,25 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
-  "B0F4VK5HY6": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-11-29",
-    "title": "【Amazon.co.jp限定】 Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応 iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 メーカー保証2年 ブラック BPB024fqBK-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 56,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 2276
-  },
-  "B08TGDD1R4": {
-    "first_seen": "2026-11-22",
-    "first_seen_at": "2026-11-22T20:13:11+09:00",
-    "last_seen": "2026-11-29",
-    "title": "エレコム ワイヤレスキーボード TK-FDM110TKBK 薄型 メンブレン式 抗菌 テンキー付 ブラック",
-    "percent_off": 20,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1600
-  },
-  "B08CRN2P44": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-11-29",
-    "title": "バッファロー キーボード ワイヤレス BSKBW125BK | 高耐久 電池長持ち リモート テレワーク 疲れにくいデザイン 簡単接続 安心サポート",
-    "percent_off": 15,
-    "brand": "バッファロー",
-    "genre": "キーボード・マウス",
-    "price": 1410
-  },
-  "B07NDM4CQZ": {
-    "first_seen": "2026-10-08",
-    "first_seen_at": "2026-10-08T22:14:47+09:00",
-    "last_seen": "2026-11-29",
-    "title": "エレコム USB キーボード ワイヤレス (レシーバー付属) メンブレン コンパクトキーボード ブラック TK-FDM105TXBK",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1600
-  },
-  "B0DJLR71PB": {
+  "B0F4VK1ZJN": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-11-29",
-    "title": "バッファロー キーボード ワイヤレス ミニ 薄型 持ち運び USB レシーバー付属 日本語 ブラック BSKBW355BK",
-    "percent_off": 15,
-    "brand": "バッファロー",
-    "genre": "キーボード・マウス",
-    "price": 1850
+    "title": "【Amazon.co.jp限定】 Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大30W PD高速充電対応 PPS対応 iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 メーカー保証2年 ブルー BPB024fqBL-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 69,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 1612
+  },
+  "B0F4VL7XFR": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
+    "last_seen": "2026-11-29",
+    "title": "【アマゾン限定】Belkin モバイルバッテリー 3C認証 軽量 10000mAh 20W USB-Cケーブル内蔵 2台同時充電 ブラック | BoostCharge ccc認証 モバイルバッテリー PD対応 PPS対応 iPhone18，17〜12対応 Android対応 PSE認証 機内持込可能 コンパクト アウトドア 災害対策 2年保証 2500ドルのCEW補償",
+    "percent_off": 18,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 2317
   },
   "B0GMWW1GFR": {
     "first_seen": "2026-11-09",
