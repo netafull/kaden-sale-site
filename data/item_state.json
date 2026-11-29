@@ -19,16 +19,6 @@
     "genre": "Apple製品",
     "price": 107879
   },
-  "B0FQFQ2PH4": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Apple Watch Series 11(GPSモデル)- 42mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 55354
-  },
   "B0FQG1QPLW": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -1547,15 +1537,26 @@
     "genre": "モバイルバッテリー",
     "price": 6980
   },
-  "B0GMWW1GFR": {
-    "first_seen": "2026-11-09",
-    "first_seen_at": "2026-11-09T22:14:55+09:00",
+  "B0GMWT4SML": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T01:13:21+09:00",
     "last_seen": "2026-11-30",
-    "title": "CIO 半固体 モバイルバッテリー ワイヤレス充電 5000mAh SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K(シルバー) | iPhone18 Pro対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
+    "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
     "percent_off": 18,
     "brand": "CIO",
     "genre": "モバイルバッテリー",
-    "price": 5980
+    "price": 5980,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-07",
+        "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
   },
   "B0H389Q5ZB": {
     "first_seen": "2026-11-28",
@@ -2735,16 +2736,6 @@
     "genre": "XR・ARグラス",
     "price": 57780
   },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-11-30",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
-  },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3749,6 +3740,36 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0FQFQ2PH4": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-11-30",
+    "title": "Apple Watch Series 11(GPSモデル)- 42mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 55354
+  },
+  "B0GMWW1GFR": {
+    "first_seen": "2026-11-09",
+    "first_seen_at": "2026-11-09T22:14:55+09:00",
+    "last_seen": "2026-11-30",
+    "title": "CIO 半固体 モバイルバッテリー ワイヤレス充電 5000mAh SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K(シルバー) | iPhone18 Pro対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
+    "percent_off": 18,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 5980
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-11-30",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
   },
   "B09B2RLPLV": {
     "first_seen": "2026-11-27",
@@ -4808,27 +4829,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 3980
-  },
-  "B0GMWT4SML": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T01:13:21+09:00",
-    "last_seen": "2026-11-29",
-    "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
-    "percent_off": 18,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 5980,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-07",
-        "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 14
-      }
-    ]
   },
   "B0FHK6F5G1": {
     "first_seen": "2026-11-27",
