@@ -69,16 +69,6 @@
     "genre": "Apple製品",
     "price": 33800
   },
-  "B0FRZ35PL3": {
-    "first_seen": "2026-10-01",
-    "first_seen_at": "2026-10-01T23:14:55+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Apple Watch Ultra 3(GPS + Cellularモデル)- 49mmナチュラルチタニウムケースとライトブルーアルパインループ - S + 2年延長 AppleCare+ for Apple Watch Ultra 3",
-    "percent_off": 22,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 124678
-  },
   "B0DZ8D1KB4": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T23:13:36+09:00",
@@ -3658,6 +3648,16 @@
     "genre": "キーボード・マウス",
     "price": 18700
   },
+  "B0H33PTLSH": {
+    "first_seen": "2026-11-14",
+    "first_seen_at": "2026-11-14T21:14:56+09:00",
+    "last_seen": "2026-11-30",
+    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JGNNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ミント",
+    "percent_off": null,
+    "brand": "NINJA",
+    "genre": "エアフライヤー",
+    "price": 24750
+  },
   "B09HB4B15V": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -3720,6 +3720,16 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0FRZ35PL3": {
+    "first_seen": "2026-10-01",
+    "first_seen_at": "2026-10-01T23:14:55+09:00",
+    "last_seen": "2026-11-30",
+    "title": "Apple Watch Ultra 3(GPS + Cellularモデル)- 49mmナチュラルチタニウムケースとライトブルーアルパインループ - S + 2年延長 AppleCare+ for Apple Watch Ultra 3",
+    "percent_off": 22,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 124678
+  },
   "B0H3281V2P": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T07:13:41+09:00",
@@ -3729,16 +3739,6 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 4980
-  },
-  "B0H33PTLSH": {
-    "first_seen": "2026-11-14",
-    "first_seen_at": "2026-11-14T21:14:56+09:00",
-    "last_seen": "2026-11-30",
-    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JGNNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ミント",
-    "percent_off": null,
-    "brand": "NINJA",
-    "genre": "エアフライヤー",
-    "price": 24750
   },
   "B0GMWT4SML": {
     "first_seen": "2026-11-29",
