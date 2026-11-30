@@ -159,6 +159,16 @@
     "genre": "Apple製品",
     "price": 35400
   },
+  "B0DGJJJP4V": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T00:13:38+09:00",
+    "last_seen": "2026-12-01",
+    "title": "Apple iPhone 16 Plus (256 GB) - ティール SIMフリー 5G対応",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136900
+  },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -2225,6 +2235,16 @@
     "genre": "スマートホーム",
     "price": 21560
   },
+  "B0DT6S7NZ8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-01",
+    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 1個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | いつもの家電を手軽にスマート化。アプリで消費電力を見える化し、節電をサポート。外出先からの遠隔操作やタイマー・スケジュール設定で消し忘れ対策にも便利。Alexa・Google Homeの音声操作に対応。隣の差し込み口をふさぎにくいコンパクト設計。",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 1680
+  },
   "B0DSPXKDP8": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3239,6 +3259,16 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
+  "B07PFGDZD7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-01",
+    "title": "エレコム ワイヤレスキーボード マウスセット メンブレン 薄型 フルキーボード ブラック TK-FDM110MBK",
+    "percent_off": 17,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2079
+  },
   "B07JB6Q58L": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3772,16 +3802,6 @@
     "genre": "スマートホーム",
     "price": 4784
   },
-  "B0DT6S7NZ8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-11-30",
-    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 1個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | いつもの家電を手軽にスマート化。アプリで消費電力を見える化し、節電をサポート。外出先からの遠隔操作やタイマー・スケジュール設定で消し忘れ対策にも便利。Alexa・Google Homeの音声操作に対応。隣の差し込み口をふさぎにくいコンパクト設計。",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 1680
-  },
   "B0GZ2G6JQZ": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T23:13:13+09:00",
@@ -4079,16 +4099,6 @@
     "first_seen_at": "2026-11-30T00:13:38+09:00",
     "last_seen": "2026-11-30",
     "title": "Apple iPhone 16 Plus (256 GB) - ウルトラマリン SIMフリー 5G対応",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 136900
-  },
-  "B0DGJJJP4V": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T00:13:38+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Apple iPhone 16 Plus (256 GB) - ティール SIMフリー 5G対応",
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -4478,16 +4488,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 5980
-  },
-  "B07PFGDZD7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-11-30",
-    "title": "エレコム ワイヤレスキーボード マウスセット メンブレン 薄型 フルキーボード ブラック TK-FDM110MBK",
-    "percent_off": 17,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2079
   },
   "B0B1KKRLTG": {
     "first_seen": "2026-11-27",
