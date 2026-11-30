@@ -9,26 +9,6 @@
     "genre": "Apple製品",
     "price": 18000
   },
-  "B0FQGHYWRH": {
-    "first_seen": "2026-10-01",
-    "first_seen_at": "2026-10-01T23:14:55+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Apple Watch Ultra 3(GPS + Cellularモデル)- 49mmナチュラルチタニウムケースとライトブルーアルパインループ - S",
-    "percent_off": 24,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 107879
-  },
-  "B0FQG1QPLW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 145900
-  },
   "B0FQFLWSWZ": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:13:46+09:00",
@@ -48,6 +28,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 172900
+  },
+  "B0FQG1QPLW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-11-30",
+    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 145900
   },
   "B0FQGTZLWX": {
     "first_seen": "2026-11-27",
@@ -229,11 +219,11 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0DGJ66S66": {
+  "B0DGJJJP4V": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T00:13:38+09:00",
     "last_seen": "2026-11-30",
-    "title": "Apple iPhone 16 Plus (256 GB) - ホワイト SIMフリー 5G対応",
+    "title": "Apple iPhone 16 Plus (256 GB) - ティール SIMフリー 5G対応",
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -259,21 +249,21 @@
     "genre": "Apple製品",
     "price": 136900
   },
-  "B0DGJ7GVSJ": {
+  "B0DGJ66S66": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T00:13:38+09:00",
     "last_seen": "2026-11-30",
-    "title": "Apple iPhone 16 Plus (256 GB) - ピンク SIMフリー 5G対応",
+    "title": "Apple iPhone 16 Plus (256 GB) - ホワイト SIMフリー 5G対応",
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 136900
   },
-  "B0DGJJJP4V": {
+  "B0DGJ7GVSJ": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T00:13:38+09:00",
     "last_seen": "2026-11-30",
-    "title": "Apple iPhone 16 Plus (256 GB) - ティール SIMフリー 5G対応",
+    "title": "Apple iPhone 16 Plus (256 GB) - ピンク SIMフリー 5G対応",
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1517,25 +1507,36 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0GMWY26HF": {
+  "B0GMWY5SFS": {
     "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
     "last_seen": "2026-11-30",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
     "percent_off": 19,
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 6980
   },
-  "B0GMWW1GFR": {
-    "first_seen": "2026-11-09",
-    "first_seen_at": "2026-11-09T22:14:55+09:00",
+  "B0GMWT4SML": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T01:13:21+09:00",
     "last_seen": "2026-11-30",
-    "title": "CIO 半固体 モバイルバッテリー ワイヤレス充電 5000mAh SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K(シルバー) | iPhone18 Pro対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
+    "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
     "percent_off": 18,
     "brand": "CIO",
     "genre": "モバイルバッテリー",
-    "price": 5980
+    "price": 5980,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-07",
+        "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
   },
   "B0H389Q5ZB": {
     "first_seen": "2026-11-28",
@@ -2385,15 +2386,15 @@
     "genre": "スマートホーム",
     "price": 7980
   },
-  "B09KCF5Z79": {
+  "B09DGBYQD4": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-11-30",
-    "title": "SwitchBot LED電球 スマートライト Alexa スマートホーム - スマート電球 E26 スイッチボット 調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTT イフト Siri SmartThings に対応(2個パック)",
+    "title": "【Works with Alexa認定】SwitchBot LED電球 スマートライト Alexa スマートホーム-スマート電球 E26 スイッチボット調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTTイフトSiri SmartThings に対応W1401400​",
     "percent_off": 20,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 3024
+    "price": 1584
   },
   "B0F9YY4RSF": {
     "first_seen": "2026-11-28",
@@ -2777,11 +2778,11 @@
     "genre": "Amazonデバイス",
     "price": 8980
   },
-  "B09B2PF8S4": {
+  "B09B2RLPLV": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-11-30",
-    "title": "Amazon Echo Show 5 (エコーショー5) 第3世代 - スマートディスプレイ、2メガピクセルカメラ付き、Alexa+ 早期アクセス対象 | チャコール",
+    "title": "Amazon Echo Show 5 (エコーショー5) 第3世代 - スマートディスプレイ、2メガピクセルカメラ付き、Alexa+ 早期アクセス対象 | グレーシャーホワイト",
     "percent_off": 50,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
@@ -2828,11 +2829,11 @@
       }
     ]
   },
-  "B0DYC5NRM7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
+  "B0DYC1LM11": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
     "last_seen": "2026-11-30",
-    "title": "【2026年度グッドデザイン賞受賞】Amazon Echo Show 8 (エコーショー8) 最新モデル (2025年発売) - シームレスな新デザイン、8.7インチHDディスプレイ、空間オーディオ、Alexa+のための設計 | グレーシャーホワイト",
+    "title": "【2026年度グッドデザイン賞受賞】Amazon Echo Show 8 (エコーショー8) 最新モデル (2025年発売) - シームレスな新デザイン、8.7インチHDディスプレイ、空間オーディオ、Alexa+のための設計 | グラファイト",
     "percent_off": 40,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
@@ -3720,6 +3721,66 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0FQGHYWRH": {
+    "first_seen": "2026-10-01",
+    "first_seen_at": "2026-10-01T23:14:55+09:00",
+    "last_seen": "2026-11-30",
+    "title": "Apple Watch Ultra 3(GPS + Cellularモデル)- 49mmナチュラルチタニウムケースとライトブルーアルパインループ - S",
+    "percent_off": 24,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 107879
+  },
+  "B0GMWY26HF": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "last_seen": "2026-11-30",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": 19,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6980
+  },
+  "B0GMWW1GFR": {
+    "first_seen": "2026-11-09",
+    "first_seen_at": "2026-11-09T22:14:55+09:00",
+    "last_seen": "2026-11-30",
+    "title": "CIO 半固体 モバイルバッテリー ワイヤレス充電 5000mAh SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K(シルバー) | iPhone18 Pro対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
+    "percent_off": 18,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 5980
+  },
+  "B09KCF5Z79": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-11-30",
+    "title": "SwitchBot LED電球 スマートライト Alexa スマートホーム - スマート電球 E26 スイッチボット 調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTT イフト Siri SmartThings に対応(2個パック)",
+    "percent_off": 20,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 3024
+  },
+  "B09B2PF8S4": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-11-30",
+    "title": "Amazon Echo Show 5 (エコーショー5) 第3世代 - スマートディスプレイ、2メガピクセルカメラ付き、Alexa+ 早期アクセス対象 | チャコール",
+    "percent_off": 50,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
+  },
+  "B0DYC5NRM7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-11-30",
+    "title": "【2026年度グッドデザイン賞受賞】Amazon Echo Show 8 (エコーショー8) 最新モデル (2025年発売) - シームレスな新デザイン、8.7インチHDディスプレイ、空間オーディオ、Alexa+のための設計 | グレーシャーホワイト",
+    "percent_off": 40,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 23980
+  },
   "B0FRZ35PL3": {
     "first_seen": "2026-10-01",
     "first_seen_at": "2026-10-01T23:14:55+09:00",
@@ -3740,27 +3801,6 @@
     "genre": "充電器",
     "price": 4980
   },
-  "B0GMWT4SML": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T01:13:21+09:00",
-    "last_seen": "2026-11-30",
-    "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
-    "percent_off": 18,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 5980,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-07",
-        "title": "CIO SMARTCOBY SLIM Ⅱ Wireless 2.2 SS5K モバイルバッテリー 半固体 ワイヤレス充電 5000mAh (ブラック) | iPhone17対応, Pixel10対応, ワイヤレス25W急速, USB-C20W対応, 超薄型で携帯",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 14
-      }
-    ]
-  },
   "B0FTZ4M256": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -3780,16 +3820,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 29630
-  },
-  "B0DYC1LM11": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
-    "last_seen": "2026-11-30",
-    "title": "【2026年度グッドデザイン賞受賞】Amazon Echo Show 8 (エコーショー8) 最新モデル (2025年発売) - シームレスな新デザイン、8.7インチHDディスプレイ、空間オーディオ、Alexa+のための設計 | グラファイト",
-    "percent_off": 40,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 23980
   },
   "B0H25V3WSP": {
     "first_seen": "2026-11-28",
@@ -3822,16 +3852,6 @@
     "genre": "Apple製品",
     "price": 55354
   },
-  "B09B2RLPLV": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Amazon Echo Show 5 (エコーショー5) 第3世代 - スマートディスプレイ、2メガピクセルカメラ付き、Alexa+ 早期アクセス対象 | グレーシャーホワイト",
-    "percent_off": 50,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
-  },
   "B0HJB2M493": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T14:15:01+09:00",
@@ -3841,16 +3861,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 70000
-  },
-  "B0GMWY5SFS": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
-    "last_seen": "2026-11-30",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": 19,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6980
   },
   "B0FX43NK7T": {
     "first_seen": "2026-11-29",
@@ -6128,16 +6138,6 @@
         "percent_off": 16
       }
     ]
-  },
-  "B09DGBYQD4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-11-27",
-    "title": "【Works with Alexa認定】SwitchBot LED電球 スマートライト Alexa スマートホーム-スマート電球 E26 スイッチボット調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTTイフトSiri SmartThings に対応W1401400​",
-    "percent_off": 20,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 1584
   },
   "B0DT6X8963": {
     "first_seen": "2026-11-27",
