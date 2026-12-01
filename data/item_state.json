@@ -672,16 +672,6 @@
     "genre": "Apple製品",
     "price": 9480
   },
-  "B0HM6ZLSD1": {
-    "first_seen": "2026-11-11",
-    "first_seen_at": "2026-11-11T15:15:38+09:00",
-    "last_seen": "2026-12-01",
-    "title": "AirPods 5 + AppleCare+ for Headphones - AirPods",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 26500
-  },
   "B0D3J7HJYN": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T15:14:31+09:00",
@@ -1358,27 +1348,6 @@
     "genre": "モバイルバッテリー",
     "price": 2129
   },
-  "B0HBPC9W18": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T15:13:52+09:00",
-    "last_seen": "2026-12-01",
-    "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
-    "percent_off": 26,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 4445,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-12",
-        "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
-  },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T16:13:07+09:00",
@@ -1649,6 +1618,27 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 8390
+  },
+  "B07S8MZBZ9": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T19:13:29+09:00",
+    "last_seen": "2026-12-01",
+    "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
+    "percent_off": 35,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 776,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-08",
+        "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 35
+      }
+    ]
   },
   "B09N9F6WSX": {
     "first_seen": "2026-11-27",
@@ -2165,16 +2155,6 @@
     "genre": "モニター・ディスプレイ",
     "price": 24999
   },
-  "B0H4LGQM6H": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-01",
-    "title": "ハイセンス 32V型 32S6S 4K チューナーレステレビ タッチパネル 大画面移動式タブレット スマートモニター Android 15搭載 バッテリー内蔵 最大10時間稼働 静音キャスター 縦横回転 8GB+128GB",
-    "percent_off": 15,
-    "brand": "Hisense",
-    "genre": "モニター・ディスプレイ",
-    "price": 149600
-  },
   "B0CPXQQLL2": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2337,6 +2317,16 @@
     "genre": "スマートホーム",
     "price": 3383
   },
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-01",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 31,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 33120
+  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -2347,15 +2337,15 @@
     "genre": "スマートウォッチ",
     "price": 41817
   },
-  "B0FKH3WQ41": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
+  "B0HF4K8JBT": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-01",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 31,
-    "brand": "HUAWEI(ファーウェイ)",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Blue Granite ComfortFit Fabric (Long)",
+    "percent_off": 27,
+    "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 33120
+    "price": 7200
   },
   "B0GQL9JZS7": {
     "first_seen": "2026-11-27",
@@ -2377,6 +2367,16 @@
     "genre": "スマートウォッチ",
     "price": 9158
   },
+  "B0BWF162WJ": {
+    "first_seen": "2026-09-21",
+    "first_seen_at": "2026-09-21T17:14:46+09:00",
+    "last_seen": "2026-12-01",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
+    "percent_off": 23,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65000
+  },
   "B0HPSZYZ46": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -2396,6 +2396,16 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 49800
+  },
+  "B0GX8BVR4L": {
+    "first_seen": "2026-11-01",
+    "first_seen_at": "2026-11-01T19:15:08+09:00",
+    "last_seen": "2026-12-01",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 21,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 21470
   },
   "B0GX8DRYCX": {
     "first_seen": "2026-09-03",
@@ -2448,6 +2458,16 @@
     "genre": "スマートウォッチ",
     "price": 14218
   },
+  "B0B4JHS716": {
+    "first_seen": "2026-09-25",
+    "first_seen_at": "2026-09-25T10:14:58+09:00",
+    "last_seen": "2026-12-01",
+    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 24800
+  },
   "B0HJH291KS": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2457,6 +2477,16 @@
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
     "price": 16830
+  },
+  "B094VSZPPP": {
+    "first_seen": "2026-10-07",
+    "first_seen_at": "2026-10-07T13:15:11+09:00",
+    "last_seen": "2026-12-01",
+    "title": "GARMIN(ガーミン) スマートウォッチ GPS Venu 2 Black/Slate【日本正規品】 010-02430-61 小",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 46800
   },
   "B0D876RN9C": {
     "first_seen": "2026-11-27",
@@ -3047,27 +3077,6 @@
     "genre": "キーボード・マウス",
     "price": 18980
   },
-  "B08GP2H88M": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T23:14:23+09:00",
-    "last_seen": "2026-12-01",
-    "title": "ロジクール ワイヤレスマウス 無線 高速スクロール 7ボタン マウス Unifying SEB-M705 ブラック 国内正規品 | 【Amazon.co.jp限定】 、電池式（単3形乾電池x2）、電池寿命最大36ケ月、Windows 10, 11 以降、macOS 10.5以降、ChromeOS、Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 25,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 3980,
-    "past": [
-      {
-        "first_seen": "2026-11-03",
-        "last_seen": "2026-11-12",
-        "title": "ロジクール ワイヤレスマウス 無線 高速スクロール 7ボタン マウス Unifying SEB-M705 ブラック 国内正規品 | 【Amazon.co.jp限定】 、電池式（単3形乾電池x2）、電池寿命最大36ケ月、Windows 10, 11 以降、macOS 10.5以降、ChromeOS、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      }
-    ]
-  },
   "B08K2CHMWK": {
     "first_seen": "2026-08-04",
     "first_seen_at": "2026-08-04T18:28:41+09:00",
@@ -3533,6 +3542,68 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0HM6ZLSD1": {
+    "first_seen": "2026-11-11",
+    "first_seen_at": "2026-11-11T15:15:38+09:00",
+    "last_seen": "2026-12-01",
+    "title": "AirPods 5 + AppleCare+ for Headphones - AirPods",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 26500
+  },
+  "B0HBPC9W18": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T15:13:52+09:00",
+    "last_seen": "2026-12-01",
+    "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
+    "percent_off": 26,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 4445,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-12",
+        "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
+      }
+    ]
+  },
+  "B0H4LGQM6H": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-01",
+    "title": "ハイセンス 32V型 32S6S 4K チューナーレステレビ タッチパネル 大画面移動式タブレット スマートモニター Android 15搭載 バッテリー内蔵 最大10時間稼働 静音キャスター 縦横回転 8GB+128GB",
+    "percent_off": 15,
+    "brand": "Hisense",
+    "genre": "モニター・ディスプレイ",
+    "price": 149600
+  },
+  "B08GP2H88M": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T23:14:23+09:00",
+    "last_seen": "2026-12-01",
+    "title": "ロジクール ワイヤレスマウス 無線 高速スクロール 7ボタン マウス Unifying SEB-M705 ブラック 国内正規品 | 【Amazon.co.jp限定】 、電池式（単3形乾電池x2）、電池寿命最大36ケ月、Windows 10, 11 以降、macOS 10.5以降、ChromeOS、Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 25,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 3980,
+    "past": [
+      {
+        "first_seen": "2026-11-03",
+        "last_seen": "2026-11-12",
+        "title": "ロジクール ワイヤレスマウス 無線 高速スクロール 7ボタン マウス Unifying SEB-M705 ブラック 国内正規品 | 【Amazon.co.jp限定】 、電池式（単3形乾電池x2）、電池寿命最大36ケ月、Windows 10, 11 以降、macOS 10.5以降、ChromeOS、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      }
+    ]
+  },
   "B0FK4JD7BZ": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -3562,56 +3633,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 20980
-  },
-  "B0HF4K8JBT": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-01",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Blue Granite ComfortFit Fabric (Long)",
-    "percent_off": 27,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 7200
-  },
-  "B0BWF162WJ": {
-    "first_seen": "2026-09-21",
-    "first_seen_at": "2026-09-21T17:14:46+09:00",
-    "last_seen": "2026-12-01",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
-    "percent_off": 23,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 65000
-  },
-  "B0GX8BVR4L": {
-    "first_seen": "2026-11-01",
-    "first_seen_at": "2026-11-01T19:15:08+09:00",
-    "last_seen": "2026-12-01",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 21,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 21470
-  },
-  "B0B4JHS716": {
-    "first_seen": "2026-09-25",
-    "first_seen_at": "2026-09-25T10:14:58+09:00",
-    "last_seen": "2026-12-01",
-    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 24800
-  },
-  "B094VSZPPP": {
-    "first_seen": "2026-10-07",
-    "first_seen_at": "2026-10-07T13:15:11+09:00",
-    "last_seen": "2026-12-01",
-    "title": "GARMIN(ガーミン) スマートウォッチ GPS Venu 2 Black/Slate【日本正規品】 010-02430-61 小",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 46800
   },
   "B0FL2J1FK7": {
     "first_seen": "2026-12-01",
@@ -9180,14 +9201,6 @@
     "last_seen": "2026-11-08",
     "title": "UGREEN 10000mAh コンセントモバイルバッテリー 65W AC充電器 45W急速充電 USB-C巻取り式ケーブル内蔵 3-in-1 | 充電器・モバイルバッテリー・USB-Cケーブルを1台に｜AC時最大65W・バッテリー時最大45W｜10000mAh｜デジタル表示｜3台同時充電｜PSE認証済｜iPhone18Pro、Galaxy、Androidスマホ、MacBookなど対応",
     "percent_off": 20,
-    "archived": true
-  },
-  "B07S8MZBZ9": {
-    "first_seen": "2026-11-07",
-    "first_seen_at": "2026-11-07T19:15:49+09:00",
-    "last_seen": "2026-11-08",
-    "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
-    "percent_off": 35,
     "archived": true
   },
   "B0F37VLJQW": {
