@@ -1437,6 +1437,16 @@
     "genre": "充電器",
     "price": 980
   },
+  "B0C3ZC4QWG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-01",
+    "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
+    "percent_off": 51,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1692
+  },
   "B09CH44769": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T01:15:06+09:00",
@@ -1952,16 +1962,6 @@
     "genre": "充電器",
     "price": 1850
   },
-  "B0B1KKRLTG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T06:13:27+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Belkin 充電器 USB-C 30W PD3.0急速充電 PPS対応 折りたたみ式プラグ iPhone15 / MacBook Air/iPad/iPhone17,16～12/Galaxy Note/Galaxy/Google Pixel対応 BOOST↑CHARGE WCA005dqWH",
-    "percent_off": 15,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 2020
-  },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T09:15:07+09:00",
@@ -2028,10 +2028,10 @@
     "first_seen_at": "2026-11-30T16:14:07+09:00",
     "last_seen": "2026-12-01",
     "title": "Xiaomi Mini LED ゲーミングモニター G Pro 27i 27インチ 1152ゾーン Fast IPS 1msGTG高速応答 180Hz ピーク輝度1000nit 2560x1440 2K FreeSyncティアリング防止 sRGB100% DCI-P399% 高さ調整 VESAマウント対応 DP1.4x2、HDMI2.0x2",
-    "percent_off": 27,
+    "percent_off": 30,
     "brand": "Xiaomi",
     "genre": "モニター・ディスプレイ",
-    "price": 36306
+    "price": 34800
   },
   "B0F7X3VJ99": {
     "first_seen": "2026-08-02",
@@ -2224,16 +2224,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 21560
-  },
-  "B0DT6X8963": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-12-01",
-    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 3210
   },
   "B0DSPXKDP8": {
     "first_seen": "2026-11-27",
@@ -2535,16 +2525,6 @@
     "brand": "XREAL",
     "genre": "XR・ARグラス",
     "price": 57780
-  },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-01",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
   },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
@@ -3511,6 +3491,36 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0B1KKRLTG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T06:13:27+09:00",
+    "last_seen": "2026-12-01",
+    "title": "Belkin 充電器 USB-C 30W PD3.0急速充電 PPS対応 折りたたみ式プラグ iPhone15 / MacBook Air/iPad/iPhone17,16～12/Galaxy Note/Galaxy/Google Pixel対応 BOOST↑CHARGE WCA005dqWH",
+    "percent_off": 15,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 2020
+  },
+  "B0DT6X8963": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-01",
+    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 3210
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-01",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
+  },
   "B0DGJJJP4V": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T00:13:38+09:00",
@@ -3520,16 +3530,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 136900
-  },
-  "B0C3ZC4QWG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
-    "percent_off": 51,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1692
   },
   "B0DT6S7NZ8": {
     "first_seen": "2026-11-27",
