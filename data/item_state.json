@@ -672,16 +672,6 @@
     "genre": "Apple製品",
     "price": 9480
   },
-  "B0HM6ZLSD1": {
-    "first_seen": "2026-11-11",
-    "first_seen_at": "2026-11-11T15:15:38+09:00",
-    "last_seen": "2026-12-01",
-    "title": "AirPods 5 + AppleCare+ for Headphones - AirPods",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 26500
-  },
   "B0D3J7HJYN": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T15:14:31+09:00",
@@ -773,16 +763,6 @@
     "genre": "Apple製品",
     "price": 228900
   },
-  "B0FQGJ2YKW": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T15:13:52+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：ProMotion を採用した6.9 インチディスプレイ、 A19 Pro チップ、iPhone 史上最長のバッテリー駆動時間、センターフレームフロント カメラを搭載したPro Fusion カメラシステム；ディープブルー",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 228900
-  },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
@@ -832,6 +812,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 261900
+  },
+  "B0FQGJ2YKW": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T15:13:52+09:00",
+    "last_seen": "2026-12-01",
+    "title": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：ProMotion を採用した6.9 インチディスプレイ、 A19 Pro チップ、iPhone 史上最長のバッテリー駆動時間、センターフレームフロント カメラを搭載したPro Fusion カメラシステム；ディープブルー",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 228900
   },
   "B0DZ88B84T": {
     "first_seen": "2026-10-23",
@@ -968,10 +958,10 @@
     "first_seen_at": "2026-11-09T22:14:55+09:00",
     "last_seen": "2026-12-01",
     "title": "JBL LIVE BEAM 3 ワイヤレスイヤホン スマート充電ケース/LDAC対応ハイレゾ/マルチポイント/ハイブリッド ノイズキャンセリング/IP55防水/ワイヤレス充電対応/ブラック/JBLLIVEBEAM3BLK",
-    "percent_off": 54,
+    "percent_off": 64,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 13000
+    "price": 9990
   },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
@@ -1964,15 +1954,15 @@
     "genre": "充電器",
     "price": 14680
   },
-  "B0FK4JD7BZ": {
+  "B0FK4L5BW2": {
     "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "first_seen_at": "2026-11-28T00:13:29+09:00",
     "last_seen": "2026-12-01",
-    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブルー",
+    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ホワイト",
     "percent_off": 18,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 6522
+    "price": 6454
   },
   "B0H329XGNF": {
     "first_seen": "2026-11-27",
@@ -2023,16 +2013,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 7564
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T09:15:07+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 15,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1850
   },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
@@ -2297,16 +2277,6 @@
     "genre": "スマートホーム",
     "price": 21560
   },
-  "B0DT6X8963": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-12-01",
-    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 3210
-  },
   "B0DSPXKDP8": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2327,16 +2297,6 @@
     "genre": "スマートホーム",
     "price": 3383
   },
-  "B0FKH3WQ41": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-01",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 31,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 33120
-  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -2347,15 +2307,15 @@
     "genre": "スマートウォッチ",
     "price": 41817
   },
-  "B0HF4K8JBT": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
     "last_seen": "2026-12-01",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Blue Granite ComfortFit Fabric (Long)",
-    "percent_off": 27,
-    "brand": "ガーミン(GARMIN)",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 31,
+    "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 7200
+    "price": 33120
   },
   "B0GQL9JZS7": {
     "first_seen": "2026-11-27",
@@ -2377,16 +2337,6 @@
     "genre": "スマートウォッチ",
     "price": 9158
   },
-  "B0BWF162WJ": {
-    "first_seen": "2026-09-21",
-    "first_seen_at": "2026-09-21T17:14:46+09:00",
-    "last_seen": "2026-12-01",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
-    "percent_off": 23,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 65000
-  },
   "B0HPSZYZ46": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -2406,16 +2356,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 49800
-  },
-  "B0GX8BVR4L": {
-    "first_seen": "2026-11-01",
-    "first_seen_at": "2026-11-01T19:15:08+09:00",
-    "last_seen": "2026-12-01",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 21,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 21470
   },
   "B0GX8DRYCX": {
     "first_seen": "2026-09-03",
@@ -2468,16 +2408,6 @@
     "genre": "スマートウォッチ",
     "price": 14218
   },
-  "B0B4JHS716": {
-    "first_seen": "2026-09-25",
-    "first_seen_at": "2026-09-25T10:14:58+09:00",
-    "last_seen": "2026-12-01",
-    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 24800
-  },
   "B0HJH291KS": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2487,16 +2417,6 @@
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
     "price": 16830
-  },
-  "B094VSZPPP": {
-    "first_seen": "2026-10-07",
-    "first_seen_at": "2026-10-07T13:15:11+09:00",
-    "last_seen": "2026-12-01",
-    "title": "GARMIN(ガーミン) スマートウォッチ GPS Venu 2 Black/Slate【日本正規品】 010-02430-61 小",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 46800
   },
   "B0D876RN9C": {
     "first_seen": "2026-11-27",
@@ -2617,6 +2537,16 @@
     "brand": "XREAL",
     "genre": "XR・ARグラス",
     "price": 57780
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-01",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
   },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
@@ -3157,7 +3087,7 @@
     "percent_off": 22,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 1557
+    "price": 1561
   },
   "B0BWDSC5ZB": {
     "first_seen": "2026-11-27",
@@ -3563,6 +3493,96 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0HM6ZLSD1": {
+    "first_seen": "2026-11-11",
+    "first_seen_at": "2026-11-11T15:15:38+09:00",
+    "last_seen": "2026-12-01",
+    "title": "AirPods 5 + AppleCare+ for Headphones - AirPods",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 26500
+  },
+  "B0FK4JD7BZ": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-01",
+    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブルー",
+    "percent_off": 18,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 6522
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T09:15:07+09:00",
+    "last_seen": "2026-12-01",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 15,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1850
+  },
+  "B0DT6X8963": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-01",
+    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 3210
+  },
+  "B0HF4K8JBT": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-01",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Blue Granite ComfortFit Fabric (Long)",
+    "percent_off": 27,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 7200
+  },
+  "B0BWF162WJ": {
+    "first_seen": "2026-09-21",
+    "first_seen_at": "2026-09-21T17:14:46+09:00",
+    "last_seen": "2026-12-01",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
+    "percent_off": 23,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65000
+  },
+  "B0GX8BVR4L": {
+    "first_seen": "2026-11-01",
+    "first_seen_at": "2026-11-01T19:15:08+09:00",
+    "last_seen": "2026-12-01",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 21,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 21470
+  },
+  "B0B4JHS716": {
+    "first_seen": "2026-09-25",
+    "first_seen_at": "2026-09-25T10:14:58+09:00",
+    "last_seen": "2026-12-01",
+    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 24800
+  },
+  "B094VSZPPP": {
+    "first_seen": "2026-10-07",
+    "first_seen_at": "2026-10-07T13:15:11+09:00",
+    "last_seen": "2026-12-01",
+    "title": "GARMIN(ガーミン) スマートウォッチ GPS Venu 2 Black/Slate【日本正規品】 010-02430-61 小",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 46800
+  },
   "B0FL2J1FK7": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T14:13:19+09:00",
@@ -3572,26 +3592,6 @@
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
     "price": 39999
-  },
-  "B0FK4L5BW2": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T00:13:29+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ホワイト",
-    "percent_off": 18,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 6454
-  },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-01",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
   },
   "B0CKFHB9P3": {
     "first_seen": "2026-11-28",
