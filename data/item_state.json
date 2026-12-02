@@ -1082,6 +1082,27 @@
     "genre": "ワイヤレスイヤホン",
     "price": 13300
   },
+  "B0BRXQYJFN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-02",
+    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+    "percent_off": 46,
+    "brand": "ゼンハイザー(Sennheiser)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 12800,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-09",
+        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 37
+      }
+    ]
+  },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -2346,6 +2367,16 @@
       }
     ]
   },
+  "B07B7NXV4R": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-02",
+    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
+    "percent_off": 28,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 3600
+  },
   "B0DT4CC313": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T22:13:32+09:00",
@@ -2385,16 +2416,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 21560
-  },
-  "B0G4WJC4RW": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
-    "last_seen": "2026-12-02",
-    "title": "SwitchBot ボットCharge スイッチボット 充電式 スイッチ ボタンに適用 指ロボット スマートスイッチ スマートホーム ワイヤレス タイマー スマホで遠隔操作 Alexa, Google Home, Siri, IFTTTなどに対応(ハブ必要) 充電対応 ホワイト",
-    "percent_off": 16,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4590
   },
   "B0DT6X8963": {
     "first_seen": "2026-11-27",
@@ -3672,26 +3693,15 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
-  "B0BRXQYJFN": {
+  "B0G4WJC4RW": {
     "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
     "last_seen": "2026-12-02",
-    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-    "percent_off": 46,
-    "brand": "ゼンハイザー(Sennheiser)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 12800,
-    "past": [
-      {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-09",
-        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 37
-      }
-    ]
+    "title": "SwitchBot ボットCharge スイッチボット 充電式 スイッチ ボタンに適用 指ロボット スマートスイッチ スマートホーム ワイヤレス タイマー スマホで遠隔操作 Alexa, Google Home, Siri, IFTTTなどに対応(ハブ必要) 充電対応 ホワイト",
+    "percent_off": 16,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 4590
   },
   "B0FB9JHXTX": {
     "first_seen": "2026-11-10",
@@ -3976,16 +3986,6 @@
         "percent_off": 27
       }
     ]
-  },
-  "B07B7NXV4R": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-02",
-    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
-    "percent_off": 28,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 3600
   },
   "B0BWF2TM8R": {
     "first_seen": "2026-12-01",
