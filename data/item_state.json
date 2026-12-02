@@ -1285,6 +1285,16 @@
     "genre": "モバイルバッテリー",
     "price": 2276
   },
+  "B0FLPSS5FS": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-02",
+    "title": "【Amazon.co.jp限定】Belkin BoostCharge モバイルバッテリー ディズプレイ付き (10000mAh 20W USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応 iPhone&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 保証2年 ピンク BPB027fqPK-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 47,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 1775
+  },
   "B0D4F34SB4": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T17:13:13+09:00",
@@ -2143,16 +2153,6 @@
     "genre": "充電器",
     "price": 7564
   },
-  "B0CWN59C9H": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T09:15:07+09:00",
-    "last_seen": "2026-12-02",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 15,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1850
-  },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T09:15:07+09:00",
@@ -2901,11 +2901,11 @@
     "genre": "Amazonデバイス",
     "price": 27980
   },
-  "B09B8P3RK1": {
+  "B09B8SZLLG": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-02",
-    "title": "Amazon Echo Dot (エコードット) 第5世代 - センサー搭載、鮮やかなサウンド、Alexa+ 早期アクセス対象 | グレーシャーホワイト",
+    "title": "Amazon Echo Dot (エコードット) 第5世代 - センサー搭載、鮮やかなサウンド、Alexa+ 早期アクセス対象 | チャコール",
     "percent_off": 27,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
@@ -3712,6 +3712,26 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0CWN59C9H": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T09:15:07+09:00",
+    "last_seen": "2026-12-02",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 15,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1850
+  },
+  "B09B8P3RK1": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-02",
+    "title": "Amazon Echo Dot (エコードット) 第5世代 - センサー搭載、鮮やかなサウンド、Alexa+ 早期アクセス対象 | グレーシャーホワイト",
+    "percent_off": 27,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 5480
+  },
   "B0F6NFHB31": {
     "first_seen": "2026-07-25",
     "first_seen_at": "2026-07-25T12:00:00+09:00",
@@ -3793,16 +3813,6 @@
         "percent_off": 27
       }
     ]
-  },
-  "B09B8SZLLG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-02",
-    "title": "Amazon Echo Dot (エコードット) 第5世代 - センサー搭載、鮮やかなサウンド、Alexa+ 早期アクセス対象 | チャコール",
-    "percent_off": 27,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 5480
   },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
@@ -7418,16 +7428,6 @@
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
     "price": 1612
-  },
-  "B0FLPSS5FS": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-11-27",
-    "title": "【Amazon.co.jp限定】Belkin BoostCharge モバイルバッテリー ディズプレイ付き (10000mAh 20W USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応 iPhone&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 保証2年 ピンク BPB027fqPK-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 47,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 1775
   },
   "B0FH27V93T": {
     "first_seen": "2026-11-27",
