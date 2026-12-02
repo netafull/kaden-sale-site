@@ -1077,10 +1077,10 @@
     "first_seen_at": "2026-11-09T22:14:55+09:00",
     "last_seen": "2026-12-02",
     "title": "JBL LIVE BEAM 3 ワイヤレスイヤホン スマート充電ケース/LDAC対応ハイレゾ/マルチポイント/ハイブリッド ノイズキャンセリング/IP55防水/ワイヤレス充電対応/ブラック/JBLLIVEBEAM3BLK",
-    "percent_off": 53,
+    "percent_off": 64,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 13300
+    "price": 9990
   },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
@@ -2355,6 +2355,16 @@
     "genre": "スマートホーム",
     "price": 3600
   },
+  "B0DT4CC313": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-02",
+    "title": "SwitchBot フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付属 アプリ操作 | 高さ1.35m 最大1200lm 色温度2700～6500K 昼光色 電球色 1%単位の調光 縦置き・横置き 音声・コントローラー操作 2.4GHz Wi-Fi・Bluetooth リビング・寝室 Alexa・Google Home・Siri対応",
+    "percent_off": 27,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6592
+  },
   "B0BM8VS13P": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T09:15:07+09:00",
@@ -2374,16 +2384,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 3024
-  },
-  "B0GQRLL8Q4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-02",
-    "title": "【セット買い】SwitchBot スマートリモコン ハブ2 スマートデイリーステーション 温湿度計 - スイッチボット 天気ステーション 遠隔確認 スマートホーム Alexa Google Home Siriに対応(ハブ2 1点+スマートデイリーステーション 1点)",
-    "percent_off": 17,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 21560
   },
   "B0DT6X8963": {
     "first_seen": "2026-11-27",
@@ -3052,16 +3052,6 @@
       }
     ]
   },
-  "B0B8NLL6B6": {
-    "first_seen": "2026-08-02",
-    "first_seen_at": "2026-08-02T18:25:14+09:00",
-    "last_seen": "2026-12-02",
-    "title": "サンワサプライ USBハブ付コンパクトキーボード SKB-KG3UH2BK ブラック テンキーなし",
-    "percent_off": 31,
-    "brand": "サンワサプライ(Sanwa Supply)",
-    "genre": "キーボード・マウス",
-    "price": 2547
-  },
   "B0D21S5SPG": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -3164,6 +3154,16 @@
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
     "price": 18980
+  },
+  "B0B8NLL6B6": {
+    "first_seen": "2026-08-02",
+    "first_seen_at": "2026-08-02T18:25:14+09:00",
+    "last_seen": "2026-12-02",
+    "title": "サンワサプライ USBハブ付コンパクトキーボード SKB-KG3UH2BK ブラック テンキーなし",
+    "percent_off": 26,
+    "brand": "サンワサプライ(Sanwa Supply)",
+    "genre": "キーボード・マウス",
+    "price": 2742
   },
   "B08K2CHMWK": {
     "first_seen": "2026-08-04",
@@ -3671,6 +3671,16 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0GQRLL8Q4": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-02",
+    "title": "【セット買い】SwitchBot スマートリモコン ハブ2 スマートデイリーステーション 温湿度計 - スイッチボット 天気ステーション 遠隔確認 スマートホーム Alexa Google Home Siriに対応(ハブ2 1点+スマートデイリーステーション 1点)",
+    "percent_off": 17,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 21560
+  },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -3712,16 +3722,6 @@
         "percent_off": 35
       }
     ]
-  },
-  "B0DT4CC313": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-12-02",
-    "title": "SwitchBot フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付属 アプリ操作 | 高さ1.35m 最大1200lm 色温度2700～6500K 昼光色 電球色 1%単位の調光 縦置き・横置き 音声・コントローラー操作 2.4GHz Wi-Fi・Bluetooth リビング・寝室 Alexa・Google Home・Siri対応",
-    "percent_off": 27,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6592
   },
   "B0G4WJC4RW": {
     "first_seen": "2026-11-28",
