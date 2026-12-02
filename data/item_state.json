@@ -1080,7 +1080,7 @@
     "percent_off": 53,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 13298
+    "price": 13300
   },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
@@ -1517,16 +1517,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
-  },
-  "B0GMWY26HF": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T23:14:05+09:00",
-    "last_seen": "2026-12-02",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": 19,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6980
   },
   "B0H389Q5ZB": {
     "first_seen": "2026-11-28",
@@ -2758,6 +2748,16 @@
     "genre": "XR・ARグラス",
     "price": 83900
   },
+  "B0HKS1C2MZ": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-02",
+    "title": "RayNeo GT MAX ARグラス 267インチ大画面・59°広視野角・ネイティブ3DoF対応(IPD 64-67mm) | Dolby Vision対応・B&Oサウンド搭載。3D映像、Vision 4000＋Zone 360に対応。iPhone、Android、iPad、Mac/PC、Nintendo Switch、PS5で楽しめる。",
+    "percent_off": 15,
+    "brand": "RayNeo",
+    "genre": "XR・ARグラス",
+    "price": 57783
+  },
   "B0G3YCRJKX": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -3001,16 +3001,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 93980
-  },
-  "B07NDLV8M9": {
-    "first_seen": "2026-09-10",
-    "first_seen_at": "2026-09-10T20:14:59+09:00",
-    "last_seen": "2026-12-02",
-    "title": "エレコム キーボード 【マウスセット】 ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106MBK",
-    "percent_off": 46,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1920
   },
   "B0FL6ZD3WL": {
     "first_seen": "2026-07-29",
@@ -3279,16 +3269,6 @@
       }
     ]
   },
-  "B08TGDD1R4": {
-    "first_seen": "2026-11-22",
-    "first_seen_at": "2026-11-22T20:13:11+09:00",
-    "last_seen": "2026-12-02",
-    "title": "エレコム ワイヤレスキーボード TK-FDM110TKBK 薄型 メンブレン式 抗菌 テンキー付 ブラック",
-    "percent_off": 22,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1561
-  },
   "B0BWDSC5ZB": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3400,6 +3380,16 @@
         "percent_off": 19
       }
     ]
+  },
+  "B08TGDD1R4": {
+    "first_seen": "2026-11-22",
+    "first_seen_at": "2026-11-22T20:13:11+09:00",
+    "last_seen": "2026-12-02",
+    "title": "エレコム ワイヤレスキーボード TK-FDM110TKBK 薄型 メンブレン式 抗菌 テンキー付 ブラック",
+    "percent_off": 19,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1636
   },
   "B0DPF33WVV": {
     "first_seen": "2026-09-17",
@@ -3713,6 +3703,26 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0GMWY26HF": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "last_seen": "2026-12-02",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": 19,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6980
+  },
+  "B07NDLV8M9": {
+    "first_seen": "2026-09-10",
+    "first_seen_at": "2026-09-10T20:14:59+09:00",
+    "last_seen": "2026-12-02",
+    "title": "エレコム キーボード 【マウスセット】 ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106MBK",
+    "percent_off": 46,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1920
+  },
   "B0GCCZTV95": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -3914,16 +3924,6 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 4980
-  },
-  "B0HKS1C2MZ": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-02",
-    "title": "RayNeo GT MAX ARグラス 267インチ大画面・59°広視野角・ネイティブ3DoF対応(IPD 64-67mm) | Dolby Vision対応・B&Oサウンド搭載。3D映像、Vision 4000＋Zone 360に対応。iPhone、Android、iPad、Mac/PC、Nintendo Switch、PS5で楽しめる。",
-    "percent_off": 15,
-    "brand": "RayNeo",
-    "genre": "XR・ARグラス",
-    "price": 57783
   },
   "B0H25V3WSP": {
     "first_seen": "2026-11-28",
