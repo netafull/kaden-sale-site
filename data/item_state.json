@@ -1062,6 +1062,16 @@
     "genre": "Apple製品",
     "price": 51919
   },
+  "B0C8XXJP8Q": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T01:13:52+09:00",
+    "last_seen": "2026-12-03",
+    "title": "Beats Studio Pro - ワイヤレス Bluetooth ノイズキャンセリングヘッドフォン - パーソナライズされた空間オーディオ、USB-C ロスレスオーディオ、AppleおよびAndroidデバイスとの互換性、最大40時間の再生時間 - ブラック",
+    "percent_off": 55,
+    "brand": "Beats",
+    "genre": "ワイヤレスイヤホン",
+    "price": 24800
+  },
   "B0D3T5ZW6Z": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T22:14:55+09:00",
@@ -2072,6 +2082,16 @@
     "genre": "充電器",
     "price": 1790
   },
+  "B0H3281V2P": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T07:13:41+09:00",
+    "last_seen": "2026-12-03",
+    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
+    "percent_off": 17,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 4980
+  },
   "B0CZN9XSDM": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2188,10 +2208,10 @@
     "first_seen_at": "2026-11-30T16:14:07+09:00",
     "last_seen": "2026-12-03",
     "title": "Xiaomi Mini LED ゲーミングモニター G Pro 27i 27インチ 1152ゾーン Fast IPS 1msGTG高速応答 180Hz ピーク輝度1000nit 2560x1440 2K FreeSyncティアリング防止 sRGB100% DCI-P399% 高さ調整 VESAマウント対応 DP1.4x2、HDMI2.0x2",
-    "percent_off": 30,
+    "percent_off": 27,
     "brand": "Xiaomi",
     "genre": "モニター・ディスプレイ",
-    "price": 34800
+    "price": 36306
   },
   "B0F7X3VJ99": {
     "first_seen": "2026-08-02",
@@ -2586,15 +2606,15 @@
     "genre": "スマートウォッチ",
     "price": 46800
   },
-  "B0D86ZL4L1": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T14:13:12+09:00",
+  "B0D876RN9C": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-03",
-    "title": "XREAL Beam Pro(6+128GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
+    "title": "XREAL Beam Pro(8+256GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
     "percent_off": 30,
     "brand": "XREAL",
     "genre": "XR・ARグラス",
-    "price": 20780
+    "price": 25190
   },
   "B0FFT61X6F": {
     "first_seen": "2026-11-04",
@@ -2787,6 +2807,27 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 23980
+  },
+  "B0H25V3WSP": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T01:13:45+09:00",
+    "last_seen": "2026-12-03",
+    "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
+    "percent_off": 39,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 27780,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 27
+      }
+    ]
   },
   "B0C7K814LB": {
     "first_seen": "2026-11-28",
@@ -3092,6 +3133,16 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 990
+  },
+  "B08K2RGTHY": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-03",
+    "title": "ロジクール ワイヤレスマウス キーボード セット MK295GP 静音 耐水 国内正規品 | 無線、USBレシーバー接続、Unifying非対応、グラファイト、MK295",
+    "percent_off": 27,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 3048
   },
   "B0D9Y1SNQT": {
     "first_seen": "2026-11-27",
@@ -3721,6 +3772,16 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0D86ZL4L1": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T14:13:12+09:00",
+    "last_seen": "2026-12-03",
+    "title": "XREAL Beam Pro(6+128GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
+    "percent_off": 30,
+    "brand": "XREAL",
+    "genre": "XR・ARグラス",
+    "price": 20780
+  },
   "B0DZ8D1KB4": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T23:13:36+09:00",
@@ -3811,16 +3872,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 6522
-  },
-  "B0H3281V2P": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T07:13:41+09:00",
-    "last_seen": "2026-12-02",
-    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
-    "percent_off": 17,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 4980
   },
   "B0GF24NN7N": {
     "first_seen": "2026-10-05",
@@ -4003,16 +4054,6 @@
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
     "price": 15619
-  },
-  "B08K2RGTHY": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-02",
-    "title": "ロジクール ワイヤレスマウス キーボード セット MK295GP 静音 耐水 国内正規品 | 無線、USBレシーバー接続、Unifying非対応、グラファイト、MK295",
-    "percent_off": 27,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 3048
   },
   "B0927ZLPZ9": {
     "first_seen": "2026-12-01",
@@ -4423,16 +4464,6 @@
         "percent_off": 17
       }
     ]
-  },
-  "B0D876RN9C": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-02",
-    "title": "XREAL Beam Pro(8+256GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
-    "percent_off": 30,
-    "brand": "XREAL",
-    "genre": "XR・ARグラス",
-    "price": 25190
   },
   "B09B2RLPLV": {
     "first_seen": "2026-11-27",
@@ -4849,27 +4880,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 49800
-  },
-  "B0H25V3WSP": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T01:13:45+09:00",
-    "last_seen": "2026-12-02",
-    "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
-    "percent_off": 39,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 27780,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 27
-      }
-    ]
   },
   "B0H33R2TL2": {
     "first_seen": "2026-12-02",
