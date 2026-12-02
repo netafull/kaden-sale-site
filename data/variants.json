@@ -3370,8 +3370,8 @@
     },
     "B0GXXWJTLX": {
      "last_seen": "2026-12-02",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GXXYM3ZX": {
      "last_seen": "2026-12-02",
@@ -4536,8 +4536,8 @@
    "members": {
     "B0HJ9SL1FK": {
      "last_seen": "2026-12-02",
-     "pct": 0,
-     "points_pct": 4
+     "pct": null,
+     "points_pct": null
     },
     "B0HJ9ZJ8RG": {
      "last_seen": "2026-12-01",
