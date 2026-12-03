@@ -130,11 +130,11 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0HJB41D4Q": {
+  "B0HJB8FM84": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-04",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -166,6 +166,16 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-04",
     "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
+  "B0HJB41D4Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -390,6 +400,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 222680
+  },
+  "B0HJBBZBQQ": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T13:15:25+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 70000
   },
   "B0DL6RT3DN": {
     "first_seen": "2026-10-30",
@@ -3900,16 +3920,6 @@
     "genre": "スマートウォッチ",
     "price": 65000
   },
-  "B0HJBBZBQQ": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T13:15:25+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 70000
-  },
   "B0HM6XDBGQ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T22:14:13+09:00",
@@ -3999,16 +4009,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 1584
-  },
-  "B0HJB8FM84": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400
   },
   "B0HM6TJX4B": {
     "first_seen": "2026-12-02",
