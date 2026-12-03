@@ -689,10 +689,10 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2024 iMac 8 コア CPU、8 コア GPU の M4 チ",
-   "last_sweep_at": "2026-12-03T23:07:15+09:00",
+   "last_sweep_at": "2026-12-04T05:07:27+09:00",
    "members": {
     "B0DL6MTB5K": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
@@ -712,12 +712,12 @@
      "points_pct": 0
     },
     "B0DL72ZHHF": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0DL75NDN8": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
@@ -732,12 +732,12 @@
      "points_pct": 0
     },
     "B0DL78NHX7": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0DL79BMXJ": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
@@ -747,7 +747,7 @@
      "points_pct": 0
     },
     "B0DL7MW8WD": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     }
@@ -943,25 +943,25 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air (M4) 用Magic Keyboard",
-   "last_sweep_at": "2026-12-03T23:07:15+09:00",
+   "last_sweep_at": "2026-12-04T05:07:27+09:00",
    "members": {
     "B0DZ7YJC17": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0DZ84G8H1": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0DZ87YK84": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0DZ8863JN": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
@@ -971,17 +971,17 @@
      "points_pct": 1
     },
     "B0DZ8D1KB4": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0DZ8LWJYP": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0FWD9276M": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
@@ -991,7 +991,7 @@
      "points_pct": 1
     },
     "B0FWDC7WW6": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
@@ -1001,27 +1001,27 @@
      "points_pct": null
     },
     "B0FWDCMD6C": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0FWDCQKX8": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0FWDFGWTT": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0FWDMTVRS": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     },
     "B0FWDWB9MM": {
-     "last_seen": "2026-12-03",
+     "last_seen": "2026-12-04",
      "pct": 0,
      "points_pct": 1
     }
@@ -1358,6 +1358,16 @@
    "seed": "B0FQFY14WC",
    "variation_count": null
   },
+  "B0FQGP2RVR": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "",
+   "last_sweep_at": "2026-12-04T05:07:27+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B0FQGP2RVR",
+   "variation_count": null
+  },
   "B0FQH5FZMM": {
    "aliases": {
     "B0FQFWNSB8": "2026-12-04",
@@ -1423,7 +1433,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：P",
-   "last_sweep_at": "2026-12-03T23:07:15+09:00",
+   "last_sweep_at": "2026-12-04T05:07:27+09:00",
    "members": {
     "B0FQFJN864": {
      "last_seen": "2026-12-04",
@@ -2633,6 +2643,16 @@
    "no_variations": false,
    "seed": "B0FQG6NZ6T",
    "variation_count": 2
+  },
+  "B0FRZ55P6S": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "",
+   "last_sweep_at": "2026-12-04T05:07:27+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B0FRZ55P6S",
+   "variation_count": null
   },
   "B0FTZ8XV4Y": {
    "aliases": {},
