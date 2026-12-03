@@ -1166,7 +1166,7 @@
     "percent_off": 54,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12980
+    "price": 13000
   },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
@@ -2650,7 +2650,7 @@
     "percent_off": 17,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 24800
+    "price": 24799
   },
   "B0HJH291KS": {
     "first_seen": "2026-11-27",
@@ -2781,6 +2781,16 @@
     "brand": "XREAL",
     "genre": "XR・ARグラス",
     "price": 37380
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-03",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
   },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
@@ -3836,16 +3846,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 6454
-  },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-03",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
   },
   "B0F1XCKZYW": {
     "first_seen": "2026-11-28",
