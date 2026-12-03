@@ -9,16 +9,6 @@
     "genre": "Apple製品",
     "price": 18000
   },
-  "B0FQG1QPLW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 145900
-  },
   "B0FQFLWSWZ": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:13:46+09:00",
@@ -38,6 +28,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 172900
+  },
+  "B0FQG1QPLW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-03",
+    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 145900
   },
   "B0FQGTZLWX": {
     "first_seen": "2026-11-27",
@@ -1168,6 +1168,27 @@
     "genre": "ワイヤレスイヤホン",
     "price": 13400
   },
+  "B0BRXQYJFN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-03",
+    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+    "percent_off": 46,
+    "brand": "ゼンハイザー(Sennheiser)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 12800,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-09",
+        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 37
+      }
+    ]
+  },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -1651,7 +1672,7 @@
     "percent_off": 63,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 980
+    "price": 973
   },
   "B0C3ZC4QWG": {
     "first_seen": "2026-11-27",
@@ -1783,6 +1804,27 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 8390
+  },
+  "B07S8MZBZ9": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T19:13:29+09:00",
+    "last_seen": "2026-12-03",
+    "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
+    "percent_off": 35,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 776,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-08",
+        "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 35
+      }
+    ]
   },
   "B09N9F6WSX": {
     "first_seen": "2026-11-27",
@@ -2006,16 +2048,6 @@
     "genre": "充電器",
     "price": 990
   },
-  "B0GMGHTNBB": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T23:13:14+09:00",
-    "last_seen": "2026-12-03",
-    "title": "エレコム 65W 充電器 Type-C コンセント 急速 PD対応 スイング式プラグ採用 PSE技術基準適合 ブラック EC-AC12465BK",
-    "percent_off": 24,
-    "brand": "エレコム(ELECOM)",
-    "genre": "充電器",
-    "price": 1970
-  },
   "B0FBM6X15S": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -2227,16 +2259,6 @@
     "brand": "SANDISK",
     "genre": "SSD・メモリーカード",
     "price": 3867
-  },
-  "B08PTQQZ22": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T20:13:29+09:00",
-    "last_seen": "2026-12-03",
-    "title": "KIOXIA(キオクシア)【日本製】SDカード 64GB SDXC UHS-I Class10 読出速度100MB/s 国内正規品 メーカー保証5年 KLNEA064G",
-    "percent_off": 16,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 2078
   },
   "B0GF26RSYQ": {
     "first_seen": "2026-07-27",
@@ -2501,6 +2523,16 @@
     "genre": "スマートホーム",
     "price": 16983
   },
+  "B0FNWGZNP6": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T19:13:24+09:00",
+    "last_seen": "2026-12-03",
+    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9333
+  },
   "B0FKH3WQ41": {
     "first_seen": "2026-07-30",
     "first_seen_at": "2026-07-30T12:00:00+09:00",
@@ -2662,15 +2694,15 @@
     "genre": "スマートウォッチ",
     "price": 46800
   },
-  "B0D86ZL4L1": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T14:13:12+09:00",
+  "B0D876RN9C": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-03",
-    "title": "XREAL Beam Pro(6+128GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
+    "title": "XREAL Beam Pro(8+256GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
     "percent_off": 30,
     "brand": "XREAL",
     "genre": "XR・ARグラス",
-    "price": 20780
+    "price": 25190
   },
   "B0FFT61X6F": {
     "first_seen": "2026-11-04",
@@ -3625,6 +3657,16 @@
     "genre": "キーボード・マウス",
     "price": 32538
   },
+  "B0B3Q4XJST": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-03",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20009
+  },
   "B0HCNM9HTB": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3787,6 +3829,36 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0GMGHTNBB": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T23:13:14+09:00",
+    "last_seen": "2026-12-03",
+    "title": "エレコム 65W 充電器 Type-C コンセント 急速 PD対応 スイング式プラグ採用 PSE技術基準適合 ブラック EC-AC12465BK",
+    "percent_off": 24,
+    "brand": "エレコム(ELECOM)",
+    "genre": "充電器",
+    "price": 1970
+  },
+  "B08PTQQZ22": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T20:13:29+09:00",
+    "last_seen": "2026-12-03",
+    "title": "KIOXIA(キオクシア)【日本製】SDカード 64GB SDXC UHS-I Class10 読出速度100MB/s 国内正規品 メーカー保証5年 KLNEA064G",
+    "percent_off": 16,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 2078
+  },
+  "B0D86ZL4L1": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T14:13:12+09:00",
+    "last_seen": "2026-12-03",
+    "title": "XREAL Beam Pro(6+128GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
+    "percent_off": 30,
+    "brand": "XREAL",
+    "genre": "XR・ARグラス",
+    "price": 20780
+  },
   "B0D3J7HJYN": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T15:14:31+09:00",
@@ -3847,16 +3919,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 6454
-  },
-  "B0D876RN9C": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-03",
-    "title": "XREAL Beam Pro(8+256GB) XREAL ARグラス空間コンピューティングコンパニオン 3Dカメラ Android 14 すべてのGoogle Playストアアプリをサポート 映画、テレビ、ゲームのための3DoF 空間体験 FHD 1080",
-    "percent_off": 30,
-    "brand": "XREAL",
-    "genre": "XR・ARグラス",
-    "price": 25190
   },
   "B09B2RLPLV": {
     "first_seen": "2026-11-27",
@@ -4231,16 +4293,6 @@
         "percent_off": 26
       }
     ]
-  },
-  "B0B3Q4XJST": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
-    "last_seen": "2026-12-02",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20009
   },
   "B0DGJBNYVY": {
     "first_seen": "2026-09-05",
@@ -4903,48 +4955,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 21560
-  },
-  "B0BRXQYJFN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-02",
-    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-    "percent_off": 46,
-    "brand": "ゼンハイザー(Sennheiser)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 12800,
-    "past": [
-      {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-09",
-        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 37
-      }
-    ]
-  },
-  "B07S8MZBZ9": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T19:13:29+09:00",
-    "last_seen": "2026-12-02",
-    "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
-    "percent_off": 35,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 776,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-08",
-        "title": "UGREEN 20W タイプc 充電器 PD3.0急速充電 ACアダプター type-c iphone17-8シリーズ/iPad Air/Mini/Pro/iPhone XS XR X 8など QC4.0/3.0/2.0兼用 Galaxy S10 S9 Plusなど その他 USB-C機器対応 PSE認証済み ホワイト CD137",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 35
-      }
-    ]
   },
   "B0G4WJC4RW": {
     "first_seen": "2026-11-28",
