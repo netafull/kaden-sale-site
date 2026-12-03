@@ -401,16 +401,6 @@
     "genre": "Apple製品",
     "price": 222680
   },
-  "B0HJBBZBQQ": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T13:15:25+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 70000
-  },
   "B0DL6RT3DN": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T20:16:01+09:00",
@@ -814,16 +804,6 @@
     "genre": "Apple製品",
     "price": 133800
   },
-  "B0GQW2J67Z": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T22:15:06+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 133800
-  },
   "B0GQWWWH1T": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T10:16:05+09:00",
@@ -839,16 +819,6 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-04",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — パープル + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 146380
-  },
-  "B0GRTX5F2S": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 9,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1642,6 +1612,16 @@
     "genre": "充電器",
     "price": 1692
   },
+  "B0CM66LY5F": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器 / 旅行 / 持ち運び 充電器 / magsafe充電器 / apple watch 充電器 / Qi2 15W / magsafe対応 / Airpods充電 / iPhone 18 / 17 / 16 / 15シリーズ",
+    "percent_off": 40,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 8990
+  },
   "B0D53VKL36": {
     "first_seen": "2026-07-29",
     "first_seen_at": "2026-07-29T12:00:00+09:00",
@@ -1691,6 +1671,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 990
+  },
+  "B0DW2SYD5H": {
+    "first_seen": "2026-08-15",
+    "first_seen_at": "2026-08-15T20:37:29+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Anker Zolo Wireless Charger (Magnetic, Pad) ブラック | ブラック Qi2対応 マグネット式 ワイヤレス充電/ワイヤレス出力 iPhone MagSafe対応 iPhone 18 / 18 / 17 / 16 / 14 シリーズ対応 Pixel10非対応",
+    "percent_off": 23,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2290
   },
   "B099ZNTRL5": {
     "first_seen": "2026-10-23",
@@ -2178,6 +2168,16 @@
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
     "price": 1673
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T09:15:07+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 15,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1850
   },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
@@ -2704,6 +2704,16 @@
     "genre": "XR・ARグラス",
     "price": 25190
   },
+  "B0GQZVG4MD": {
+    "first_seen": "2026-11-10",
+    "first_seen_at": "2026-11-10T15:15:03+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
+    "percent_off": 13,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 77960
+  },
   "B0FFT61X6F": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T00:15:51+09:00",
@@ -2864,6 +2874,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8980
+  },
+  "B0H25PNF9J": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-04",
+    "title": "【セット買い】Amazon Fire TV Stick HD + Amazon Fire TV Soundbar Plus",
+    "percent_off": 50,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 20780
   },
   "B0GSHC4PWG": {
     "first_seen": "2026-11-27",
@@ -3850,6 +3870,36 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0HJBBZBQQ": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T13:15:25+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 70000
+  },
+  "B0GQW2J67Z": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T22:15:06+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 133800
+  },
+  "B0GRTX5F2S": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-04",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 146380
+  },
   "B0H3281V2P": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T07:13:41+09:00",
@@ -3859,16 +3909,6 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 4980
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T09:15:07+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 15,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1850
   },
   "B0FBH9TGNL": {
     "first_seen": "2026-11-27",
@@ -4436,16 +4476,6 @@
     "genre": "モバイルバッテリー",
     "price": 8990
   },
-  "B0CM66LY5F": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器 / 旅行 / 持ち運び 充電器 / magsafe充電器 / apple watch 充電器 / Qi2 15W / magsafe対応 / Airpods充電 / iPhone 18 / 17 / 16 / 15シリーズ",
-    "percent_off": 40,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 8990
-  },
   "B0D53YVF2F": {
     "first_seen": "2026-11-08",
     "first_seen_at": "2026-11-08T22:14:53+09:00",
@@ -4740,16 +4770,6 @@
       }
     ]
   },
-  "B0DW2SYD5H": {
-    "first_seen": "2026-08-15",
-    "first_seen_at": "2026-08-15T20:37:29+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Anker Zolo Wireless Charger (Magnetic, Pad) ブラック | ブラック Qi2対応 マグネット式 ワイヤレス充電/ワイヤレス出力 iPhone MagSafe対応 iPhone 18 / 18 / 17 / 16 / 14 シリーズ対応 Pixel10非対応",
-    "percent_off": 23,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2290
-  },
   "B0CFPL6CFY": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -5000,16 +5020,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 4650
-  },
-  "B0GQZVG4MD": {
-    "first_seen": "2026-11-10",
-    "first_seen_at": "2026-11-10T15:15:03+09:00",
-    "last_seen": "2026-12-02",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
-    "percent_off": 13,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 77960
   },
   "B0DYC5NRM7": {
     "first_seen": "2026-11-27",
@@ -7589,16 +7599,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 2968
-  },
-  "B0H25PNF9J": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-11-28",
-    "title": "【セット買い】Amazon Fire TV Stick HD + Amazon Fire TV Soundbar Plus",
-    "percent_off": 50,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 20780
   },
   "B0H262JBF7": {
     "first_seen": "2026-11-27",
