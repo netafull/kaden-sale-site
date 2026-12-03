@@ -794,6 +794,27 @@
     "genre": "Apple製品",
     "price": 9480
   },
+  "B0D3J7HJYN": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T15:14:31+09:00",
+    "last_seen": "2026-12-03",
+    "title": "Apple 13インチiPad Pro（M5）用Magic Keyboard - 日本語 - ブラック ​​​​​​​",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 59800,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-04",
+        "title": "Apple 13インチiPad Pro（M5）用Magic Keyboard - 日本語 - ブラック ​​​​​​​",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 8
+      }
+    ]
+  },
   "B0GQW2939K": {
     "first_seen": "2026-10-31",
     "first_seen_at": "2026-10-31T20:16:18+09:00",
@@ -1163,10 +1184,10 @@
     "first_seen_at": "2026-11-09T22:14:55+09:00",
     "last_seen": "2026-12-03",
     "title": "JBL LIVE BEAM 3 ワイヤレスイヤホン スマート充電ケース/LDAC対応ハイレゾ/マルチポイント/ハイブリッド ノイズキャンセリング/IP55防水/ワイヤレス充電対応/ブラック/JBLLIVEBEAM3BLK",
-    "percent_off": 54,
+    "percent_off": 52,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12800
+    "price": 13400
   },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
@@ -3006,16 +3027,6 @@
     "genre": "Amazonデバイス",
     "price": 29980
   },
-  "B0CFPL6CFY": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Amazon Kindle Paperwhite (16GB) 7インチディスプレイ、色調調節ライト、12週間持続バッテリー、広告なし、ブラック",
-    "percent_off": 25,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 20980
-  },
   "B0FBSC6CPR": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3806,6 +3817,16 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0CFPL6CFY": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-03",
+    "title": "Amazon Kindle Paperwhite (16GB) 7インチディスプレイ、色調調節ライト、12週間持続バッテリー、広告なし、ブラック",
+    "percent_off": 25,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 20980
   },
   "B0CWG4SBRY": {
     "first_seen": "2026-11-28",
@@ -5025,27 +5046,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 4144
-  },
-  "B0D3J7HJYN": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T15:14:31+09:00",
-    "last_seen": "2026-12-02",
-    "title": "Apple 13インチiPad Pro（M5）用Magic Keyboard - 日本語 - ブラック ​​​​​​​",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 59800,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-04",
-        "title": "Apple 13インチiPad Pro（M5）用Magic Keyboard - 日本語 - ブラック ​​​​​​​",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 8
-      }
-    ]
   },
   "B0BWF2SW7B": {
     "first_seen": "2026-12-02",
