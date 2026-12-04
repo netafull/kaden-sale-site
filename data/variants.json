@@ -690,7 +690,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2024 iMac 8 コア CPU、8 コア GPU の M4 チ",
-   "last_sweep_at": "2026-12-04T05:07:27+09:00",
+   "last_sweep_at": "2026-12-04T12:07:22+09:00",
    "members": {
     "B0DL6MTB5K": {
      "last_seen": "2026-12-04",
@@ -714,8 +714,8 @@
     },
     "B0DL72ZHHF": {
      "last_seen": "2026-12-04",
-     "pct": 0,
-     "points_pct": 1
+     "pct": 5,
+     "points_pct": 0
     },
     "B0DL75NDN8": {
      "last_seen": "2026-12-04",
@@ -944,7 +944,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air (M4) 用Magic Keyboard",
-   "last_sweep_at": "2026-12-04T05:07:27+09:00",
+   "last_sweep_at": "2026-12-04T12:07:22+09:00",
    "members": {
     "B0DZ7YJC17": {
      "last_seen": "2026-12-04",
@@ -1434,7 +1434,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：P",
-   "last_sweep_at": "2026-12-04T05:07:27+09:00",
+   "last_sweep_at": "2026-12-04T12:07:22+09:00",
    "members": {
     "B0FQFJN864": {
      "last_seen": "2026-12-04",
@@ -2663,13 +2663,13 @@
    "members": {
     "B0FQFQDN6K": {
      "last_seen": "2026-12-04",
-     "pct": 21,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0FRZ3SZWX": {
      "last_seen": "2026-12-04",
-     "pct": 19,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     }
    },
    "no_variations": false,
