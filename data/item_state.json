@@ -664,16 +664,6 @@
     "genre": "Apple製品",
     "price": 116800
   },
-  "B0GR1FMTNG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - シルバー",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 284800
-  },
   "B0GR1LGT2H": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -729,16 +719,6 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-05",
     "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSD、12MPセンターフレームカメラ、Touch ID - スターライト + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 312680
-  },
-  "B0GRTVCFM7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
     "percent_off": 10,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1084,7 +1064,7 @@
     "percent_off": 54,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12980
+    "price": 12800
   },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
@@ -1269,6 +1249,16 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 22000
+  },
+  "B0DW3TKWWN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T05:13:17+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 アウトドア/災害/緊急用の便利グッズ メーカー保証2年 ブラック BPB024fqBK",
+    "percent_off": 62,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 2276
   },
   "B0F4VK5HY6": {
     "first_seen": "2026-11-28",
@@ -1533,11 +1523,11 @@
     "genre": "モバイルバッテリー",
     "price": 2136
   },
-  "B0H1BTP834": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
+  "B0H1BYKWRV": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-05",
-    "title": "エレコム モバイルバッテリー 10000mAh 大容量 急速充電 軽量 小型 残量表示 LEDパネル 22.5W PD対応 PPS対応 USB-C USB-A 2ポート パススルー充電 PSE認証 iPhone iPad ブラック EC-C65LBK",
+    "title": "エレコム モバイルバッテリー 10000mAh 大容量 急速充電 軽量 小型 残量表示 LEDパネル 22.5W PD対応 PPS対応 USB-C USB-A 2ポート パススルー充電 PSE認証 iPhone iPad しろちゃん EC-C65LWF",
     "percent_off": 18,
     "brand": "エレコム(ELECOM)",
     "genre": "モバイルバッテリー",
@@ -2099,6 +2089,16 @@
     "genre": "充電器",
     "price": 1790
   },
+  "B0H3281V2P": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T07:13:41+09:00",
+    "last_seen": "2026-12-05",
+    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
+    "percent_off": 17,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 4980
+  },
   "B0CZN9XSDM": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2169,6 +2169,16 @@
     "genre": "SSD・メモリーカード",
     "price": 3867
   },
+  "B0GF26RSYQ": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": 35,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 2590
+  },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -2189,16 +2199,6 @@
         "percent_off": 34
       }
     ]
-  },
-  "B0GF24NN7N": {
-    "first_seen": "2026-10-05",
-    "first_seen_at": "2026-10-05T21:14:52+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ホワイト - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": 35,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 2590
   },
   "B0F7X3VJ99": {
     "first_seen": "2026-08-02",
@@ -2594,11 +2594,11 @@
       }
     ]
   },
-  "B0BWF2SW7B": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T08:13:18+09:00",
+  "B0BWF2TM8R": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T22:13:24+09:00",
     "last_seen": "2026-12-05",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265S Music White 【日本正規品】",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265S Music Black 【日本正規品】",
     "percent_off": 18,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
@@ -2805,16 +2805,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8980
-  },
-  "B0H25PNF9J": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "【セット買い】Amazon Fire TV Stick HD + Amazon Fire TV Soundbar Plus",
-    "percent_off": 50,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 20780
   },
   "B0GSHC4PWG": {
     "first_seen": "2026-11-27",
@@ -3590,21 +3580,21 @@
     "genre": "キーボード・マウス",
     "price": 11968
   },
-  "B0B3QNMDWB": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T22:13:32+09:00",
+  "B0B3R84VG4": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-05",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ホワイト R3SA41",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ブラック R3SA31",
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 20757
   },
-  "B0B3Q4XJST": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
+  "B0B3QG8B45": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-05",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ブラック R3SC31",
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
@@ -3801,6 +3791,86 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0GR1FMTNG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - シルバー",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 284800
+  },
+  "B0GRTVCFM7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 312680
+  },
+  "B0H1BTP834": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
+    "last_seen": "2026-12-05",
+    "title": "エレコム モバイルバッテリー 10000mAh 大容量 急速充電 軽量 小型 残量表示 LEDパネル 22.5W PD対応 PPS対応 USB-C USB-A 2ポート パススルー充電 PSE認証 iPhone iPad ブラック EC-C65LBK",
+    "percent_off": 18,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 2465
+  },
+  "B0GF24NN7N": {
+    "first_seen": "2026-10-05",
+    "first_seen_at": "2026-10-05T21:14:52+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ホワイト - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": 35,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 2590
+  },
+  "B0BWF2SW7B": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T08:13:18+09:00",
+    "last_seen": "2026-12-05",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265S Music White 【日本正規品】",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 49800
+  },
+  "B0H25PNF9J": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "【セット買い】Amazon Fire TV Stick HD + Amazon Fire TV Soundbar Plus",
+    "percent_off": 50,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 20780
+  },
+  "B0B3QNMDWB": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T22:13:32+09:00",
+    "last_seen": "2026-12-05",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ホワイト R3SA41",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20757
+  },
+  "B0B3Q4XJST": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-05",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20009
   },
   "B0FL2KNHYM": {
     "first_seen": "2026-11-28",
@@ -4278,16 +4348,6 @@
       }
     ]
   },
-  "B0H1BYKWRV": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "エレコム モバイルバッテリー 10000mAh 大容量 急速充電 軽量 小型 残量表示 LEDパネル 22.5W PD対応 PPS対応 USB-C USB-A 2ポート パススルー充電 PSE認証 iPhone iPad しろちゃん EC-C65LWF",
-    "percent_off": 18,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 2465
-  },
   "B0FTZ4KG4Y": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T22:13:18+09:00",
@@ -4418,16 +4478,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 42491
-  },
-  "B0BWF2TM8R": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T22:13:24+09:00",
-    "last_seen": "2026-12-04",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265S Music Black 【日本正規品】",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 49800
   },
   "B0GQLM2HG7": {
     "first_seen": "2026-11-18",
@@ -4582,16 +4632,6 @@
     "genre": "Apple製品",
     "price": 168800
   },
-  "B0GF26RSYQ": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": 35,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 2590
-  },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:14:07+09:00",
@@ -4623,26 +4663,6 @@
       }
     ]
   },
-  "B0B3R84VG4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ブラック R3SA31",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20757
-  },
-  "B0B3QG8B45": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ブラック R3SC31",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20009
-  },
   "B0GJTXZHDX": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -4673,16 +4693,6 @@
         "percent_off": 35
       }
     ]
-  },
-  "B0H3281V2P": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T07:13:41+09:00",
-    "last_seen": "2026-12-04",
-    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
-    "percent_off": 17,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 4980
   },
   "B09QMCFQJL": {
     "first_seen": "2026-12-02",
@@ -6474,16 +6484,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 136900
-  },
-  "B0DW3TKWWN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T05:13:17+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 アウトドア/災害/緊急用の便利グッズ メーカー保証2年 ブラック BPB024fqBK",
-    "percent_off": 62,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 2276
   },
   "B0F4VW6DFG": {
     "first_seen": "2026-11-27",
