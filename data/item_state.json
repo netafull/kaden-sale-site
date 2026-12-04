@@ -1893,11 +1893,11 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0GMWY26HF": {
+  "B0GMWY5SFS": {
     "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
     "last_seen": "2026-12-05",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
     "percent_off": 19,
     "brand": "CIO",
     "genre": "モバイルバッテリー",
@@ -1982,16 +1982,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 5980
-  },
-  "B098SQSRRV": {
-    "first_seen": "2026-07-31",
-    "first_seen_at": "2026-07-31T12:00:00+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
-    "percent_off": 63,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 973
   },
   "B0C3ZC4QWG": {
     "first_seen": "2026-11-27",
@@ -2409,11 +2399,11 @@
     "genre": "充電器",
     "price": 1583
   },
-  "B0F43NCQ25": {
+  "B0F43RNTYH": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
     "last_seen": "2026-12-05",
-    "title": "エレコム 充電器 100W 3ポート Type-C USB-A USB PD対応 スイング式プラグ採用 ブラック EC-AC104100BK",
+    "title": "エレコム 充電器 100W 3ポート Type-C USB PD対応 スイング式プラグ採用 ブラック EC-AC113100BK",
     "percent_off": 19,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
@@ -2832,16 +2822,6 @@
     "genre": "スマートウォッチ",
     "price": 41809
   },
-  "B0DDCR5WYQ": {
-    "first_seen": "2026-11-03",
-    "first_seen_at": "2026-11-03T12:15:59+09:00",
-    "last_seen": "2026-12-05",
-    "title": "ガーミン(GARMIN) フラッグシップモデル fenix 8 Sapphire AMOLED 47mm Ti Carbon Gray DLC/Black マルチスポーツGPSウォッチ【AMOLEDディスプレイ】 【ランニング・ゴルフ・登山・サイクリング等30種類以上対応】【Android/iOS対応】【Suica機能搭載】【ビジネスシーンもOK】【日本正規品】心電図(ECG)アプリ対応モデル",
-    "percent_off": 28,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 104035
-  },
   "B0CJB8RYWK": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T00:14:34+09:00",
@@ -2912,6 +2892,16 @@
     "genre": "スマートウォッチ",
     "price": 49800
   },
+  "B0GX8BVR4L": {
+    "first_seen": "2026-11-01",
+    "first_seen_at": "2026-11-01T19:15:08+09:00",
+    "last_seen": "2026-12-05",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 21,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 21470
+  },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -2952,27 +2942,6 @@
     "brand": "シャオミ(Xiaomi)",
     "genre": "スマートウォッチ",
     "price": 6480
-  },
-  "B0H24M3VXL": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-12-05",
-    "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 心拍数 ブラック",
-    "percent_off": 20,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 25110,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-10",
-        "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 1.82インチ大画面 2500nits高輝度 10日間ロングバッテリー ワークアウト GPS内蔵 転倒検知 健康管理 心拍数 睡眠 情緒測定 iOS/アンドロイド対応 ブラック",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      }
-    ]
   },
   "B0BWF2TM8R": {
     "first_seen": "2026-12-01",
@@ -3135,16 +3104,6 @@
     "genre": "XR・ARグラス",
     "price": 37380
   },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-05",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
-  },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3176,16 +3135,6 @@
       }
     ]
   },
-  "B0DKLDS8T7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グレーシャーホワイト",
-    "percent_off": 58,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
-  },
   "B09B2PF8S4": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T13:13:36+09:00",
@@ -3206,26 +3155,36 @@
     "genre": "Amazonデバイス",
     "price": 5980
   },
-  "B0H262JBF7": {
+  "B0G2TQZMY1": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-05",
-    "title": "【セット買い】Amazon Fire TV Stick 4K Plus + Amazon Fire TV Soundbar Plus",
-    "percent_off": 50,
+    "title": "Amazon Fire TV Stick 4K Plus | 映画館のような4K体験 | ストリーミングメディアプレイヤー",
+    "percent_off": 46,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 23780,
+    "price": 6980,
     "past": [
       {
         "first_seen": "2026-11-04",
-        "last_seen": "2026-11-05",
-        "title": "【セット買い】Amazon Fire TV Stick 4K Plus + Amazon Fire TV Soundbar Plus",
+        "last_seen": "2026-11-12",
+        "title": "Amazon Fire TV Stick 4K Plus | 映画館のような4K体験 | ストリーミングメディアプレイヤー",
         "brand": null,
         "genre": null,
         "price": null,
-        "percent_off": 28
+        "percent_off": 46
       }
     ]
+  },
+  "B0DKLWZY2Z": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
+    "percent_off": 40,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
   },
   "B0DYC1LM11": {
     "first_seen": "2026-11-28",
@@ -3236,27 +3195,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 23980
-  },
-  "B0H25V3WSP": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T01:13:45+09:00",
-    "last_seen": "2026-12-05",
-    "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
-    "percent_off": 39,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 27780,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 27
-      }
-    ]
   },
   "B0C7K814LB": {
     "first_seen": "2026-11-28",
@@ -4172,6 +4110,129 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0GMWY26HF": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "last_seen": "2026-12-05",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": 19,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6980
+  },
+  "B098SQSRRV": {
+    "first_seen": "2026-07-31",
+    "first_seen_at": "2026-07-31T12:00:00+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
+    "percent_off": 63,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 973
+  },
+  "B0F43NCQ25": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "エレコム 充電器 100W 3ポート Type-C USB-A USB PD対応 スイング式プラグ採用 ブラック EC-AC104100BK",
+    "percent_off": 19,
+    "brand": "エレコム(ELECOM)",
+    "genre": "充電器",
+    "price": 4445
+  },
+  "B0DDCR5WYQ": {
+    "first_seen": "2026-11-03",
+    "first_seen_at": "2026-11-03T12:15:59+09:00",
+    "last_seen": "2026-12-05",
+    "title": "ガーミン(GARMIN) フラッグシップモデル fenix 8 Sapphire AMOLED 47mm Ti Carbon Gray DLC/Black マルチスポーツGPSウォッチ【AMOLEDディスプレイ】 【ランニング・ゴルフ・登山・サイクリング等30種類以上対応】【Android/iOS対応】【Suica機能搭載】【ビジネスシーンもOK】【日本正規品】心電図(ECG)アプリ対応モデル",
+    "percent_off": 28,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 104035
+  },
+  "B0H24M3VXL": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-05",
+    "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 心拍数 ブラック",
+    "percent_off": 20,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 25110,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-10",
+        "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 1.82インチ大画面 2500nits高輝度 10日間ロングバッテリー ワークアウト GPS内蔵 転倒検知 健康管理 心拍数 睡眠 情緒測定 iOS/アンドロイド対応 ブラック",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      }
+    ]
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-05",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
+  },
+  "B0DKLDS8T7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グレーシャーホワイト",
+    "percent_off": 58,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
+  },
+  "B0H262JBF7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "【セット買い】Amazon Fire TV Stick 4K Plus + Amazon Fire TV Soundbar Plus",
+    "percent_off": 50,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 23780,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-05",
+        "title": "【セット買い】Amazon Fire TV Stick 4K Plus + Amazon Fire TV Soundbar Plus",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 28
+      }
+    ]
+  },
+  "B0H25V3WSP": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T01:13:45+09:00",
+    "last_seen": "2026-12-05",
+    "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
+    "percent_off": 39,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 27780,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 27
+      }
+    ]
+  },
   "B0FK4L1S7C": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -4181,16 +4242,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 6454
-  },
-  "B0DKLWZY2Z": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
-    "percent_off": 40,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
   },
   "B0H3281V2P": {
     "first_seen": "2026-11-27",
@@ -4524,16 +4575,6 @@
     "genre": "スマートウォッチ",
     "price": 49800
   },
-  "B0GX8BVR4L": {
-    "first_seen": "2026-11-01",
-    "first_seen_at": "2026-11-01T19:15:08+09:00",
-    "last_seen": "2026-12-04",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 21,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 21470
-  },
   "B0BWF2F98K": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T22:13:23+09:00",
@@ -4808,16 +4849,6 @@
     "genre": "充電器",
     "price": 1178
   },
-  "B0F43RNTYH": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-04",
-    "title": "エレコム 充電器 100W 3ポート Type-C USB PD対応 スイング式プラグ採用 ブラック EC-AC113100BK",
-    "percent_off": 19,
-    "brand": "エレコム(ELECOM)",
-    "genre": "充電器",
-    "price": 4445
-  },
   "B0DYD1R49S": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T10:14:37+09:00",
@@ -5032,27 +5063,6 @@
     "genre": "モニター・ディスプレイ",
     "price": 33500
   },
-  "B0G2TQZMY1": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Amazon Fire TV Stick 4K Plus | 映画館のような4K体験 | ストリーミングメディアプレイヤー",
-    "percent_off": 46,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 6980,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "Amazon Fire TV Stick 4K Plus | 映画館のような4K体験 | ストリーミングメディアプレイヤー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 46
-      }
-    ]
-  },
   "B0GJTXZHDX": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -5224,16 +5234,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 172900
-  },
-  "B0GMWY5SFS": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
-    "last_seen": "2026-12-04",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": 19,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6980
   },
   "B0DGHQ71DD": {
     "first_seen": "2026-11-30",
