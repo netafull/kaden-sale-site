@@ -3315,8 +3315,8 @@
     },
     "B0GXXRKR2V": {
      "last_seen": "2026-12-04",
-     "pct": 9,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GXXSZPGR": {
      "last_seen": "2026-11-29",
@@ -5154,7 +5154,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレス",
-   "last_sweep_at": "2026-12-04T13:07:14+09:00",
+   "last_sweep_at": "2026-12-04T20:07:22+09:00",
    "members": {
     "B0DGJ63QY8": {
      "last_seen": "2026-12-04",
