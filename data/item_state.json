@@ -381,11 +381,11 @@
     "genre": "Apple製品",
     "price": 222680
   },
-  "B0HJB9GLPB": {
+  "B0HJBBZBQQ": {
     "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T14:15:01+09:00",
+    "first_seen_at": "2026-11-20T13:15:25+09:00",
     "last_seen": "2026-12-05",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -473,6 +473,16 @@
         "percent_off": null
       }
     ]
+  },
+  "B0HJB9GLPB": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T14:15:01+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 70000
   },
   "B0FQG234S7": {
     "first_seen": "2026-11-30",
@@ -654,6 +664,16 @@
     "genre": "Apple製品",
     "price": 116800
   },
+  "B0GR1FMTNG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - シルバー",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 284800
+  },
   "B0GR1LGT2H": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -709,6 +729,16 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-05",
     "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSD、12MPセンターフレームカメラ、Touch ID - スターライト + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 312680
+  },
+  "B0GRTVCFM7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
     "percent_off": 10,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1128,16 +1158,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 9990
   },
-  "B0FL2KNHYM": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
-    "percent_off": 33,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 39999
-  },
   "B0FCSGGHLL": {
     "first_seen": "2026-07-24",
     "first_seen_at": "2026-07-24T12:00:00+09:00",
@@ -1552,6 +1572,16 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 7480
+  },
+  "B0GR9HWYZ8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Anker MagGo Power Bank 2 Pro メタリックグレー 10000mAh Qi25W MagSafeモバイルバッテリー | 【釘を刺しても燃えない】MagSafeモバイルバッテリー PSE認証済 安全 冷却ファン 最大出力25W マグセーフ マグネット式ワイヤレス充電対応 薄型 大容量 折りたたみ式スタンド iPhone 18 / 17 / 16 / 15 シリーズ対応",
+    "percent_off": 15,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 14440
   },
   "B0GTLRMFJZ": {
     "first_seen": "2026-11-27",
@@ -2029,21 +2059,21 @@
     "genre": "充電器",
     "price": 3980
   },
-  "B0FH2981XZ": {
-    "first_seen": "2026-11-15",
-    "first_seen_at": "2026-11-15T23:15:05+09:00",
+  "B0FK4LRZQH": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-05",
-    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 サンドホワイト",
+    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
     "percent_off": 18,
     "brand": "Belkin",
     "genre": "充電器",
     "price": 14680
   },
-  "B0FK4L5BW2": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T00:13:29+09:00",
+  "B0FK4L1S7C": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-05",
-    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ホワイト",
+    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブラック",
     "percent_off": 18,
     "brand": "Belkin",
     "genre": "充電器",
@@ -2200,6 +2230,16 @@
     "genre": "モニター・ディスプレイ",
     "price": 13480
   },
+  "B0FPF1HGT8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Dell S2725DC 27インチ モニター | 無輝点3年保証/QHD/IPS,非光沢/USB-Cx1,HDMIx1,DP1.4x1/sRGB 99%/縦横回転,高さ調整/1ms,144Hz/AMD FreeSync/内蔵スピーカー",
+    "percent_off": 20,
+    "brand": "Dell",
+    "genre": "モニター・ディスプレイ",
+    "price": 27980
+  },
   "B0CPXQQLL2": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2261,6 +2301,16 @@
     "genre": "スマートホーム",
     "price": 6580
   },
+  "B0CL4R54X4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-05",
+    "title": "SwitchBot 気化式加湿器 省エネ お子さまやペットにもやさしい 大容量 4.5L 上から給水 18dB静音 抗菌 スマートホーム Alexa | 加湿量750ml/h・21畳対応・最大22.5時間稼働・フィルター自動乾燥・フィルター洗濯機可・Google Home / Siri対応",
+    "percent_off": 30,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 13860
+  },
   "B0DHCY37HY": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T19:13:52+09:00",
@@ -2281,16 +2331,6 @@
         "percent_off": 26
       }
     ]
-  },
-  "B0CL4R54X4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-05",
-    "title": "SwitchBot 気化式加湿器 省エネ お子さまやペットにもやさしい 大容量 4.5L 上から給水 18dB静音 抗菌 スマートホーム Alexa | 加湿量750ml/h・21畳対応・最大22.5時間稼働・フィルター自動乾燥・フィルター洗濯機可・Google Home / Siri対応",
-    "percent_off": 30,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 13860
   },
   "B07B7NXV4R": {
     "first_seen": "2026-07-30",
@@ -2371,16 +2411,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 1680
-  },
-  "B07Y6H32B6": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-05",
-    "title": "SwitchBot 加湿器 超音波式 Alexa 大容量 3.5L 上から給水 6-15畳対応 アロマ対応 静音 スマート家電 空焚き防止 | 除菌フィルター・最大48時間連続稼働・アプリ自動制御・Echo / Google Home / HomePod / Siri対応",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 5508
   },
   "B0CR3WTRD4": {
     "first_seen": "2026-11-27",
@@ -2539,7 +2569,7 @@
     "last_seen": "2026-12-05",
     "title": "Xiaomi REDMI Watch 6 Lite シャオミスマートウォッチ GPS 防水 18日間持続 Bluetooth通話 iPhone対応 | 1.96インチAMOLED大画面 1500nits 常時表示 着信通知 自動輝度調整 超狭額ベゼル 薄型 軽量 5システムGNSS iPhone/Android対応 5ATM スイムトラッキング 150種スポーツ 24時間健康管理 心拍数 ストレス",
     "percent_off": 19,
-    "brand": "Xiaomi",
+    "brand": "シャオミ(Xiaomi)",
     "genre": "スマートウォッチ",
     "price": 6480
   },
@@ -2766,16 +2796,6 @@
       }
     ]
   },
-  "B0DKLDS8T7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グレーシャーホワイト",
-    "percent_off": 58,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
-  },
   "B09B2PF8S4": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T13:13:36+09:00",
@@ -2785,6 +2805,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8980
+  },
+  "B0H25PNF9J": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "【セット買い】Amazon Fire TV Stick HD + Amazon Fire TV Soundbar Plus",
+    "percent_off": 50,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 20780
   },
   "B0GSHC4PWG": {
     "first_seen": "2026-11-27",
@@ -2816,6 +2846,16 @@
         "percent_off": 28
       }
     ]
+  },
+  "B0DKLWZY2Z": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
+    "percent_off": 40,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
   },
   "B0DYC1LM11": {
     "first_seen": "2026-11-28",
@@ -3670,6 +3710,16 @@
     "genre": "キーボード・マウス",
     "price": 1850
   },
+  "B0HJCLWQJN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "エレコム メカニカルキーボード Leggero 有線 フルサイズ 静音軸 Nキーロールオーバー対応 5000万回高耐久スイッチ採用 グレー TK-MC51UKPAGY",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 9330
+  },
   "B0BHL1ZCY9": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -3751,6 +3801,56 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0FL2KNHYM": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
+    "percent_off": 33,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 39999
+  },
+  "B0FH2981XZ": {
+    "first_seen": "2026-11-15",
+    "first_seen_at": "2026-11-15T23:15:05+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 サンドホワイト",
+    "percent_off": 18,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 14680
+  },
+  "B0FK4L5BW2": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T00:13:29+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ホワイト",
+    "percent_off": 18,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 6454
+  },
+  "B07Y6H32B6": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-12-05",
+    "title": "SwitchBot 加湿器 超音波式 Alexa 大容量 3.5L 上から給水 6-15畳対応 アロマ対応 静音 スマート家電 空焚き防止 | 除菌フィルター・最大48時間連続稼働・アプリ自動制御・Echo / Google Home / HomePod / Siri対応",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 5508
+  },
+  "B0DKLDS8T7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グレーシャーホワイト",
+    "percent_off": 58,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
   },
   "B09PBPVVB6": {
     "first_seen": "2026-12-04",
@@ -3892,16 +3992,6 @@
     "genre": "充電器",
     "price": 3340
   },
-  "B0FK4L1S7C": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブラック",
-    "percent_off": 18,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 6454
-  },
   "B0F8VNSTYC": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T22:13:32+09:00",
@@ -3911,16 +4001,6 @@
     "brand": "Anker",
     "genre": "モニター・ディスプレイ",
     "price": 29990
-  },
-  "B0FPF1HGT8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Dell S2725DC 27インチ モニター | 無輝点3年保証/QHD/IPS,非光沢/USB-Cx1,HDMIx1,DP1.4x1/sRGB 99%/縦横回転,高さ調整/1ms,144Hz/AMD FreeSync/内蔵スピーカー",
-    "percent_off": 20,
-    "brand": "Dell",
-    "genre": "モニター・ディスプレイ",
-    "price": 27980
   },
   "B0F8VWZ2J6": {
     "first_seen": "2026-11-28",
@@ -4502,26 +4582,6 @@
     "genre": "Apple製品",
     "price": 168800
   },
-  "B0GR9HWYZ8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Anker MagGo Power Bank 2 Pro メタリックグレー 10000mAh Qi25W MagSafeモバイルバッテリー | 【釘を刺しても燃えない】MagSafeモバイルバッテリー PSE認証済 安全 冷却ファン 最大出力25W マグセーフ マグネット式ワイヤレス充電対応 薄型 大容量 折りたたみ式スタンド iPhone 18 / 17 / 16 / 15 シリーズ対応",
-    "percent_off": 15,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 14440
-  },
-  "B0FK4LRZQH": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
-    "percent_off": 18,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 14680
-  },
   "B0GF26RSYQ": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -4582,16 +4642,6 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 20009
-  },
-  "B0HJCLWQJN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "エレコム メカニカルキーボード Leggero 有線 フルサイズ 静音軸 Nキーロールオーバー対応 5000万回高耐久スイッチ採用 グレー TK-MC51UKPAGY",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 9330
   },
   "B0GJTXZHDX": {
     "first_seen": "2026-08-07",
@@ -4655,16 +4705,6 @@
       }
     ]
   },
-  "B0H25PNF9J": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "【セット買い】Amazon Fire TV Stick HD + Amazon Fire TV Soundbar Plus",
-    "percent_off": 50,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 20780
-  },
   "B0CTMSH4BK": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -4715,16 +4755,6 @@
     "genre": "Amazonデバイス",
     "price": 8980
   },
-  "B0DKLWZY2Z": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
-    "percent_off": 40,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
-  },
   "B0DNJTKMQR": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -4744,16 +4774,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 40260
-  },
-  "B0HJBBZBQQ": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T13:15:25+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 70000
   },
   "B0HM6NDKWB": {
     "first_seen": "2026-12-03",
@@ -5541,26 +5561,6 @@
     "brand": "Amazfit",
     "genre": "スマートウォッチ",
     "price": 14218
-  },
-  "B0GR1FMTNG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - シルバー",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 284800
-  },
-  "B0GRTVCFM7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-03",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、24GBユニファイドメモリ、1TB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 312680
   },
   "B0C8XXJP8Q": {
     "first_seen": "2026-12-03",
