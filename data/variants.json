@@ -1646,8 +1646,8 @@
     },
     "B0HJB1RSC8": {
      "last_seen": "2026-12-06",
-     "pct": 15,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB41D4Q": {
      "last_seen": "2026-12-06",
@@ -1706,13 +1706,13 @@
     },
     "B0HM6X4Q9B": {
      "last_seen": "2026-12-06",
-     "pct": 15,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6XCJ43": {
      "last_seen": "2026-12-06",
-     "pct": 15,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6Z8PSG": {
      "last_seen": "2026-12-06",
@@ -5258,15 +5258,15 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレス",
-   "last_sweep_at": "2026-12-05T22:07:21+09:00",
+   "last_sweep_at": "2026-12-06T05:07:15+09:00",
    "members": {
     "B0DGJ63QY8": {
-     "last_seen": "2026-12-05",
+     "last_seen": "2026-12-06",
      "pct": null,
      "points_pct": null
     },
     "B0DGJBNYVY": {
-     "last_seen": "2026-12-05",
+     "last_seen": "2026-12-06",
      "pct": null,
      "points_pct": null
     },
