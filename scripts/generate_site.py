@@ -601,6 +601,22 @@ def render_history_row(r: dict) -> str:
 </li>"""
 
 
+def brand_canonical_genre_url(brand: dict, genre_data: list[dict] | None) -> str | None:
+    """ブランドページと同じslugのジャンルページが実在するとき、そのURLを返す。
+
+    「Amazonデバイス」のようにブランドとジャンルで同じ題材のページが二つあり、
+    タイトルも説明文も同じになる。URLは消さず、ブランド側の canonical を
+    ジャンル側に向けて重複を解消する(genre_data に無い=ページが生成されない
+    ときは何もしない)。
+    """
+    if not genre_data:
+        return None
+    if any(g.get("slug") == brand["slug"] for g in genre_data):
+        site_url = CONFIG.get("site_url", "")
+        return f"{site_url}genres/{brand['slug']}/"
+    return None
+
+
 def generate_brand_page(
     brand: dict,
     data: dict,
@@ -618,6 +634,7 @@ def generate_brand_page(
     updated = fetched.strftime("%Y年%m月%d日 %H:%M")
     site_url = CONFIG.get("site_url", "")
     page_url = f"{site_url}brands/{brand['slug']}/"
+    canonical_url = brand_canonical_genre_url(brand, genre_data) or page_url
     name = brand["name"]
     page_title = f"{name}のセール・値下げ情報｜{CONFIG['site_title']}"
     meta_description = (
@@ -729,7 +746,7 @@ gtag('config', '{esc(ga_id)}');
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(page_title)}</title>
 <meta name="description" content="{esc(meta_description)}">
-<link rel="canonical" href="{esc(page_url)}">
+<link rel="canonical" href="{esc(canonical_url)}">
 {gsv_tag}
 {ga_tag}
 {adsense_tag}
@@ -738,7 +755,7 @@ gtag('config', '{esc(ga_id)}');
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(page_title)}">
 <meta property="og:description" content="{esc(meta_description)}">
-<meta property="og:url" content="{esc(page_url)}">
+<meta property="og:url" content="{esc(canonical_url)}">
 <meta property="og:site_name" content="{esc(CONFIG["site_title"])}">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:image" content="{esc(site_url)}assets/ogp.jpg">
@@ -1326,7 +1343,17 @@ def generate_sitemap(
     genre_data: list[dict] | None = None,
 ) -> str:
     site_url = CONFIG.get("site_url", "")
-    lastmod = data["fetched_at"][:10]
+    # lastmodはJST(サイトの表示と同じ日付)。全件同じ値にする方式は変えない
+    lastmod = (
+        datetime.datetime.fromisoformat(data["fetched_at"])
+        .astimezone(datetime.timezone(datetime.timedelta(hours=9)))
+        .date()
+        .isoformat()
+    )
+    # canonicalをジャンル側に向けたブランドページはsitemapに載せない
+    brand_data = [
+        b for b in (brand_data or []) if not brand_canonical_genre_url(b, genre_data)
+    ]
     brand_urls = ""
     if brand_data:
         brand_urls = "".join(
@@ -1376,6 +1403,12 @@ WIDGET_JS = r"""(function () {
 
   function fmtYen(n) {
     return "¥" + Math.round(n).toLocaleString("ja-JP");
+  }
+
+  // widget.jsonの値は外部から来るデータ扱い。https://で始まるものだけ
+  // href/srcに入れる(javascript:やdata:を弾く)
+  function safeUrl(u) {
+    return typeof u === "string" && u.indexOf("https://") === 0 ? u : "";
   }
 
   function el(tag, opts) {
@@ -1433,17 +1466,17 @@ WIDGET_JS = r"""(function () {
   }
 
   function renderBookRow(book) {
-    var row = el("a", {
-      className: "kdn-row no-icon",
-      attrs: {
-        href: book.url || "#",
-        target: "_blank",
-        rel: "noopener sponsored",
-      },
-    });
+    var bookUrl = safeUrl(book.url);
+    var row = bookUrl
+      ? el("a", {
+          className: "kdn-row no-icon",
+          attrs: { href: bookUrl, target: "_blank", rel: "noopener sponsored" },
+        })
+      : el("div", { className: "kdn-row" });
 
-    if (book.image) {
-      var img = el("img", { className: "kdn-img", attrs: { src: book.image, alt: "", loading: "lazy" } });
+    var bookImage = safeUrl(book.image);
+    if (bookImage) {
+      var img = el("img", { className: "kdn-img", attrs: { src: bookImage, alt: "", loading: "lazy" } });
       row.appendChild(img);
     } else {
       row.appendChild(el("span", { className: "kdn-ph" }));
@@ -1500,7 +1533,7 @@ WIDGET_JS = r"""(function () {
   }
 
   function render(container, data) {
-    var siteUrl = data.site_url || FALLBACK_SITE_URL;
+    var siteUrl = safeUrl(data.site_url) || safeUrl(FALLBACK_SITE_URL);
     var count = parseInt(container.getAttribute("data-count"), 10);
     if (!count || count < 1 || count > 5) count = 3;
     var books = pickOnePerGenre(data.genres || [], count);
@@ -1514,10 +1547,12 @@ WIDGET_JS = r"""(function () {
     // 見出しに寄せて1つにまとめ、40px分の縦幅を削る。
     // ただし見出しだけではリンクと分からないため、右端に誘導文言を添える
     var itemCount = data.item_count || 0;
-    var head = el("a", {
-      className: "kdn-head no-icon",
-      attrs: { href: siteUrl, target: "_blank", rel: "noopener" },
-    });
+    var head = siteUrl
+      ? el("a", {
+          className: "kdn-head no-icon",
+          attrs: { href: siteUrl, target: "_blank", rel: "noopener" },
+        })
+      : el("div", { className: "kdn-head" });
     head.appendChild(el("span", { text: "⚡ 本日のガジェットセール" }));
     head.appendChild(
       el("span", {
