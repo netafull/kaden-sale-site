@@ -1454,7 +1454,7 @@
     "percent_off": 54,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12980
+    "price": 13000
   },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
@@ -2479,16 +2479,6 @@
     "genre": "充電器",
     "price": 1790
   },
-  "B0H3281V2P": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T07:13:41+09:00",
-    "last_seen": "2026-12-05",
-    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
-    "percent_off": 17,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 4980
-  },
   "B0CZN9XSDM": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2499,15 +2489,15 @@
     "genre": "充電器",
     "price": 723
   },
-  "B0GGYV99SR": {
-    "first_seen": "2026-12-05",
-    "first_seen_at": "2026-12-05T08:14:41+09:00",
+  "B0GGZ5698C": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-05",
-    "title": "Belkin Qi2認証 25W ワイヤレス充電器 3in1充電スタンド iPhone 18・Galaxy S26・Pixel 10 ProXL対応 | Qi2 充電器 最大25W急速充電 冷却ファン搭載、iPhone18〜12対応、磁気ケース推奨、Apple Watch・Galaxy Watch・Pixel Watch対応、ウォッチ充電器別売 2年保証 サンド",
+    "title": "Belkin Qi2認証 25W ワイヤレス充電器 3in1充電スタンド iPhone 18・Galaxy S26・Pixel 10 ProXL対応 | Qi2 充電器 最大25W急速充電 iPhone18〜12対応、磁気ケース推奨、Apple Watch・Galaxy Watch・Pixel Watch対応、ウォッチ充電器別売 2年保証 ブラック",
     "percent_off": 16,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 7509
+    "price": 7564
   },
   "B0FB2F95HY": {
     "first_seen": "2026-11-27",
@@ -2962,27 +2952,6 @@
     "brand": "シャオミ(Xiaomi)",
     "genre": "スマートウォッチ",
     "price": 6480
-  },
-  "B0H24M3VXL": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-12-05",
-    "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 心拍数 ブラック",
-    "percent_off": 20,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 25110,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-10",
-        "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 1.82インチ大画面 2500nits高輝度 10日間ロングバッテリー ワークアウト GPS内蔵 転倒検知 健康管理 心拍数 睡眠 情緒測定 iOS/アンドロイド対応 ブラック",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      }
-    ]
   },
   "B0BWF2TM8R": {
     "first_seen": "2026-12-01",
@@ -4161,6 +4130,47 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0H3281V2P": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T07:13:41+09:00",
+    "last_seen": "2026-12-05",
+    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
+    "percent_off": 17,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 4980
+  },
+  "B0GGYV99SR": {
+    "first_seen": "2026-12-05",
+    "first_seen_at": "2026-12-05T08:14:41+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin Qi2認証 25W ワイヤレス充電器 3in1充電スタンド iPhone 18・Galaxy S26・Pixel 10 ProXL対応 | Qi2 充電器 最大25W急速充電 冷却ファン搭載、iPhone18〜12対応、磁気ケース推奨、Apple Watch・Galaxy Watch・Pixel Watch対応、ウォッチ充電器別売 2年保証 サンド",
+    "percent_off": 16,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 7509
+  },
+  "B0H24M3VXL": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-05",
+    "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 心拍数 ブラック",
+    "percent_off": 20,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 25110,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-10",
+        "title": "【体組成計セット】HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 1.82インチ大画面 2500nits高輝度 10日間ロングバッテリー ワークアウト GPS内蔵 転倒検知 健康管理 心拍数 睡眠 情緒測定 iOS/アンドロイド対応 ブラック",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      }
+    ]
+  },
   "B0F43RNTYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T13:13:36+09:00",
@@ -4170,16 +4180,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
     "price": 4445
-  },
-  "B0GGZ5698C": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Belkin Qi2認証 25W ワイヤレス充電器 3in1充電スタンド iPhone 18・Galaxy S26・Pixel 10 ProXL対応 | Qi2 充電器 最大25W急速充電 iPhone18〜12対応、磁気ケース推奨、Apple Watch・Galaxy Watch・Pixel Watch対応、ウォッチ充電器別売 2年保証 ブラック",
-    "percent_off": 16,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 7564
   },
   "B0DKLWZY2Z": {
     "first_seen": "2026-11-27",
