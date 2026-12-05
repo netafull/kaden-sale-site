@@ -185,7 +185,7 @@ open docs/index.html
 <script src="https://kaden.netaful.jp/widget.js" async></script>
 ```
 
-動作確認用のテストページは `docs/widget-test.html` (`python3 scripts/generate_site.py` 実行時に自動生成される。生成後に `open docs/widget-test.html` で確認可能)。
+動作確認用のテストページは `docs/widget-test.html`。公開物には含めない(workflow で公開前に削除し、ページ自体も noindex) (`python3 scripts/generate_site.py` 実行時に自動生成される。生成後に `open docs/widget-test.html` で確認可能)。
 
 ## 注意事項
 
