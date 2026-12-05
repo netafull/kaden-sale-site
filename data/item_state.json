@@ -9,21 +9,21 @@
     "genre": "Apple製品",
     "price": 18000
   },
-  "B0FQFLWSWZ": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 145900
-  },
   "B0FQG1QPLW": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-06",
     "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 145900
+  },
+  "B0FQFLWSWZ": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T04:13:46+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -471,6 +471,16 @@
     "genre": "Apple製品",
     "price": 222680
   },
+  "B0HJBBZBQQ": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T13:15:25+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 70000
+  },
   "B0CHX1R896": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T12:14:37+09:00",
@@ -599,16 +609,6 @@
     "first_seen_at": "2026-11-20T14:15:01+09:00",
     "last_seen": "2026-12-06",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 70000
-  },
-  "B0HJBBZBQQ": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T13:15:25+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1467,16 +1467,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 9990
   },
-  "B0FL2KNHYM": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
-    "percent_off": 33,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 39999
-  },
   "B0FCSGGHLL": {
     "first_seen": "2026-07-24",
     "first_seen_at": "2026-07-24T12:00:00+09:00",
@@ -1537,6 +1527,27 @@
     "brand": "シャオミ(Xiaomi)",
     "genre": "ワイヤレスイヤホン",
     "price": 2780
+  },
+  "B0FPQN7DBD": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-06",
+    "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン デュアルドライバー ブルー | bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ネイビー /JBLTOURPRO3BLU",
+    "percent_off": 24,
+    "brand": "JBL",
+    "genre": "ワイヤレスイヤホン",
+    "price": 23990,
+    "past": [
+      {
+        "first_seen": "2026-10-14",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/デュアルドライバー/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ブルー /JBLTOURPRO3BLU",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 25
+      }
+    ]
   },
   "B0GW7WT5SQ": {
     "first_seen": "2026-10-07",
@@ -1859,6 +1870,16 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 7480
+  },
+  "B0GR9HWYZ8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Anker MagGo Power Bank 2 Pro メタリックグレー 10000mAh Qi25W MagSafeモバイルバッテリー | 【釘を刺しても燃えない】MagSafeモバイルバッテリー PSE認証済 安全 冷却ファン 最大出力25W マグセーフ マグネット式ワイヤレス充電対応 薄型 大容量 折りたたみ式スタンド iPhone 18 / 17 / 16 / 15 シリーズ対応",
+    "percent_off": 15,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 14440
   },
   "B0GTLRMFJZ": {
     "first_seen": "2026-11-27",
@@ -2366,6 +2387,16 @@
     "genre": "充電器",
     "price": 3980
   },
+  "B0FK4LRZQH": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
+    "percent_off": 18,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 14680
+  },
   "B0FK4L1S7C": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2426,15 +2457,15 @@
     "genre": "充電器",
     "price": 1673
   },
-  "B0GJD2WN78": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T00:13:51+09:00",
+  "B0CWN59C9H": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T09:15:07+09:00",
     "last_seen": "2026-12-06",
-    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、コンパクトで持ち運びやすい、旅行・出張に便利、2年保証・最大2,500米ドルCEW サンド",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
     "percent_off": 15,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 12231
+    "price": 1850
   },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
@@ -2598,6 +2629,16 @@
     "genre": "スマートホーム",
     "price": 6580
   },
+  "B0CL4R54X4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-06",
+    "title": "SwitchBot 気化式加湿器 省エネ お子さまやペットにもやさしい 大容量 4.5L 上から給水 18dB静音 抗菌 スマートホーム Alexa | 加湿量750ml/h・21畳対応・最大22.5時間稼働・フィルター自動乾燥・フィルター洗濯機可・Google Home / Siri対応",
+    "percent_off": 30,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 13860
+  },
   "B0DHCY37HY": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T19:13:52+09:00",
@@ -2618,16 +2659,6 @@
         "percent_off": 26
       }
     ]
-  },
-  "B0CL4R54X4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-06",
-    "title": "SwitchBot 気化式加湿器 省エネ お子さまやペットにもやさしい 大容量 4.5L 上から給水 18dB静音 抗菌 スマートホーム Alexa | 加湿量750ml/h・21畳対応・最大22.5時間稼働・フィルター自動乾燥・フィルター洗濯機可・Google Home / Siri対応",
-    "percent_off": 30,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 13860
   },
   "B07B7NXV4R": {
     "first_seen": "2026-07-30",
@@ -3072,16 +3103,6 @@
       }
     ]
   },
-  "B0DKLDS8T7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グレーシャーホワイト",
-    "percent_off": 58,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
-  },
   "B09B2RLPLV": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -3122,6 +3143,16 @@
         "percent_off": 46
       }
     ]
+  },
+  "B0DKLWZY2Z": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
+    "percent_off": 40,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
   },
   "B0DYC1LM11": {
     "first_seen": "2026-11-28",
@@ -3244,6 +3275,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 29980
+  },
+  "B0DV5GCXZK": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T01:13:54+09:00",
+    "last_seen": "2026-12-06",
+    "title": "【セット買い】Echo Dot (第5世代) チャコール + Amazonベーシック スマートLED電球 (E26・60W形相当 800lm・調光・調色タイプ)",
+    "percent_off": 25,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 6905
   },
   "B0FBSC6CPR": {
     "first_seen": "2026-11-27",
@@ -3835,11 +3876,21 @@
     "genre": "キーボード・マウス",
     "price": 11968
   },
-  "B0B3Q4XJST": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
+  "B0B3R84VG4": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-06",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ブラック R3SA31",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20757
+  },
+  "B0B3QG8B45": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-06",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ブラック R3SC31",
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
@@ -3955,6 +4006,16 @@
     "genre": "キーボード・マウス",
     "price": 1850
   },
+  "B0HJCLWQJN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-06",
+    "title": "エレコム メカニカルキーボード Leggero 有線 フルサイズ 静音軸 Nキーロールオーバー対応 5000万回高耐久スイッチ採用 グレー TK-MC51UKPAGY",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 9330
+  },
   "B0BHL1ZCY9": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -4036,6 +4097,46 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0FL2KNHYM": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
+    "percent_off": 33,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 39999
+  },
+  "B0GJD2WN78": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T00:13:51+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、コンパクトで持ち運びやすい、旅行・出張に便利、2年保証・最大2,500米ドルCEW サンド",
+    "percent_off": 15,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 12231
+  },
+  "B0DKLDS8T7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グレーシャーホワイト",
+    "percent_off": 58,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 8980
+  },
+  "B0B3Q4XJST": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-06",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20009
   },
   "B0GSVP1PFB": {
     "first_seen": "2026-11-28",
@@ -4170,16 +4271,6 @@
     "genre": "キーボード・マウス",
     "price": 32538
   },
-  "B0B3QG8B45": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ブラック R3SC31",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20009
-  },
   "B0HM71L9RL": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T22:14:13+09:00",
@@ -4260,16 +4351,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
     "price": 4445
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T09:15:07+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 15,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1850
   },
   "B0FKH3WQ41": {
     "first_seen": "2026-07-30",
@@ -4361,16 +4442,6 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 11968
-  },
-  "B0B3R84VG4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ブラック R3SA31",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20757
   },
   "B09HQDHFQ7": {
     "first_seen": "2026-11-27",
@@ -4648,16 +4719,6 @@
     "genre": "キーボード・マウス",
     "price": 21879
   },
-  "B0HJCLWQJN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "エレコム メカニカルキーボード Leggero 有線 フルサイズ 静音軸 Nキーロールオーバー対応 5000万回高耐久スイッチ採用 グレー TK-MC51UKPAGY",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 9330
-  },
   "B0FR7Q59GQ": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T21:14:21+09:00",
@@ -4718,27 +4779,6 @@
     "genre": "Apple製品",
     "price": 84200
   },
-  "B0FPQN7DBD": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-05",
-    "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン デュアルドライバー ブルー | bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ネイビー /JBLTOURPRO3BLU",
-    "percent_off": 24,
-    "brand": "JBL",
-    "genre": "ワイヤレスイヤホン",
-    "price": 23990,
-    "past": [
-      {
-        "first_seen": "2026-10-14",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/デュアルドライバー/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ブルー /JBLTOURPRO3BLU",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 25
-      }
-    ]
-  },
   "B0F9KKHJPB": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T00:14:34+09:00",
@@ -4748,26 +4788,6 @@
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
     "price": 1801
-  },
-  "B0GR9HWYZ8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Anker MagGo Power Bank 2 Pro メタリックグレー 10000mAh Qi25W MagSafeモバイルバッテリー | 【釘を刺しても燃えない】MagSafeモバイルバッテリー PSE認証済 安全 冷却ファン 最大出力25W マグセーフ マグネット式ワイヤレス充電対応 薄型 大容量 折りたたみ式スタンド iPhone 18 / 17 / 16 / 15 シリーズ対応",
-    "percent_off": 15,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 14440
-  },
-  "B0FK4LRZQH": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
-    "percent_off": 18,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 14680
   },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
@@ -4981,16 +5001,6 @@
         "percent_off": 21
       }
     ]
-  },
-  "B0DKLWZY2Z": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Amazon Echo Dot Max (エコードットマックス)(2025年発売) - スマートスピーカー、部屋中に広がるサウンド、スマートホームハブ内蔵、Alexa+のための設計 | グラファイト",
-    "percent_off": 40,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8980
   },
   "B0H25V3WSP": {
     "first_seen": "2026-11-28",
