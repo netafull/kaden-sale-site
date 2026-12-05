@@ -120,6 +120,16 @@
     "genre": "Apple製品",
     "price": 35400
   },
+  "B0HJB41D4Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -146,16 +156,6 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-05",
     "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400
-  },
-  "B0HJB41D4Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1640,16 +1640,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 22000
   },
-  "B0DW3TKWWN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T05:13:17+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 アウトドア/災害/緊急用の便利グッズ メーカー保証2年 ブラック BPB024fqBK",
-    "percent_off": 62,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 2276
-  },
   "B0F4VK5HY6": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -1893,11 +1883,11 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0GMWY5SFS": {
+  "B0GMWY26HF": {
     "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "first_seen_at": "2026-11-29T23:14:05+09:00",
     "last_seen": "2026-12-05",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
     "percent_off": 19,
     "brand": "CIO",
     "genre": "モバイルバッテリー",
@@ -1982,16 +1972,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 5980
-  },
-  "B098SQSRRV": {
-    "first_seen": "2026-07-31",
-    "first_seen_at": "2026-07-31T12:00:00+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
-    "percent_off": 63,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 973
   },
   "B0C3ZC4QWG": {
     "first_seen": "2026-11-27",
@@ -4130,6 +4110,36 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0DW3TKWWN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T05:13:17+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 アウトドア/災害/緊急用の便利グッズ メーカー保証2年 ブラック BPB024fqBK",
+    "percent_off": 62,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 2276
+  },
+  "B0GMWY5SFS": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-05",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": 19,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6980
+  },
+  "B098SQSRRV": {
+    "first_seen": "2026-07-31",
+    "first_seen_at": "2026-07-31T12:00:00+09:00",
+    "last_seen": "2026-12-05",
+    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
+    "percent_off": 63,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 973
+  },
   "B0H3281V2P": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T07:13:41+09:00",
@@ -4190,16 +4200,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8980
-  },
-  "B0GMWY26HF": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T23:14:05+09:00",
-    "last_seen": "2026-12-05",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": 19,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6980
   },
   "B0DDCR5WYQ": {
     "first_seen": "2026-11-03",
