@@ -18,7 +18,7 @@ import generate_site  # noqa: E402
 
 class SeoTest(unittest.TestCase):
     def page(self):
-        data = json.loads((ROOT / "data" / "sales.json").read_text(encoding="utf-8"))
+        data = json.loads((ROOT / "tests" / "fixtures" / "sales.json").read_text(encoding="utf-8"))
         return generate_site.generate_html(data)
 
     def test_item_image_alt_is_shortened_escaped_title(self):

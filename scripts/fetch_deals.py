@@ -178,6 +178,77 @@ def give_up(label: str, reason: str) -> dict:
     return {}
 
 
+class RateLimitAbort(Exception):
+    """429が連続しすぎたため、実行全体を中止する(stateは書かない)。"""
+
+
+# 429が連続した回数(間に成功が挟まればリセット)。共有枠を使い切って
+# いるときに、残りの全リクエスト(検索だけで約210回)を投げ続けない
+MAX_CONSECUTIVE_429 = 5
+CONSECUTIVE_429 = 0
+# 実際にAPIへ投げたリクエスト数(リトライを含む)。スイープの
+# max_requests_per_runがリトライ分も数えられるよう、差分を取って使う
+API_ATTEMPTS = 0
+RETRY_AFTER_CAP = 60
+
+
+def retry_wait_seconds(e, attempt: int) -> float:
+    """429後の待ち秒数。Retry-After(秒)があれば従う(上限60秒)。"""
+    headers = getattr(e, "headers", None)
+    value = headers.get("Retry-After") if headers is not None else None
+    try:
+        wait = float(value)
+        if wait >= 0:
+            return min(wait, RETRY_AFTER_CAP)
+    except (TypeError, ValueError):
+        pass
+    return 5 * (attempt + 1)
+
+
+def call_with_retry(auth: dict, label: str, call) -> dict:
+    """callを401/429/ネットワークエラーに耐性を持たせて呼ぶ(最大3回)。
+
+    callは引数なしで、auth["token"]を読んでAPIを1回呼ぶ関数。401時はtokenを
+    再取得してauthに書き戻す。429が連続MAX_CONSECUTIVE_429回に達したら
+    RateLimitAbortを投げる(以降のリクエストはしない)。
+    """
+    global CONSECUTIVE_429, API_ATTEMPTS
+    for attempt in range(3):
+        API_ATTEMPTS += 1
+        try:
+            res = call()
+            CONSECUTIVE_429 = 0
+            return res
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                CONSECUTIVE_429 += 1
+                if CONSECUTIVE_429 >= MAX_CONSECUTIVE_429:
+                    raise RateLimitAbort(
+                        f"{label}: 429が{CONSECUTIVE_429}回連続したため中止します"
+                    ) from e
+                if attempt < 2:
+                    time.sleep(retry_wait_seconds(e, attempt))
+                    continue
+            else:
+                CONSECUTIVE_429 = 0
+            if e.code == 401 and attempt < 2:
+                try:
+                    auth["token"] = get_access_token(auth["id"], auth["secret"])
+                except (urllib.error.URLError, TimeoutError, OSError):
+                    pass
+                continue
+            return give_up(
+                label,
+                f"HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}",
+            )
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            if attempt < 2:
+                time.sleep(5 * (attempt + 1))
+                continue
+            return give_up(label, str(e))
+    return give_up(label, "リトライ上限に達しました")
+
+
 def search_with_retry(
     auth: dict,
     partner_tag: str,
@@ -194,37 +265,19 @@ def search_with_retry(
     authは {"token", "id", "secret"} を持つdict。401時はtokenを再取得して
     差し替える(呼び出し側にも新tokenが見えるようdictで持ち回る)。
     """
-    for attempt in range(3):
-        try:
-            return search_items(
-                auth["token"],
-                partner_tag,
-                keywords=keywords,
-                browse_node_id=browse_node_id,
-                search_index=search_index,
-                item_page=item_page,
-                sort_by=sort_by,
-            )
-        except urllib.error.HTTPError as e:
-            if e.code == 401 and attempt < 2:
-                try:
-                    auth["token"] = get_access_token(auth["id"], auth["secret"])
-                except (urllib.error.URLError, TimeoutError, OSError):
-                    pass
-                continue
-            if e.code == 429 and attempt < 2:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return give_up(
-                label,
-                f"HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}",
-            )
-        except (urllib.error.URLError, TimeoutError, OSError) as e:
-            if attempt < 2:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return give_up(label, str(e))
-    return give_up(label, "リトライ上限に達しました")
+    return call_with_retry(
+        auth,
+        label,
+        lambda: search_items(
+            auth["token"],
+            partner_tag,
+            keywords=keywords,
+            browse_node_id=browse_node_id,
+            search_index=search_index,
+            item_page=item_page,
+            sort_by=sort_by,
+        ),
+    )
 
 
 def get_items(access_token: str, partner_tag: str, asins: list[str]) -> dict:
@@ -256,29 +309,9 @@ def get_items_with_retry(
     search_with_retryと同じ方針。レスポンス形式もsearchItemsと違い
     searchResultではなくitemsResultに入るため、呼び出し側で詰め替える。
     """
-    for attempt in range(3):
-        try:
-            return get_items(auth["token"], partner_tag, asins)
-        except urllib.error.HTTPError as e:
-            if e.code == 401 and attempt < 2:
-                try:
-                    auth["token"] = get_access_token(auth["id"], auth["secret"])
-                except (urllib.error.URLError, TimeoutError, OSError):
-                    pass
-                continue
-            if e.code == 429 and attempt < 2:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return give_up(
-                label,
-                f"HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}",
-            )
-        except (urllib.error.URLError, TimeoutError, OSError) as e:
-            if attempt < 2:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return give_up(label, str(e))
-    return give_up(label, "リトライ上限に達しました")
+    return call_with_retry(
+        auth, label, lambda: get_items(auth["token"], partner_tag, asins)
+    )
 
 
 def get_variations(
@@ -313,29 +346,9 @@ def get_variations_with_retry(
     get_items_with_retryと同じ方針。諦めたときは空のdictを返す
     (呼び出し側のスイープは、空応答を「失敗」として前回の状態を保持する)。
     """
-    for attempt in range(3):
-        try:
-            return get_variations(auth["token"], partner_tag, asin, page)
-        except urllib.error.HTTPError as e:
-            if e.code == 401 and attempt < 2:
-                try:
-                    auth["token"] = get_access_token(auth["id"], auth["secret"])
-                except (urllib.error.URLError, TimeoutError, OSError):
-                    pass
-                continue
-            if e.code == 429 and attempt < 2:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return give_up(
-                label,
-                f"HTTP {e.code} {e.read().decode('utf-8', 'replace')[:300]}",
-            )
-        except (urllib.error.URLError, TimeoutError, OSError) as e:
-            if attempt < 2:
-                time.sleep(5 * (attempt + 1))
-                continue
-            return give_up(label, str(e))
-    return give_up(label, "リトライ上限に達しました")
+    return call_with_retry(
+        auth, label, lambda: get_variations(auth["token"], partner_tag, asin, page)
+    )
 
 
 def parse_items(
@@ -1131,8 +1144,10 @@ def fetch_family_variations(
     if max_requests < 1:
         result["reason"] = "リクエスト上限"
         return result
+    before = API_ATTEMPTS
     res = get_variations_with_retry(auth, partner_tag, seed, 1, label)
-    result["requests"] = 1
+    # リトライも1リクエストと数える(スタブ等で実呼び出しが無くても最低1)
+    result["requests"] = max(1, API_ATTEMPTS - before)
     time.sleep(1.2)
     if not res:
         result["reason"] = "取得失敗"
@@ -1153,13 +1168,18 @@ def fetch_family_variations(
     if not isinstance(page_count, int) or page_count < 1:
         page_count = 1
     # 1ページ目は取得済み。残りを取ると上限を超えるなら、中途半端に取らない
-    if page_count > max_requests:
+    if result["requests"] + page_count - 1 > max_requests:
         result["reason"] = f"{page_count}ページで上限超過"
         return result
     items = list(first)
     for page in range(2, page_count + 1):
+        if result["requests"] >= max_requests:
+            # リトライで予定より多く使った。実リクエストが上限を超えないよう止める
+            result["reason"] = "リトライ分を含めてリクエスト上限"
+            return result
+        before = API_ATTEMPTS
         res = get_variations_with_retry(auth, partner_tag, seed, page, label)
-        result["requests"] += 1
+        result["requests"] += max(1, API_ATTEMPTS - before)
         time.sleep(1.2)
         if not res:
             result["reason"] = f"{page}ページ目の取得失敗"
@@ -1287,6 +1307,8 @@ def discover_variations(
             auth, partner_tag, families, genre, vd, budget, today_dt, now_iso
         )
         stats.update(sweep_stats)
+    except RateLimitAbort:
+        raise
     except Exception as e:  # noqa: BLE001 - 追加機能の失敗で本体を止めない
         print(
             f"[warn] {genre}: バリエーション探索のスイープで例外 {e!r}。"
@@ -1481,6 +1503,22 @@ def carry_over_state(state: dict, new_state: dict, today_dt) -> tuple[int, int]:
 
 
 def main() -> int:
+    """429が連続して中止した場合は、stateを書かずに1を返す。"""
+    global CONSECUTIVE_429, API_ATTEMPTS
+    CONSECUTIVE_429 = 0
+    API_ATTEMPTS = 0
+    try:
+        return _main()
+    except RateLimitAbort as e:
+        print(
+            f"[error] {e}。共有枠を使い切っている可能性があるため、以降のリクエストを"
+            "せず、状態も書き換えずに中止します(前回の公開内容を残します)",
+            file=sys.stderr,
+        )
+        return 1
+
+
+def _main() -> int:
     credential_id = os.environ.get("CREATORSAPI_CREDENTIAL_ID")
     credential_secret = os.environ.get("CREATORSAPI_CREDENTIAL_SECRET")
     partner_tag = os.environ.get("CREATORSAPI_PARTNER_TAG")
@@ -1537,6 +1575,11 @@ def main() -> int:
     # 従来のガードでは、1ジャンルでも生き残っていれば素通りしてしまい、
     # 「現在セール中の商品はありません」が並ぶサイトを公開してしまう
     genre_failures = []
+    # 一部失敗の集計(実行の最後に1行で出す)
+    stat_search = {"total": 0, "failed": 0}
+    stat_items = {"total": 0, "failed": 0}
+    stat_sweep_give_ups = 0
+    watch_all_failed = []
     for genre in config["genres"]:
         seen = set()
         items = []
@@ -1569,6 +1612,7 @@ def main() -> int:
             for so in SORT_ORDERS
             for p in range(1, pages + 1)
         ):
+            give_ups_search = GIVE_UPS
             res = search_with_retry(
                 auth,
                 partner_tag,
@@ -1579,6 +1623,9 @@ def main() -> int:
                 sort_by=sort_by,
                 label=f"{genre['name']} ({src_type}:{src_value}) page {page}",
             )
+            stat_search["total"] += 1
+            if GIVE_UPS > give_ups_search:
+                stat_search["failed"] += 1
             if vd_genre_on:
                 search_seeds.extend(
                     seeds_from_search_response(
@@ -1621,6 +1668,7 @@ def main() -> int:
                 search_seeds, genre_min_saving, vd, vd_budget, vd_today_dt, vd_now_iso,
             )
             sweep_give_ups = GIVE_UPS - give_ups_pre_sweep
+            stat_sweep_give_ups += sweep_give_ups
             member_index = build_member_index(vd_families, genre["name"])
         if vd_production:
             # 毎時の取得は「未スイープ・単品の静的ASIN + ホット構成」だけにする
@@ -1634,11 +1682,17 @@ def main() -> int:
         # 名指しで登録したのに出てこないASINの理由を残す。割引が足りないのか、
         # APIがそもそも返していないのかを、ログだけで切り分けられるようにする
         watch_misses = []
+        watch_batches = 0
+        watch_failed = 0
         for i in range(0, len(watch_asins), GET_ITEMS_BATCH):
             batch = watch_asins[i : i + GET_ITEMS_BATCH]
+            give_ups_batch = GIVE_UPS
             res = get_items_with_retry(
                 auth, partner_tag, batch, label=f"{genre['name']} (watch_asins)"
             )
+            watch_batches += 1
+            if GIVE_UPS > give_ups_batch:
+                watch_failed += 1
             # getItemsはitemsResultに入るため、parse_itemsが読むsearchResultの
             # 形に詰め替えて同じ解析・整形ロジックを使い回す
             wrapped = {"searchResult": pick(res, "itemsResult", "ItemsResult") or {}}
@@ -1699,6 +1753,12 @@ def main() -> int:
                     items.append(parsed)
                     watch_hits += 1
             time.sleep(1.2)
+
+        stat_items["total"] += watch_batches
+        stat_items["failed"] += watch_failed
+        if vd_production and watch_batches and watch_failed == watch_batches:
+            # 毎時追跡のバッチが全部失敗すると、追跡商品が一斉に掲載から消える
+            watch_all_failed.append(f"{genre['name']}({watch_batches}バッチ)")
 
         # スイープで取れた構成のうち掲載条件を満たすもの。本番なら
         # 同じ実行内で掲載に加える(毎時のホット更新を待たない)。
@@ -1761,6 +1821,24 @@ def main() -> int:
             file=sys.stderr,
         )
         return 1
+
+    print(
+        "[取得結果] 失敗: "
+        f"検索 {stat_search['failed']}/{stat_search['total']}ページ, "
+        f"getItems {stat_items['failed']}/{stat_items['total']}バッチ, "
+        f"スイープ {stat_sweep_give_ups}回"
+    )
+    if watch_all_failed:
+        # 状態を保存する前に中止する(前回の公開と状態を残す)
+        print(
+            "[error] 毎時追跡(getItems)のバッチが全部失敗したジャンルがあります: "
+            + " / ".join(watch_all_failed)
+            + "。追跡商品が一斉に消えるのを防ぐため中止します",
+            file=sys.stderr,
+        )
+        return 1
+    if stat_search["failed"] or stat_items["failed"] or stat_sweep_give_ups:
+        print("[warn] 一部の取得に失敗したまま公開します(上記の件数を確認)", file=sys.stderr)
 
     total = sum(len(g["items"]) for g in genres)
     if total == 0:

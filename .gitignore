@@ -12,3 +12,6 @@ __pycache__/
 
 # 通知の受け渡しに使う一時ファイル(コミットしない)
 data/pending_notification.json
+
+# fetch_deals.py が毎回作る一時ファイル(コミットしない。テスト用の入力は tests/fixtures/)
+data/sales.json
