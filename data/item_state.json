@@ -2830,16 +2830,6 @@
     "genre": "スマートウォッチ",
     "price": 109960
   },
-  "B0HPSZYZ46": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-06",
-    "title": "HUAWEI WATCH FIT 5 Pro NEW スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー ゴルフ 心電図 睡眠 ブラック",
-    "percent_off": 22,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 30430
-  },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
     "first_seen_at": "2026-10-15T14:15:44+09:00",
@@ -3296,6 +3286,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 29980
+  },
+  "B0CFPL6CFY": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Amazon Kindle Paperwhite (16GB) 7インチディスプレイ、色調調節ライト、12週間持続バッテリー、広告なし、ブラック",
+    "percent_off": 25,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 20980
   },
   "B0DV5GCXZK": {
     "first_seen": "2026-12-06",
@@ -4118,6 +4118,16 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0HPSZYZ46": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-06",
+    "title": "HUAWEI WATCH FIT 5 Pro NEW スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー ゴルフ 心電図 睡眠 ブラック",
+    "percent_off": 22,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 30430
   },
   "B0HJB1RSC8": {
     "first_seen": "2026-11-27",
@@ -5698,16 +5708,6 @@
     "last_seen": "2026-12-04",
     "title": "Sangria, Kindle Paperwhite (16GB) 7インチディスプレイ、色調調節ライト、12週間持続バッテリー、広告なし、ブラック + Kindle Unlimited（3ヵ月分。以降自動更新）",
     "percent_off": 48,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 20980
-  },
-  "B0CFPL6CFY": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Amazon Kindle Paperwhite (16GB) 7インチディスプレイ、色調調節ライト、12週間持続バッテリー、広告なし、ブラック",
-    "percent_off": 25,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 20980
