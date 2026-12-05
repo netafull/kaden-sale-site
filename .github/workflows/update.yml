@@ -35,11 +35,18 @@ on:
   # 待たずに公開されるようにする。docsはアーティファクトで配信しており
   # コミットしていないため、pushトリガーを付けても本ワークフロー自身の
   # コミット(data/item_state.jsonのみ)では発火せずループしない
+  #
+  # paths-ignore: 共有の Amazon 枠を使うので、サイトに影響しない変更(ドキュメント・
+  # テスト・Git設定)では走らせない。scripts/・config.json・本ファイルの変更は走る
   push:
     branches: [main]
     paths-ignore:
       - "data/**"
       - "README.md"
+      - "**/*.md"
+      - "tests/**"
+      - ".gitignore"
+      - ".gitattributes"
   workflow_dispatch:
 
 permissions:
@@ -62,6 +69,8 @@ jobs:
     # 出ていた)。Pythonなどの実行環境が変わって動かなくなるのを避けるため、現在の
     # Ubuntu 24.04に固定している。切り替えるときは動作を確認してから変えること
     runs-on: ubuntu-24.04
+    # 直近40回の最長実行はおよそ12.4分。固まったときに実行枠を占有し続けないための上限
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
@@ -116,6 +125,10 @@ jobs:
             fi
             git push
           fi
+
+      # widget-test.html はローカル確認用。公開アーティファクトには入れない
+      - name: ローカル確認用ページを公開物から外す
+        run: rm -f docs/widget-test.html
 
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
