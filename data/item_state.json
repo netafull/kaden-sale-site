@@ -461,11 +461,11 @@
     "genre": "Apple製品",
     "price": 222680
   },
-  "B0HJBBZBQQ": {
+  "B0HJB9GLPB": {
     "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T13:15:25+09:00",
+    "first_seen_at": "2026-11-20T14:15:01+09:00",
     "last_seen": "2026-12-06",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -609,6 +609,16 @@
     "first_seen_at": "2026-11-20T14:15:01+09:00",
     "last_seen": "2026-12-06",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 70000
+  },
+  "B0HJBBZBQQ": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T13:15:25+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1496,6 +1506,16 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 9990
+  },
+  "B0FL2KNHYM": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
+    "percent_off": 33,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 39999
   },
   "B0FCSGGHLL": {
     "first_seen": "2026-07-24",
@@ -2790,16 +2810,6 @@
     "genre": "スマートホーム",
     "price": 5508
   },
-  "B0FNWGZNP6": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T19:13:24+09:00",
-    "last_seen": "2026-12-06",
-    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 9333
-  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -2858,7 +2868,7 @@
     "percent_off": 24,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 109931
+    "price": 109890
   },
   "B0HPSZYZ46": {
     "first_seen": "2026-11-28",
@@ -4128,6 +4138,16 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0FNWGZNP6": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T19:13:24+09:00",
+    "last_seen": "2026-12-06",
+    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9333
+  },
   "B0H3281V2P": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T07:13:41+09:00",
@@ -4248,16 +4268,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8980
-  },
-  "B0FL2KNHYM": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
-    "percent_off": 33,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 39999
   },
   "B0GJD2WN78": {
     "first_seen": "2026-12-06",
@@ -4869,16 +4879,6 @@
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
     "price": 6900
-  },
-  "B0HJB9GLPB": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T14:15:01+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmブラックアルミニウムケースとブラックスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 70000
   },
   "B0HM6ZLPKZ": {
     "first_seen": "2026-12-03",
