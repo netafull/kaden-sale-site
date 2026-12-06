@@ -1579,6 +1579,16 @@
     "genre": "ワイヤレスイヤホン",
     "price": 22000
   },
+  "B0F4VK1ZJN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-06",
+    "title": "【Amazon.co.jp限定】 Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大30W PD高速充電対応 PPS対応 iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 メーカー保証2年 ブルー BPB024fqBL-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 69,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 1612
+  },
   "B0F4VK5HY6": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -1690,27 +1700,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 5506
-  },
-  "B0C3GTMX5M": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T14:13:27+09:00",
-    "last_seen": "2026-12-06",
-    "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
-    "percent_off": 37,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 6306,
-    "past": [
-      {
-        "first_seen": "2026-09-18",
-        "last_seen": "2026-11-21",
-        "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
-        "brand": "UGREEN",
-        "genre": "モバイルバッテリー",
-        "price": 6998,
-        "percent_off": 30
-      }
-    ]
   },
   "B0DNLR2NYN": {
     "first_seen": "2026-10-13",
@@ -1911,16 +1900,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 5980
-  },
-  "B0C3ZC4QWG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
-    "percent_off": 51,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1692
   },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
@@ -2467,16 +2446,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
     "price": 1673
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T09:15:07+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 15,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1850
   },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
@@ -3072,16 +3041,6 @@
     "brand": "XREAL",
     "genre": "XR・ARグラス",
     "price": 37380
-  },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-06",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
   },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
@@ -4118,6 +4077,57 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0C3GTMX5M": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T14:13:27+09:00",
+    "last_seen": "2026-12-06",
+    "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
+    "percent_off": 37,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 6306,
+    "past": [
+      {
+        "first_seen": "2026-09-18",
+        "last_seen": "2026-11-21",
+        "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
+        "brand": "UGREEN",
+        "genre": "モバイルバッテリー",
+        "price": 6998,
+        "percent_off": 30
+      }
+    ]
+  },
+  "B0C3ZC4QWG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
+    "percent_off": 51,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1692
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T09:15:07+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 15,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1850
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-06",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
   },
   "B0C6MK4LXR": {
     "first_seen": "2026-12-03",
@@ -6550,16 +6560,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 8490
-  },
-  "B0F4VK1ZJN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-02",
-    "title": "【Amazon.co.jp限定】 Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大30W PD高速充電対応 PPS対応 iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 メーカー保証2年 ブルー BPB024fqBL-A ※Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 69,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 1612
   },
   "B0DVT1XL77": {
     "first_seen": "2026-11-30",
