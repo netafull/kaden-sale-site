@@ -9,21 +9,21 @@
     "genre": "Apple製品",
     "price": 18000
   },
-  "B0FQG1QPLW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 145900
-  },
   "B0FQFLWSWZ": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:13:46+09:00",
     "last_seen": "2026-12-07",
     "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 145900
+  },
+  "B0FQG1QPLW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -99,16 +99,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 4649
-  },
-  "B0HJB812TG": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T19:15:18+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 12（GPSモデル） | 42mmブラックアルミニウムケースとブラックスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 61000
   },
   "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
@@ -221,6 +211,16 @@
     "genre": "Apple製品",
     "price": 61000
   },
+  "B0HJB812TG": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T19:15:18+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple Watch Series 12（GPSモデル） | 42mmブラックアルミニウムケースとブラックスポーツバンド - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 61000
+  },
   "B0HJBL7HVL": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T23:14:40+09:00",
@@ -230,16 +230,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 61000
-  },
-  "B0HJB11K2N": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 40400
   },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
@@ -256,6 +246,16 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-07",
     "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40400
+  },
+  "B0HJB11K2N": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1771,16 +1771,6 @@
     "genre": "モバイルバッテリー",
     "price": 6980
   },
-  "B0H389Q5ZB": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
-    "last_seen": "2026-12-07",
-    "title": "エレコム モバイルバッテリー 5000mAh 22.5W USB-C 直挿し プラグ一体型 ケーブル不要 急速充電 コンパクト 軽量 130g iPhone対応 パススルー充電 PSE認証 スイング式コネクタ Type-C ブルー EC-C28LBU",
-    "percent_off": 18,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 2136
-  },
   "B0H1BYKWRV": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -1820,6 +1810,16 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 7480
+  },
+  "B0FHK6F5G1": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-12-07",
+    "title": "エレコム モバイルバッテリー 5000mAh 22.5W 軽量 小型 タイプC 直挿し USB-C一体型 スイング式コネクタ ケーブルいらずで挿すだけ充電 【 iPhone16/iPad 第10世代/Google Pixel9 対応】 ブラック EC-C28LBK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 2168
   },
   "B0GR9HWYZ8": {
     "first_seen": "2026-11-27",
@@ -1981,6 +1981,27 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2760
+  },
+  "B0D8Q93VMG": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Anker Prime Charger (250W, 6 Ports, GaN) | (USB PD 充電器 USB-A & USB-C) iPad iphone 18シリーズ MacBook Android スマートフォン ノートPC 各種 その他機器対応",
+    "percent_off": 40,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 13850,
+    "past": [
+      {
+        "first_seen": "2026-10-20",
+        "last_seen": "2026-11-13",
+        "title": "Anker Prime Charger (250W, 6 Ports, GaN) | (USB PD 充電器 USB-A & USB-C) iPad iphone 18シリーズ MacBook Android スマートフォン ノートPC 各種 その他機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 39
+      }
+    ]
   },
   "B0D8RSX6W2": {
     "first_seen": "2026-11-20",
@@ -2367,27 +2388,6 @@
     "genre": "充電器",
     "price": 1790
   },
-  "B0D8Q93VMG": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker Prime Charger (250W, 6 Ports, GaN) | (USB PD 充電器 USB-A & USB-C) iPad iphone 18シリーズ MacBook Android スマートフォン ノートPC 各種 その他機器対応",
-    "percent_off": 17,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 19000,
-    "past": [
-      {
-        "first_seen": "2026-10-20",
-        "last_seen": "2026-11-13",
-        "title": "Anker Prime Charger (250W, 6 Ports, GaN) | (USB PD 充電器 USB-A & USB-C) iPad iphone 18シリーズ MacBook Android スマートフォン ノートPC 各種 その他機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 39
-      }
-    ]
-  },
   "B0CZN9XSDM": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2507,16 +2507,6 @@
     "brand": "Dell",
     "genre": "モニター・ディスプレイ",
     "price": 27980
-  },
-  "B0CPXPKXHS": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T21:13:23+09:00",
-    "last_seen": "2026-12-07",
-    "title": "【Amazon.co.jp 限定】IODATA モニター 21.5型 省電力 (HDMI/アナログRGB/スピーカ付/VESA) EX-A221DB | ADSパネル,ブラック",
-    "percent_off": 15,
-    "brand": "アイオーデータ",
-    "genre": "モニター・ディスプレイ",
-    "price": 11030
   },
   "B0CPXQQLL2": {
     "first_seen": "2026-11-27",
@@ -2720,6 +2710,16 @@
     "genre": "スマートホーム",
     "price": 16983
   },
+  "B0FNWGZNP6": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T19:13:24+09:00",
+    "last_seen": "2026-12-07",
+    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9333
+  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -2778,7 +2778,7 @@
     "percent_off": 24,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 109801
+    "price": 109480
   },
   "B0HPSZYZ46": {
     "first_seen": "2026-11-28",
@@ -2840,6 +2840,16 @@
         "percent_off": 17
       }
     ]
+  },
+  "B0F2HXTC8D": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2026-12-07",
+    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 20,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 42491
   },
   "B0H5KDLK7M": {
     "first_seen": "2026-11-27",
@@ -3767,21 +3777,21 @@
     "genre": "キーボード・マウス",
     "price": 33847
   },
-  "B0B3QT1PRN": {
+  "B0B3QHNY7F": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-07",
-    "title": "REALFORCE R3S キーボード 有線 フル 30g 日本語配列 ブラック R3SA13",
+    "title": "REALFORCE R3S キーボード 有線 フル 45g 日本語配列 ブラック R3SA11",
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 22627
   },
-  "B0DH88QC5B": {
+  "B0DH8B3MB4": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T14:13:11+09:00",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-07",
-    "title": "REALFORCE RC1 キーボード 70% ブラック 日本語配列 キー荷重 30g Bluetooth 有線 バッテリー コンパクト C1HJ13",
+    "title": "REALFORCE RC1 キーボード 70% ブラック 日本語配列 キー荷重 45g Bluetooth 有線 バッテリー コンパクト C1HJ11",
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
@@ -3807,11 +3817,21 @@
     "genre": "キーボード・マウス",
     "price": 11968
   },
-  "B0B3Q4XJST": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
+  "B0B3R84VG4": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-07",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ブラック R3SA31",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20757
+  },
+  "B0B3QG8B45": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-07",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ブラック R3SC31",
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
@@ -4009,6 +4029,56 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0H389Q5ZB": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
+    "last_seen": "2026-12-07",
+    "title": "エレコム モバイルバッテリー 5000mAh 22.5W USB-C 直挿し プラグ一体型 ケーブル不要 急速充電 コンパクト 軽量 130g iPhone対応 パススルー充電 PSE認証 スイング式コネクタ Type-C ブルー EC-C28LBU",
+    "percent_off": 18,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 2136
+  },
+  "B0CPXPKXHS": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T21:13:23+09:00",
+    "last_seen": "2026-12-07",
+    "title": "【Amazon.co.jp 限定】IODATA モニター 21.5型 省電力 (HDMI/アナログRGB/スピーカ付/VESA) EX-A221DB | ADSパネル,ブラック",
+    "percent_off": 15,
+    "brand": "アイオーデータ",
+    "genre": "モニター・ディスプレイ",
+    "price": 11030
+  },
+  "B0B3QT1PRN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-07",
+    "title": "REALFORCE R3S キーボード 有線 フル 30g 日本語配列 ブラック R3SA13",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 22627
+  },
+  "B0DH88QC5B": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T14:13:11+09:00",
+    "last_seen": "2026-12-07",
+    "title": "REALFORCE RC1 キーボード 70% ブラック 日本語配列 キー荷重 30g Bluetooth 有線 バッテリー コンパクト C1HJ13",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 32538
+  },
+  "B0B3Q4XJST": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-07",
+    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ホワイト R3SC41",
+    "percent_off": 15,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 20009
+  },
   "B0FLPSS5FS": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -4048,16 +4118,6 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 28160
-  },
-  "B0B3R84VG4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-06",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 フル 45g 日本語配列 ブラック R3SA31",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20757
   },
   "B0DQSMMN5S": {
     "first_seen": "2026-11-27",
@@ -4230,16 +4290,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 830
-  },
-  "B0B3QG8B45": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-06",
-    "title": "REALFORCE R3S キーボード 標準スイッチ 有線 テンキーレス 45g 日本語配列 ブラック R3SC31",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 20009
   },
   "B0H33R2TL2": {
     "first_seen": "2026-12-02",
@@ -4465,26 +4515,6 @@
     "genre": "スマートホーム",
     "price": 6980
   },
-  "B0FNWGZNP6": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T19:13:24+09:00",
-    "last_seen": "2026-12-06",
-    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 9333
-  },
-  "B0F2HXTC8D": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
-    "last_seen": "2026-12-06",
-    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 20,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 42491
-  },
   "B0D86ZL4L1": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T14:13:12+09:00",
@@ -4596,16 +4626,6 @@
     "genre": "キーボード・マウス",
     "price": 2079
   },
-  "B0DH8B3MB4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-06",
-    "title": "REALFORCE RC1 キーボード 70% ブラック 日本語配列 キー荷重 45g Bluetooth 有線 バッテリー コンパクト C1HJ11",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 32538
-  },
   "B0FQG6NZ6T": {
     "first_seen": "2026-10-11",
     "first_seen_at": "2026-10-11T18:14:49+09:00",
@@ -4677,16 +4697,6 @@
     "brand": "シャオミ(Xiaomi)",
     "genre": "モニター・ディスプレイ",
     "price": 33490
-  },
-  "B0B3QHNY7F": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-06",
-    "title": "REALFORCE R3S キーボード 有線 フル 45g 日本語配列 ブラック R3SA11",
-    "percent_off": 15,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 22627
   },
   "B0HJB1RSC8": {
     "first_seen": "2026-11-27",
@@ -4990,16 +5000,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 42540
-  },
-  "B0FHK6F5G1": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-06",
-    "title": "エレコム モバイルバッテリー 5000mAh 22.5W 軽量 小型 タイプC 直挿し USB-C一体型 スイング式コネクタ ケーブルいらずで挿すだけ充電 【 iPhone16/iPad 第10世代/Google Pixel9 対応】 ブラック EC-C28LBK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 2168
   },
   "B0DKLWZY2Z": {
     "first_seen": "2026-11-27",
