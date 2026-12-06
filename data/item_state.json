@@ -110,6 +110,16 @@
     "genre": "Apple製品",
     "price": 4649
   },
+  "B0HJB1RSC8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
   "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -150,16 +160,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 44240
-  },
-  "B0HM6Z8PSG": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 42540
   },
   "B0HM77ZRG2": {
     "first_seen": "2026-12-02",
@@ -251,16 +251,6 @@
     "genre": "Apple製品",
     "price": 61000
   },
-  "B0HJB11K2N": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 40400
-  },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -276,6 +266,16 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-06",
     "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40400
+  },
+  "B0HJB11K2N": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1386,6 +1386,27 @@
     "genre": "ワイヤレスイヤホン",
     "price": 12980
   },
+  "B0BRXQYJFN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-06",
+    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+    "percent_off": 46,
+    "brand": "ゼンハイザー(Sennheiser)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 12800,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-09",
+        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 37
+      }
+    ]
+  },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -1437,11 +1458,11 @@
     "genre": "ワイヤレスイヤホン",
     "price": 9990
   },
-  "B0FL2J1FK7": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T14:13:19+09:00",
+  "B0FL2KNHYM": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
     "last_seen": "2026-12-06",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ドリフトウッドサンド",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
     "percent_off": 33,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
@@ -1620,6 +1641,16 @@
     "genre": "モバイルバッテリー",
     "price": 13649
   },
+  "B0CCJFY2V4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": 30,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 2790
+  },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T00:14:56+09:00",
@@ -1639,27 +1670,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 10790
-  },
-  "B0CL8S3WMX": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T23:13:56+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
-    "percent_off": 40,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-10-15",
-        "last_seen": "2026-11-15",
-        "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 6990,
-        "percent_off": null
-      }
-    ]
   },
   "B0F6NC41DZ": {
     "first_seen": "2026-08-06",
@@ -1961,15 +1971,26 @@
     "genre": "充電器",
     "price": 990
   },
-  "B09BJVQMY9": {
-    "first_seen": "2026-10-21",
-    "first_seen_at": "2026-10-21T22:14:51+09:00",
+  "B09BJTCC88": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
     "last_seen": "2026-12-06",
-    "title": "Anker Nano Charger (20W) パープル - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
+    "title": "Anker Nano Charger (20W) ダークグレー - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
     "percent_off": 41,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 990
+    "price": 990,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-04",
+        "title": "Anker Nano Charger (20W) ダークグレー | USB-C 急速充電器【PSE技術基準適合/PowerIQ 3.0",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      }
+    ]
   },
   "B08X11GD52": {
     "first_seen": "2026-11-04",
@@ -2376,16 +2397,6 @@
     "genre": "充電器",
     "price": 1790
   },
-  "B0H3281V2P": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T07:13:41+09:00",
-    "last_seen": "2026-12-06",
-    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
-    "percent_off": 17,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 4980
-  },
   "B0D8Q93VMG": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -2507,6 +2518,16 @@
         "percent_off": 34
       }
     ]
+  },
+  "B0D47LXJBG": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T16:14:07+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Xiaomi Mini LED ゲーミングモニター G Pro 27i 27インチ 1152ゾーン Fast IPS 1msGTG高速応答 180Hz ピーク輝度1000nit 2560x1440 2K FreeSyncティアリング防止 sRGB100% DCI-P399% 高さ調整 VESAマウント対応 DP1.4x2、HDMI2.0x2",
+    "percent_off": 33,
+    "brand": "シャオミ(Xiaomi)",
+    "genre": "モニター・ディスプレイ",
+    "price": 33490
   },
   "B0F7X3VJ99": {
     "first_seen": "2026-08-02",
@@ -2870,16 +2891,6 @@
         "percent_off": 17
       }
     ]
-  },
-  "B0F2HXTC8D": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
-    "last_seen": "2026-12-06",
-    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 20,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 42491
   },
   "B0H5KDLK7M": {
     "first_seen": "2026-11-27",
@@ -3584,16 +3595,6 @@
       }
     ]
   },
-  "B09Q83ZRZW": {
-    "first_seen": "2026-11-05",
-    "first_seen_at": "2026-11-05T19:15:08+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Logicool G(ロジクール G) PRO ゲーミングキーボード テンキーレス GXスイッチ クリッキー 有線 メカニカル キーボード 静音 日本語配列 LIGHTSYNC RGB 着脱式ケーブル G-PKB-002CK 国内正規品 ※別売りのGXスイッチの入れ替えはできません",
-    "percent_off": 22,
-    "brand": "Logicool G(ロジクール G)",
-    "genre": "キーボード・マウス",
-    "price": 10891
-  },
   "B0FDQL8KNL": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -4088,15 +4089,86 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
-  "B0HJB1RSC8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
+  "B0HM6Z8PSG": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
     "last_seen": "2026-12-06",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 35400
+    "price": 42540
+  },
+  "B0FL2J1FK7": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T14:13:19+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ドリフトウッドサンド",
+    "percent_off": 33,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 39999
+  },
+  "B0CL8S3WMX": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T23:13:56+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
+    "percent_off": 40,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-10-15",
+        "last_seen": "2026-11-15",
+        "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 6990,
+        "percent_off": null
+      }
+    ]
+  },
+  "B09BJVQMY9": {
+    "first_seen": "2026-10-21",
+    "first_seen_at": "2026-10-21T22:14:51+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Anker Nano Charger (20W) パープル - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
+    "percent_off": 41,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 990
+  },
+  "B0H3281V2P": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T07:13:41+09:00",
+    "last_seen": "2026-12-06",
+    "title": "CIO NovaPort SLIM DUOII 65W2C PD急速充電器 USB-C×2 180°スイングプラグ 薄型軽90g (ホワイト) | 急速充電 2ポート 薄型 軽量 PD PPS NovaIntelligence ノートPC iPhone Switch2向け",
+    "percent_off": 17,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 4980
+  },
+  "B0F2HXTC8D": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2026-12-06",
+    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 20,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 42491
+  },
+  "B09Q83ZRZW": {
+    "first_seen": "2026-11-05",
+    "first_seen_at": "2026-11-05T19:15:08+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Logicool G(ロジクール G) PRO ゲーミングキーボード テンキーレス GXスイッチ クリッキー 有線 メカニカル キーボード 静音 日本語配列 LIGHTSYNC RGB 着脱式ケーブル G-PKB-002CK 国内正規品 ※別売りのGXスイッチの入れ替えはできません",
+    "percent_off": 22,
+    "brand": "Logicool G(ロジクール G)",
+    "genre": "キーボード・マウス",
+    "price": 10891
   },
   "B0FQFW26JS": {
     "first_seen": "2026-09-26",
@@ -4239,16 +4311,6 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0FL2KNHYM": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 デザートゴールド",
-    "percent_off": 33,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 39999
-  },
   "B0DT6S7NZ8": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -4278,16 +4340,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 44240
-  },
-  "B0CCJFY2V4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": 30,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 2790
   },
   "B0B1KKRLTG": {
     "first_seen": "2026-11-27",
@@ -5021,16 +5073,6 @@
     "genre": "モバイルバッテリー",
     "price": 1801
   },
-  "B0D47LXJBG": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T16:14:07+09:00",
-    "last_seen": "2026-12-05",
-    "title": "Xiaomi Mini LED ゲーミングモニター G Pro 27i 27インチ 1152ゾーン Fast IPS 1msGTG高速応答 180Hz ピーク輝度1000nit 2560x1440 2K FreeSyncティアリング防止 sRGB100% DCI-P399% 高さ調整 VESAマウント対応 DP1.4x2、HDMI2.0x2",
-    "percent_off": 33,
-    "brand": "シャオミ(Xiaomi)",
-    "genre": "モニター・ディスプレイ",
-    "price": 33500
-  },
   "B0HF4K8JBT": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -5070,27 +5112,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 146380
-  },
-  "B0BRXQYJFN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-05",
-    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-    "percent_off": 46,
-    "brand": "ゼンハイザー(Sennheiser)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 12800,
-    "past": [
-      {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-09",
-        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 37
-      }
-    ]
   },
   "B0D4F34SB4": {
     "first_seen": "2026-11-27",
@@ -8483,27 +8504,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 9590
-  },
-  "B09BJTCC88": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-11-27",
-    "title": "Anker Nano Charger (20W) ダークグレー - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
-    "percent_off": 41,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 990,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-04",
-        "title": "Anker Nano Charger (20W) ダークグレー | USB-C 急速充電器【PSE技術基準適合/PowerIQ 3.0",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      }
-    ]
   },
   "B0F99FCSX7": {
     "first_seen": "2026-07-27",
