@@ -110,16 +110,6 @@
     "genre": "Apple製品",
     "price": 4649
   },
-  "B0HJB1RSC8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400
-  },
   "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -370,16 +360,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 47540
-  },
-  "B0FRYZJPDJ": {
-    "first_seen": "2026-10-11",
-    "first_seen_at": "2026-10-11T18:14:49+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple Watch Ultra 3(GPS + Cellularモデル)- 49mmナチュラルチタニウムケースとブルー/ブライトブルートレイルループ - M/L + 2年延長 AppleCare+ for Apple Watch Ultra 3",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 136599
   },
   "B0GRTLCXX3": {
     "first_seen": "2026-11-27",
@@ -2751,6 +2731,16 @@
     "genre": "スマートホーム",
     "price": 3383
   },
+  "B0CR3Y76ZH": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T22:13:32+09:00",
+    "last_seen": "2026-12-06",
+    "title": "【Works with Alexa認定】 SwitchBot 防犯カメラ 500万画素 監視カメラ アプリ通知 遠隔確認 動体検知 自動追跡 ナイトビジョン 双方向音声通話 パン/チルト カラーナイトビジョン 室内 スイッチボット 見守りカメラ Plus 5MP 3年保証",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6783
+  },
   "B0HLD2C5JC": {
     "first_seen": "2026-11-24",
     "first_seen_at": "2026-11-24T12:13:09+09:00",
@@ -2760,16 +2750,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 16983
-  },
-  "B0FNWGZNP6": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T19:13:24+09:00",
-    "last_seen": "2026-12-06",
-    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 9333
   },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
@@ -4088,6 +4068,36 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 17270
+  },
+  "B0HJB1RSC8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
+  "B0FRYZJPDJ": {
+    "first_seen": "2026-10-11",
+    "first_seen_at": "2026-10-11T18:14:49+09:00",
+    "last_seen": "2026-12-06",
+    "title": "Apple Watch Ultra 3(GPS + Cellularモデル)- 49mmナチュラルチタニウムケースとブルー/ブライトブルートレイルループ - M/L + 2年延長 AppleCare+ for Apple Watch Ultra 3",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136599
+  },
+  "B0FNWGZNP6": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T19:13:24+09:00",
+    "last_seen": "2026-12-06",
+    "title": "SwitchBot 防犯カメラ 屋外 ソーラー 300万画素 - 見守りカメラ WiFi 防犯カメラ ソーラーパネル 取付金具付き 大容量バッテリー 夜間カラー撮影 動体検知 双方向音声通話 IP65防水防塵 監視カメラ ペットカメラ スマートAI検知 Amazon Alexa/Google Assistant 対応 防犯対策補助金あり",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9333
   },
   "B0HM6Z8PSG": {
     "first_seen": "2026-12-02",
@@ -6510,16 +6520,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 23030
-  },
-  "B0CR3Y76ZH": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T22:13:32+09:00",
-    "last_seen": "2026-12-02",
-    "title": "【Works with Alexa認定】 SwitchBot 防犯カメラ 500万画素 監視カメラ アプリ通知 遠隔確認 動体検知 自動追跡 ナイトビジョン 双方向音声通話 パン/チルト カラーナイトビジョン 室内 スイッチボット 見守りカメラ Plus 5MP 3年保証",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6783
   },
   "B0CJT7S6D6": {
     "first_seen": "2026-11-30",
