@@ -91,6 +91,16 @@
     "genre": "Apple製品",
     "price": 47879
   },
+  "B0FQFQDN6K": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T00:16:25+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、ライブ翻訳、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40202
+  },
   "B0DL6PRKX9": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T20:16:01+09:00",
@@ -101,6 +111,16 @@
     "genre": "Apple製品",
     "price": 235152
   },
+  "B0HJB11VYX": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T11:13:11+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Apple Watch Series 12（GPSモデル） | 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 67475
+  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -110,6 +130,36 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 51919
+  },
+  "B0FRZ3SZWX": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T04:13:46+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電 + 2年延長 AppleCare+ for AIRPODS PRO 3",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 47002
+  },
+  "B0HM6RHMMX": {
+    "first_seen": "2026-12-05",
+    "first_seen_at": "2026-12-05T06:14:17+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Apple Watch Series 12（GPSモデル）- 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L + （2年延長）AppleCare+ 盗難・紛失プラン for Apple Watch Series 12",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 83675
+  },
+  "B0HM785HPX": {
+    "first_seen": "2026-12-05",
+    "first_seen_at": "2026-12-05T06:14:17+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Apple Watch Series 12（GPSモデル）- 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L + （2年延長）AppleCare+ for Apple Watch Series 12",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 81675
   },
   "B0GW7WT5SQ": {
     "first_seen": "2026-10-07",
@@ -262,6 +312,16 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 7990
+  },
+  "B0D7TQ9JWL": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T13:13:25+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ブラック | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 11990
   },
   "B0F9KKHJPB": {
     "first_seen": "2026-12-04",
@@ -840,16 +900,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0D7TQ9JWL": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T13:13:25+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ブラック | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 11990
   },
   "B0B57H4FD3": {
     "first_seen": "2026-11-11",
@@ -3802,26 +3852,6 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
-  "B0FQFQDN6K": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T00:16:25+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、ライブ翻訳、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電",
-    "percent_off": 21,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 33800
-  },
-  "B0FRZ3SZWX": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電 + 2年延長 AppleCare+ for AIRPODS PRO 3",
-    "percent_off": 19,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 40260
-  },
   "B0HJB1CR9Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -3837,16 +3867,6 @@
     "first_seen_at": "2026-11-21T00:15:28+09:00",
     "last_seen": "2026-12-07",
     "title": "Apple Watch Series 12（GPSモデル） | 42mmスペースグレイアルミニウムケースとネイビーブルースポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 61000
-  },
-  "B0HJB11VYX": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T11:13:11+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 12（GPSモデル） | 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -3902,26 +3922,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 75200
-  },
-  "B0HM785HPX": {
-    "first_seen": "2026-12-05",
-    "first_seen_at": "2026-12-05T06:14:17+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 12（GPSモデル）- 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L + （2年延長）AppleCare+ for Apple Watch Series 12",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 75200
-  },
-  "B0HM6RHMMX": {
-    "first_seen": "2026-12-05",
-    "first_seen_at": "2026-12-05T06:14:17+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 12（GPSモデル）- 42mmダークブロンズアルミニウムケースとオリーブスポーツバンド - M/L + （2年延長）AppleCare+ 盗難・紛失プラン for Apple Watch Series 12",
-    "percent_off": 12,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 77200
   },
   "B0HM72RZXN": {
     "first_seen": "2026-12-05",
