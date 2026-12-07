@@ -1651,8 +1651,8 @@
     },
     "B0HM6QGJY8": {
      "last_seen": "2026-12-08",
-     "pct": 4,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6TJX4B": {
      "last_seen": "2026-12-05",
@@ -2214,17 +2214,17 @@
     },
     "B0FRZ2ZKXQ": {
      "last_seen": "2026-12-08",
-     "pct": 10,
+     "pct": 0,
      "points_pct": 0
     },
     "B0FRZ314QQ": {
      "last_seen": "2026-12-08",
-     "pct": 19,
+     "pct": 0,
      "points_pct": 0
     },
     "B0FRZ31DFV": {
      "last_seen": "2026-12-08",
-     "pct": 21,
+     "pct": 0,
      "points_pct": 0
     },
     "B0FRZ339L6": {
@@ -2234,7 +2234,7 @@
     },
     "B0FRZ34TZV": {
      "last_seen": "2026-12-08",
-     "pct": 19,
+     "pct": 0,
      "points_pct": 0
     },
     "B0FRZ39NNX": {
@@ -2244,7 +2244,7 @@
     },
     "B0FRZ3P2FG": {
      "last_seen": "2026-12-08",
-     "pct": 19,
+     "pct": 0,
      "points_pct": 0
     },
     "B0FRZ3Q2MT": {
@@ -2274,7 +2274,7 @@
     },
     "B0FRZ5GYD9": {
      "last_seen": "2026-12-08",
-     "pct": 10,
+     "pct": 0,
      "points_pct": 0
     }
    },
