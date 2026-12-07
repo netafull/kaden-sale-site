@@ -1,14 +1,4 @@
 {
-  "B0FX45ZFGP": {
-    "first_seen": "2026-11-26",
-    "first_seen_at": "2026-11-26T12:14:13+09:00",
-    "last_seen": "2026-12-07",
-    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（Nano-textureガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
-    "percent_off": 27,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 285888
-  },
   "B0D3J7MFTT": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -1367,37 +1357,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 39999
   },
-  "B0FCSGGHLL": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
-    "percent_off": 23,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 30600
-  },
-  "B0BHW435R7": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T23:13:14+09:00",
-    "last_seen": "2026-12-07",
-    "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
-    "percent_off": 31,
-    "brand": "Audio Technica(オーディオテクニカ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8300,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-09",
-        "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 26
-      }
-    ]
-  },
   "B0D3TDJ8QW": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T13:13:25+09:00",
@@ -1488,16 +1447,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 22000
-  },
-  "B0DW3TKWWN": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T05:13:17+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 アウトドア/災害/緊急用の便利グッズ メーカー保証2年 ブラック BPB024fqBK",
-    "percent_off": 62,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 2276
   },
   "B0F4VK5HY6": {
     "first_seen": "2026-11-28",
@@ -2133,27 +2082,6 @@
     "genre": "充電器",
     "price": 8980
   },
-  "B0D9QP375K": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T13:13:25+09:00",
-    "last_seen": "2026-12-07",
-    "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 958,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 31
-      }
-    ]
-  },
   "B06ZXXQGZ8": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T00:16:25+09:00",
@@ -2468,6 +2396,27 @@
     "brand": "SANDISK",
     "genre": "SSD・メモリーカード",
     "price": 3867
+  },
+  "B0FMY19G96": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-07",
+    "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
+    "percent_off": 40,
+    "brand": "LG",
+    "genre": "モニター・ディスプレイ",
+    "price": 64900,
+    "past": [
+      {
+        "first_seen": "2026-08-29",
+        "last_seen": "2026-11-09",
+        "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 34
+      }
+    ]
   },
   "B0F7X3VJ99": {
     "first_seen": "2026-08-02",
@@ -2852,16 +2801,6 @@
     "genre": "スマートウォッチ",
     "price": 61193
   },
-  "B0FMDBYSQ9": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T05:15:28+09:00",
-    "last_seen": "2026-12-07",
-    "title": "HUAWEI WATCH D2 ウェアラブル血圧計 LCA-B29:ブルー",
-    "percent_off": 17,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 49945
-  },
   "B0B4JHS716": {
     "first_seen": "2026-09-25",
     "first_seen_at": "2026-09-25T10:14:58+09:00",
@@ -3083,6 +3022,27 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 23980
+  },
+  "B0H25V3WSP": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T01:13:45+09:00",
+    "last_seen": "2026-12-07",
+    "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
+    "percent_off": 39,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 27780,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 27
+      }
+    ]
   },
   "B0C7K814LB": {
     "first_seen": "2026-11-28",
@@ -4009,6 +3969,88 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0FX45ZFGP": {
+    "first_seen": "2026-11-26",
+    "first_seen_at": "2026-11-26T12:14:13+09:00",
+    "last_seen": "2026-12-07",
+    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（Nano-textureガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
+    "percent_off": 27,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 285888
+  },
+  "B0FCSGGHLL": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 30600
+  },
+  "B0BHW435R7": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T23:13:14+09:00",
+    "last_seen": "2026-12-07",
+    "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+    "percent_off": 31,
+    "brand": "Audio Technica(オーディオテクニカ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8300,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-09",
+        "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 26
+      }
+    ]
+  },
+  "B0DW3TKWWN": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T05:13:17+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Belkin モバイルバッテリー(20000mAh, 30W, USB-Cケーブル内蔵) 最大20W PD高速充電対応 PPS対応iPhone 17,16～12対応&Androidスマホ対応 2台同時充電 PSE認証 軽量&コンパクト 機内持込可能 アウトドア/災害/緊急用の便利グッズ メーカー保証2年 ブラック BPB024fqBK",
+    "percent_off": 62,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 2276
+  },
+  "B0D9QP375K": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T13:13:25+09:00",
+    "last_seen": "2026-12-07",
+    "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+    "percent_off": 31,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 958,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 31
+      }
+    ]
+  },
+  "B0FMDBYSQ9": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T05:15:28+09:00",
+    "last_seen": "2026-12-07",
+    "title": "HUAWEI WATCH D2 ウェアラブル血圧計 LCA-B29:ブルー",
+    "percent_off": 17,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 49945
+  },
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -4323,27 +4365,6 @@
     "genre": "充電器",
     "price": 2990
   },
-  "B0FMY19G96": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-07",
-    "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 40,
-    "brand": "LG",
-    "genre": "モニター・ディスプレイ",
-    "price": 64900,
-    "past": [
-      {
-        "first_seen": "2026-08-29",
-        "last_seen": "2026-11-09",
-        "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 34
-      }
-    ]
-  },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T15:15:01+09:00",
@@ -4392,27 +4413,6 @@
         "genre": null,
         "price": null,
         "percent_off": null
-      }
-    ]
-  },
-  "B0H25V3WSP": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T01:13:45+09:00",
-    "last_seen": "2026-12-07",
-    "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
-    "percent_off": 39,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 27780,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "【セット買い】Amazon Fire TV Stick 4K Select + Amazon Fire TV Soundbar Plus",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 27
       }
     ]
   },
