@@ -263,16 +263,6 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0D7TQ9JWL": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T13:13:25+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ブラック | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 11990
-  },
   "B0F9KKHJPB": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T00:14:34+09:00",
@@ -648,6 +638,16 @@
     "genre": "Amazonデバイス",
     "price": 12060
   },
+  "B09TW33Q5B": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T04:13:18+09:00",
+    "last_seen": "2026-12-08",
+    "title": "サンワサプライ(Sanwa Supply) キーボード ワイヤレス(USB Aレシーバー) スリムデザイン 抗菌 パンタグラフ ブラック SKB-WL36BK",
+    "percent_off": 59,
+    "brand": "サンワサプライ(Sanwa Supply)",
+    "genre": "キーボード・マウス",
+    "price": 1645
+  },
   "B0F1FD99K8": {
     "first_seen": "2026-09-25",
     "first_seen_at": "2026-09-25T22:14:49+09:00",
@@ -840,6 +840,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0D7TQ9JWL": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T13:13:25+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ブラック | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 11990
   },
   "B0B57H4FD3": {
     "first_seen": "2026-11-11",
