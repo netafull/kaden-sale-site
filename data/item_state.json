@@ -29,6 +29,16 @@
     "genre": "Apple製品",
     "price": 145900
   },
+  "B0FQFPZW9G": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T04:13:46+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple iPhone Air 512GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 172900
+  },
   "B0FQGTZLWX": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T04:13:46+09:00",
@@ -761,27 +771,6 @@
     "genre": "Apple製品",
     "price": 77200
   },
-  "B0FQGJ91GZ": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T14:14:22+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 69495,
-    "past": [
-      {
-        "first_seen": "2026-09-24",
-        "last_seen": "2026-11-11",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 10
-      }
-    ]
-  },
   "B0GQW5P438": {
     "first_seen": "2026-10-31",
     "first_seen_at": "2026-10-31T07:16:05+09:00",
@@ -971,27 +960,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 9480
-  },
-  "B0FRZ3NZS9": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T14:14:22+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 82295,
-    "past": [
-      {
-        "first_seen": "2026-10-27",
-        "last_seen": "2026-11-11",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 10
-      }
-    ]
   },
   "B0GQW2J67Z": {
     "first_seen": "2026-10-17",
@@ -1356,6 +1324,37 @@
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
     "price": 39999
+  },
+  "B0FCSGGHLL": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 30600
+  },
+  "B0BHW435R7": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T23:13:14+09:00",
+    "last_seen": "2026-12-07",
+    "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+    "percent_off": 31,
+    "brand": "Audio Technica(オーディオテクニカ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8300,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-09",
+        "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 26
+      }
+    ]
   },
   "B0D3TDJ8QW": {
     "first_seen": "2026-12-07",
@@ -2477,16 +2476,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 6980
-  },
-  "B09Z68BVSK": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-07",
-    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-    "percent_off": 35,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4537
   },
   "B0F7GGN94D": {
     "first_seen": "2026-11-29",
@@ -3969,6 +3958,58 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0FQGJ91GZ": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T14:14:22+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 69495,
+    "past": [
+      {
+        "first_seen": "2026-09-24",
+        "last_seen": "2026-11-11",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 10
+      }
+    ]
+  },
+  "B0FRZ3NZS9": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T14:14:22+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 82295,
+    "past": [
+      {
+        "first_seen": "2026-10-27",
+        "last_seen": "2026-11-11",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 10
+      }
+    ]
+  },
+  "B09Z68BVSK": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-07",
+    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
+    "percent_off": 35,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 4537
+  },
   "B0FX45ZFGP": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T12:14:13+09:00",
@@ -3978,37 +4019,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 285888
-  },
-  "B0FCSGGHLL": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
-    "percent_off": 23,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 30600
-  },
-  "B0BHW435R7": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T23:13:14+09:00",
-    "last_seen": "2026-12-07",
-    "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
-    "percent_off": 31,
-    "brand": "Audio Technica(オーディオテクニカ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8300,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-09",
-        "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 26
-      }
-    ]
   },
   "B0DW3TKWWN": {
     "first_seen": "2026-11-27",
@@ -6332,16 +6342,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 86200
-  },
-  "B0FQFPZW9G": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Apple iPhone Air 512GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 172900
   },
   "B0HJB8FM84": {
     "first_seen": "2026-11-27",
