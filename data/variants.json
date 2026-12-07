@@ -1661,7 +1661,7 @@
     },
     "B0HM6591T6": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 0,
      "points_pct": 0
     },
     "B0HM6LHBSL": {
@@ -1676,8 +1676,8 @@
     },
     "B0HM6QGJY8": {
      "last_seen": "2026-12-08",
-     "pct": 8,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6TJX4B": {
      "last_seen": "2026-12-05",
@@ -1691,12 +1691,12 @@
     },
     "B0HM6V6KBK": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 2,
      "points_pct": 0
     },
     "B0HM6VWYHM": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 0,
      "points_pct": 0
     },
     "B0HM6X4Q9B": {
@@ -1721,7 +1721,7 @@
     },
     "B0HM6ZX9NW": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 2,
      "points_pct": 0
     },
     "B0HM72WT3V": {
@@ -2244,7 +2244,7 @@
     },
     "B0FRZ314QQ": {
      "last_seen": "2026-12-08",
-     "pct": 21,
+     "pct": 19,
      "points_pct": 0
     },
     "B0FRZ31DFV": {
@@ -2259,7 +2259,7 @@
     },
     "B0FRZ34TZV": {
      "last_seen": "2026-12-08",
-     "pct": 21,
+     "pct": 19,
      "points_pct": 0
     },
     "B0FRZ39NNX": {
@@ -2269,7 +2269,7 @@
     },
     "B0FRZ3P2FG": {
      "last_seen": "2026-12-08",
-     "pct": 21,
+     "pct": 19,
      "points_pct": 0
     },
     "B0FRZ3Q2MT": {
@@ -2803,7 +2803,7 @@
     },
     "B0GXXVC67Q": {
      "last_seen": "2026-12-08",
-     "pct": 3,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXW36PX": {
@@ -3115,7 +3115,7 @@
     },
     "B0GRTHM63D": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTHTXL3": {
@@ -3135,7 +3135,7 @@
     },
     "B0GRTLBY1V": {
      "last_seen": "2026-12-08",
-     "pct": 3,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GRTLXZ75": {
@@ -3160,7 +3160,7 @@
     },
     "B0GRTP18HB": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTPJXFH": {
@@ -3185,7 +3185,7 @@
     },
     "B0GRTRCX5R": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTS1P53": {
@@ -3225,12 +3225,12 @@
     },
     "B0GRTX5F2S": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTXC9Q2": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTZWQV2": {
@@ -3250,7 +3250,7 @@
     },
     "B0GXXH5V6P": {
      "last_seen": "2026-12-08",
-     "pct": 9,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXKCM7K": {
@@ -3260,17 +3260,17 @@
     },
     "B0GXXKLG8V": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXKNND6": {
      "last_seen": "2026-12-08",
-     "pct": 12,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXPD7J2": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXPR4FS": {
@@ -3280,7 +3280,7 @@
     },
     "B0GXXQ1SLK": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 3,
      "points_pct": 0
     },
     "B0GXXRBTJ5": {
@@ -3315,7 +3315,7 @@
     },
     "B0GXXT296F": {
      "last_seen": "2026-12-08",
-     "pct": 9,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXT5GPL": {
@@ -3335,12 +3335,12 @@
     },
     "B0GXXV4XKN": {
      "last_seen": "2026-12-08",
-     "pct": 12,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXW7D17": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXWJTLX": {
@@ -3350,7 +3350,7 @@
     },
     "B0GXXYM3ZX": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GXXYWDZP": {
@@ -3542,7 +3542,7 @@
     },
     "B0GXXH5K77": {
      "last_seen": "2026-12-08",
-     "pct": 3,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXLRHP9": {
@@ -3790,7 +3790,7 @@
     },
     "B0GRTHHWVQ": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTLCXX3": {
@@ -3800,32 +3800,32 @@
     },
     "B0GRTLSXQV": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTLT713": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GRTPBBM9": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTPSDTP": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 3,
      "points_pct": 0
     },
     "B0GRTQB52X": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTSHX6G": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTSN9L1": {
@@ -3840,12 +3840,12 @@
     },
     "B0GRTW7QP5": {
      "last_seen": "2026-12-08",
-     "pct": 11,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRTXQRZL": {
      "last_seen": "2026-12-08",
-     "pct": 7,
+     "pct": 1,
      "points_pct": 0
     }
    },
@@ -4701,7 +4701,7 @@
     },
     "B0HJB812TG": {
      "last_seen": "2026-12-08",
-     "pct": 6,
+     "pct": 0,
      "points_pct": 1
     },
     "B0HJB92SDL": {
@@ -4736,7 +4736,7 @@
     },
     "B0HM6LQG97": {
      "last_seen": "2026-12-08",
-     "pct": 13,
+     "pct": 1,
      "points_pct": 0
     },
     "B0HM6NDKWB": {
@@ -4756,7 +4756,7 @@
     },
     "B0HM6NH5TX": {
      "last_seen": "2026-12-08",
-     "pct": 12,
+     "pct": 2,
      "points_pct": 0
     },
     "B0HM6NKVZ9": {
@@ -4796,7 +4796,7 @@
     },
     "B0HM6XGFG3": {
      "last_seen": "2026-12-08",
-     "pct": 13,
+     "pct": 3,
      "points_pct": 0
     },
     "B0HM6XJTKJ": {
@@ -4816,17 +4816,17 @@
     },
     "B0HM6Y54ZW": {
      "last_seen": "2026-12-08",
-     "pct": 12,
+     "pct": 1,
      "points_pct": 0
     },
     "B0HM6ZC3PT": {
      "last_seen": "2026-12-08",
-     "pct": 12,
+     "pct": 2,
      "points_pct": 0
     },
     "B0HM6ZJPJN": {
      "last_seen": "2026-12-08",
-     "pct": 12,
+     "pct": 2,
      "points_pct": 0
     },
     "B0HM6ZLPKZ": {
@@ -4841,12 +4841,12 @@
     },
     "B0HM71YB95": {
      "last_seen": "2026-12-08",
-     "pct": 13,
+     "pct": 3,
      "points_pct": 0
     },
     "B0HM72FZQ1": {
      "last_seen": "2026-12-08",
-     "pct": 13,
+     "pct": 3,
      "points_pct": 0
     },
     "B0HM72MT2H": {
@@ -5184,7 +5184,7 @@
     },
     "B0HM6ZLSD1": {
      "last_seen": "2026-12-08",
-     "pct": 4,
+     "pct": 2,
      "points_pct": 0
     },
     "B0HM77ZVRC": {
@@ -5293,55 +5293,55 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - ミラネーゼループ - （46mm）ケース用",
-   "last_sweep_at": "2026-12-07T19:07:22+09:00",
+   "last_sweep_at": "2026-12-08T01:07:22+09:00",
    "members": {
     "B0FQFMCFQ9": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQFX1NDM": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQG4F63T": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQG9J668": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQG9KKL9": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQGG99Y8": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQGP2STY": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQGPH8JJ": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQGVZR8V": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     },
     "B0FQGWGKF4": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": null,
      "points_pct": null
     }
