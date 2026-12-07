@@ -1426,8 +1426,8 @@
     },
     "B0FQFQDMQG": {
      "last_seen": "2026-12-07",
-     "pct": 8,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0FQFWHLMP": {
      "last_seen": "2026-12-07",
@@ -4646,8 +4646,8 @@
     },
     "B0HJ9VPLKQ": {
      "last_seen": "2026-12-07",
-     "pct": 15,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB11VYX": {
      "last_seen": "2026-12-07",
@@ -4786,8 +4786,8 @@
     },
     "B0HM6V6K5Y": {
      "last_seen": "2026-12-07",
-     "pct": 11,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6XDBGQ": {
      "last_seen": "2026-12-06",
@@ -4811,8 +4811,8 @@
     },
     "B0HM6Y4JMY": {
      "last_seen": "2026-12-07",
-     "pct": 13,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6Y54ZW": {
      "last_seen": "2026-12-07",
@@ -4856,8 +4856,8 @@
     },
     "B0HM72RZXN": {
      "last_seen": "2026-12-07",
-     "pct": 12,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM73Z2SM": {
      "last_seen": "2026-12-07",
@@ -5293,7 +5293,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - ミラネーゼループ - （46mm）ケース用",
-   "last_sweep_at": "2026-12-07T12:07:18+09:00",
+   "last_sweep_at": "2026-12-07T19:07:22+09:00",
    "members": {
     "B0FQFMCFQ9": {
      "last_seen": "2026-12-07",
