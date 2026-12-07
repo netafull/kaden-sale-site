@@ -500,10 +500,10 @@
     "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-08",
     "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 20,
+    "percent_off": 34,
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
-    "price": 86900,
+    "price": 71500,
     "past": [
       {
         "first_seen": "2026-08-29",
@@ -617,16 +617,6 @@
     "genre": "スマートウォッチ",
     "price": 23135
   },
-  "B0GX8DRYCX": {
-    "first_seen": "2026-09-03",
-    "first_seen_at": "2026-09-03T12:14:47+09:00",
-    "last_seen": "2026-12-08",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 15,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 23135
-  },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -697,16 +687,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 12060
-  },
-  "B09TW33Q5B": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T04:13:18+09:00",
-    "last_seen": "2026-12-08",
-    "title": "サンワサプライ(Sanwa Supply) キーボード ワイヤレス(USB Aレシーバー) スリムデザイン 抗菌 パンタグラフ ブラック SKB-WL36BK",
-    "percent_off": 59,
-    "brand": "サンワサプライ(Sanwa Supply)",
-    "genre": "キーボード・マウス",
-    "price": 1645
   },
   "B0F1FD99K8": {
     "first_seen": "2026-09-25",
@@ -900,6 +880,26 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0GX8DRYCX": {
+    "first_seen": "2026-09-03",
+    "first_seen_at": "2026-09-03T12:14:47+09:00",
+    "last_seen": "2026-12-08",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 15,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 23135
+  },
+  "B09TW33Q5B": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T04:13:18+09:00",
+    "last_seen": "2026-12-08",
+    "title": "サンワサプライ(Sanwa Supply) キーボード ワイヤレス(USB Aレシーバー) スリムデザイン 抗菌 パンタグラフ ブラック SKB-WL36BK",
+    "percent_off": 59,
+    "brand": "サンワサプライ(Sanwa Supply)",
+    "genre": "キーボード・マウス",
+    "price": 1645
   },
   "B0B57H4FD3": {
     "first_seen": "2026-11-11",
