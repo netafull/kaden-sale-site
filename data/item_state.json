@@ -9,21 +9,21 @@
     "genre": "Apple製品",
     "price": 18000
   },
-  "B0FQFLWSWZ": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 145900
-  },
   "B0FQG1QPLW": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-07",
     "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 145900
+  },
+  "B0FQFLWSWZ": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T04:13:46+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -68,6 +68,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 40260
+  },
+  "B0DGJ6BK8C": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T00:13:38+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple iPhone 16 Plus (128 GB) - ブラック SIMフリー 5G対応",
+    "percent_off": 16,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 121900
   },
   "B0GJTW9CL8": {
     "first_seen": "2026-08-07",
@@ -410,16 +420,6 @@
         "percent_off": null
       }
     ]
-  },
-  "B0HJ9V2FK4": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T01:14:15+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmスペースグレイアルミニウムケースとネイビーブルースポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 70000
   },
   "B0HJB1JJ9P": {
     "first_seen": "2026-11-20",
@@ -871,16 +871,6 @@
     "genre": "Apple製品",
     "price": 86200
   },
-  "B0HM7418KK": {
-    "first_seen": "2026-12-05",
-    "first_seen_at": "2026-12-05T06:14:17+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch Series 12（GPSモデル）- 46mmスペースグレイアルミニウムケースとネイビーブルースポーツバンド - M/L + （2年延長）AppleCare+ 盗難・紛失プラン for Apple Watch Series 12",
-    "percent_off": 11,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 86200
-  },
   "B0HM743C8M": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T06:14:17+09:00",
@@ -1275,24 +1265,24 @@
     "genre": "ワイヤレスイヤホン",
     "price": 30600
   },
-  "B0BHW435R7": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T23:13:14+09:00",
+  "B09QMCFQJL": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T21:13:23+09:00",
     "last_seen": "2026-12-07",
-    "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+    "title": "オーディオテクニカ ATH-M20xBT ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ブラック | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
     "percent_off": 31,
     "brand": "Audio Technica(オーディオテクニカ)",
     "genre": "ワイヤレスイヤホン",
     "price": 8300,
     "past": [
       {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-09",
-        "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+        "first_seen": "2026-11-06",
+        "last_seen": "2026-11-12",
+        "title": "オーディオテクニカ ATH-M20xBT ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ブラック | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
         "brand": null,
         "genre": null,
         "price": null,
-        "percent_off": 26
+        "percent_off": 17
       }
     ]
   },
@@ -1591,6 +1581,27 @@
       }
     ]
   },
+  "B0HBPC9W18": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T15:13:52+09:00",
+    "last_seen": "2026-12-07",
+    "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
+    "percent_off": 26,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 4445,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-12",
+        "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
+      }
+    ]
+  },
   "B0D7TQ9JWL": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T13:13:25+09:00",
@@ -1600,16 +1611,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 8990
-  },
-  "B0GW8FDRJ2": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T22:13:31+09:00",
-    "last_seen": "2026-12-07",
-    "title": "エレコム モバイルバッテリー 半固体電池 小型 軽量 薄型 5000mAh USB-C PD対応 20W 急速充電 ケーブル一体型 2台同時充電 長寿命 パススルー充電 PSE認証 iPhone対応 ミッドナイトブルー EC-C58MN",
-    "percent_off": 24,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 3257
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -1661,6 +1662,16 @@
     "genre": "モバイルバッテリー",
     "price": 6980
   },
+  "B0H389Q5ZB": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
+    "last_seen": "2026-12-07",
+    "title": "エレコム モバイルバッテリー 5000mAh 22.5W USB-C 直挿し プラグ一体型 ケーブル不要 急速充電 コンパクト 軽量 130g iPhone対応 パススルー充電 PSE認証 スイング式コネクタ Type-C ブルー EC-C28LBU",
+    "percent_off": 18,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 2136
+  },
   "B0H1BYKWRV": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -1700,16 +1711,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 7480
-  },
-  "B0FHK6F5G1": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T13:13:36+09:00",
-    "last_seen": "2026-12-07",
-    "title": "エレコム モバイルバッテリー 5000mAh 22.5W 軽量 小型 タイプC 直挿し USB-C一体型 スイング式コネクタ ケーブルいらずで挿すだけ充電 【 iPhone16/iPad 第10世代/Google Pixel9 対応】 ブラック EC-C28LBK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 2168
   },
   "B0GR9HWYZ8": {
     "first_seen": "2026-11-27",
@@ -2742,6 +2743,16 @@
       }
     ]
   },
+  "B0F2HXTC8D": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2026-12-07",
+    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 20,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 42491
+  },
   "B0H5KDLK7M": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2891,16 +2902,6 @@
     "brand": "XREAL",
     "genre": "XR・ARグラス",
     "price": 37380
-  },
-  "B0H4KF6WPW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-07",
-    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
-    "percent_off": 16,
-    "brand": "inmo",
-    "genre": "XR・ARグラス",
-    "price": 83900
   },
   "B0HKS1C2MZ": {
     "first_seen": "2026-11-27",
@@ -3899,6 +3900,77 @@
     "genre": "エアフライヤー",
     "price": 17270
   },
+  "B0HJ9V2FK4": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T01:14:15+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmスペースグレイアルミニウムケースとネイビーブルースポーツバンド - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 70000
+  },
+  "B0HM7418KK": {
+    "first_seen": "2026-12-05",
+    "first_seen_at": "2026-12-05T06:14:17+09:00",
+    "last_seen": "2026-12-07",
+    "title": "Apple Watch Series 12（GPSモデル）- 46mmスペースグレイアルミニウムケースとネイビーブルースポーツバンド - M/L + （2年延長）AppleCare+ 盗難・紛失プラン for Apple Watch Series 12",
+    "percent_off": 11,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 86200
+  },
+  "B0BHW435R7": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T23:13:14+09:00",
+    "last_seen": "2026-12-07",
+    "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+    "percent_off": 31,
+    "brand": "Audio Technica(オーディオテクニカ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8300,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-09",
+        "title": "オーディオテクニカ ATH-M20xBT WH ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ホワイト | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 26
+      }
+    ]
+  },
+  "B0GW8FDRJ2": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T22:13:31+09:00",
+    "last_seen": "2026-12-07",
+    "title": "エレコム モバイルバッテリー 半固体電池 小型 軽量 薄型 5000mAh USB-C PD対応 20W 急速充電 ケーブル一体型 2台同時充電 長寿命 パススルー充電 PSE認証 iPhone対応 ミッドナイトブルー EC-C58MN",
+    "percent_off": 24,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 3257
+  },
+  "B0FHK6F5G1": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T13:13:36+09:00",
+    "last_seen": "2026-12-07",
+    "title": "エレコム モバイルバッテリー 5000mAh 22.5W 軽量 小型 タイプC 直挿し USB-C一体型 スイング式コネクタ ケーブルいらずで挿すだけ充電 【 iPhone16/iPad 第10世代/Google Pixel9 対応】 ブラック EC-C28LBK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "モバイルバッテリー",
+    "price": 2168
+  },
+  "B0H4KF6WPW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-07",
+    "title": "INMO GO3 AIスマートグラス リアルタイム翻訳を眼前に表示 127言語対応 AIアシスタント カメラ搭載ARグラス 軽量設計 会議/スピーチ/海外旅行/ナビゲーション",
+    "percent_off": 16,
+    "brand": "inmo",
+    "genre": "XR・ARグラス",
+    "price": 83900
+  },
   "B0HJ9VPLKQ": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T00:15:28+09:00",
@@ -3979,16 +4051,6 @@
     "genre": "モバイルバッテリー",
     "price": 5190
   },
-  "B0H389Q5ZB": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
-    "last_seen": "2026-12-07",
-    "title": "エレコム モバイルバッテリー 5000mAh 22.5W USB-C 直挿し プラグ一体型 ケーブル不要 急速充電 コンパクト 軽量 130g iPhone対応 パススルー充電 PSE認証 スイング式コネクタ Type-C ブルー EC-C28LBU",
-    "percent_off": 18,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 2136
-  },
   "B0BN5ZG2T8": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T21:13:23+09:00",
@@ -4019,16 +4081,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 3600
-  },
-  "B0F2HXTC8D": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
-    "last_seen": "2026-12-07",
-    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 20,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 42491
   },
   "B0GGX35X72": {
     "first_seen": "2026-12-06",
@@ -6323,27 +6375,6 @@
       }
     ]
   },
-  "B09QMCFQJL": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T21:13:23+09:00",
-    "last_seen": "2026-12-04",
-    "title": "オーディオテクニカ ATH-M20xBT ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ブラック | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
-    "percent_off": 31,
-    "brand": "Audio Technica(オーディオテクニカ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8300,
-    "past": [
-      {
-        "first_seen": "2026-11-06",
-        "last_seen": "2026-11-12",
-        "title": "オーディオテクニカ ATH-M20xBT ワイヤレスヘッドホン モニターヘッドホン Bluetooth 有線 ブラック | ヘッドホン 40mmCCAWボイスコイルドライバー 216gの軽量ボディ マルチポイント 低遅延モード 最大60時間再生 ハンズフリー通話 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
-  },
   "B0HJB1QJH7": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T14:15:01+09:00",
@@ -7022,27 +7053,6 @@
       }
     ]
   },
-  "B0HBPC9W18": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T15:13:52+09:00",
-    "last_seen": "2026-12-02",
-    "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
-    "percent_off": 26,
-    "brand": "エレコム(ELECOM)",
-    "genre": "モバイルバッテリー",
-    "price": 4445,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-12",
-        "title": "エレコム モバイルバッテリー Qi2対応 ワイヤレス充電 5000mAh 薄型 約8.5mm 軽量 約120g MagSafe対応 マグネット式 最大15W USB-C 20W PD対応 パススルー iPhone 17/16/15 シリーズ対応 Switch 2 対応 機内持ち込み可 PSE技術基準適合 ブラック EC-C71BK",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
-  },
   "B0BQ3GL5HR": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T21:13:23+09:00",
@@ -7603,16 +7613,6 @@
     "first_seen_at": "2026-11-30T00:13:38+09:00",
     "last_seen": "2026-11-30",
     "title": "Apple iPhone 16 Plus (128 GB) - ホワイト SIMフリー 5G対応",
-    "percent_off": 16,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 121900
-  },
-  "B0DGJ6BK8C": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T00:13:38+09:00",
-    "last_seen": "2026-11-30",
-    "title": "Apple iPhone 16 Plus (128 GB) - ブラック SIMフリー 5G対応",
     "percent_off": 16,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
