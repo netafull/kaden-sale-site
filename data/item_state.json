@@ -608,6 +608,16 @@
     "genre": "充電器",
     "price": 1484
   },
+  "B0DBL3TMRH": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-09",
+    "title": "Anker Charger (25W) ブルー | USB-C 急速充電器 【USB PD 対応/PSE技術基準適合/PPS規格対応】Galaxy S24 / iPhone 16 / iPad 各種 その他機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2190
+  },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
     "first_seen_at": "2026-11-25T09:13:18+09:00",
@@ -861,7 +871,7 @@
     "percent_off": 24,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 3508
+    "price": 3509
   },
   "B0BKPL1VKW": {
     "first_seen": "2026-11-13",
@@ -1198,16 +1208,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2790
-  },
-  "B0DBL3TMRH": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker Charger (25W) ブルー | USB-C 急速充電器 【USB PD 対応/PSE技術基準適合/PPS規格対応】Galaxy S24 / iPhone 16 / iPad 各種 その他機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2190
   },
   "B08PTPTMH5": {
     "first_seen": "2026-10-13",
