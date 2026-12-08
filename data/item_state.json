@@ -375,16 +375,6 @@
     "genre": "モバイルバッテリー",
     "price": 8980
   },
-  "B0GCZMBX21": {
-    "first_seen": "2026-11-19",
-    "first_seen_at": "2026-11-19T00:14:50+09:00",
-    "last_seen": "2026-12-09",
-    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 3980
-  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -476,11 +466,11 @@
     "genre": "充電器",
     "price": 2990
   },
-  "B0B57H4FD3": {
-    "first_seen": "2026-11-11",
-    "first_seen_at": "2026-11-11T22:15:55+09:00",
+  "B0B2QSZRCV": {
+    "first_seen": "2026-09-22",
+    "first_seen_at": "2026-09-22T22:14:54+09:00",
     "last_seen": "2026-12-09",
-    "title": "Anker 511 Charger (Nano 3, 30W) パープル | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
+    "title": "Anker 511 Charger (Nano 3, 30W) ブルー | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
     "percent_off": null,
     "brand": "Anker",
     "genre": "充電器",
@@ -515,6 +505,27 @@
     "brand": "Anker",
     "genre": "モニター・ディスプレイ",
     "price": 3990
+  },
+  "B0GF29FF6N": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-09",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990,
+    "past": [
+      {
+        "first_seen": "2026-10-05",
+        "last_seen": "2026-11-22",
+        "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応 PSE技術基準適合",
+        "brand": "Anker",
+        "genre": "モニター・ディスプレイ",
+        "price": 2990,
+        "percent_off": 25
+      }
+    ]
   },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
@@ -556,16 +567,6 @@
     "genre": "充電器",
     "price": 2940
   },
-  "B0CTC7KYZF": {
-    "first_seen": "2026-09-26",
-    "first_seen_at": "2026-09-26T23:15:00+09:00",
-    "last_seen": "2026-12-09",
-    "title": "UGREEN 卓上急速充電器 300W Type-C 4C1A 単ポート140W常時対応 縦型省スペースPD3.1/PPS 5A/QC5.0 | 5ポート同時急速充電 USB-C *4とUSB-A*1 ダブルGaN MacBook Pro16/PD対応Macbook M4/iPad/iphone18/17/16/Galaxy/Android/PCに急速充電対応【レッドドット・デザイン賞受賞】",
-    "percent_off": 29,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 15800
-  },
   "B0F2MRRKH7": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -586,6 +587,16 @@
         "percent_off": 22
       }
     ]
+  },
+  "B0CTC7KYZF": {
+    "first_seen": "2026-09-26",
+    "first_seen_at": "2026-09-26T23:15:00+09:00",
+    "last_seen": "2026-12-09",
+    "title": "UGREEN 卓上急速充電器 300W Type-C 4C1A 単ポート140W常時対応 縦型省スペースPD3.1/PPS 5A/QC5.0 | 5ポート同時急速充電 USB-C *4とUSB-A*1 ダブルGaN MacBook Pro16/PD対応Macbook M4/iPad/iphone18/17/16/Galaxy/Android/PCに急速充電対応【レッドドット・デザイン賞受賞】",
+    "percent_off": 29,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 15800
   },
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
@@ -902,27 +913,6 @@
     "genre": "キーボード・マウス",
     "price": 4700
   },
-  "B078YH856D": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-09",
-    "title": "ロジクール M705m ワイヤレスマウス 無線 Unifying 7ボタン 高速スクロール 電池寿命最大36ケ月 ワイヤレス マウス チャコール windows mac chrome 国内正規品",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4391,
-    "past": [
-      {
-        "first_seen": "2026-08-17",
-        "last_seen": "2026-11-12",
-        "title": "ロジクール M705m ワイヤレスマウス 無線 Unifying 7ボタン 高速スクロール 電池寿命最大36ケ月 ワイヤレス マウス チャコール windows mac chrome 国内正規品",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
-  },
   "B0CJR8Y56J": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -981,6 +971,47 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0GCZMBX21": {
+    "first_seen": "2026-11-19",
+    "first_seen_at": "2026-11-19T00:14:50+09:00",
+    "last_seen": "2026-12-09",
+    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 3980
+  },
+  "B0B57H4FD3": {
+    "first_seen": "2026-11-11",
+    "first_seen_at": "2026-11-11T22:15:55+09:00",
+    "last_seen": "2026-12-09",
+    "title": "Anker 511 Charger (Nano 3, 30W) パープル | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2790
+  },
+  "B078YH856D": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-09",
+    "title": "ロジクール M705m ワイヤレスマウス 無線 Unifying 7ボタン 高速スクロール 電池寿命最大36ケ月 ワイヤレス マウス チャコール windows mac chrome 国内正規品",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4391,
+    "past": [
+      {
+        "first_seen": "2026-08-17",
+        "last_seen": "2026-11-12",
+        "title": "ロジクール M705m ワイヤレスマウス 無線 Unifying 7ボタン 高速スクロール 電池寿命最大36ケ月 ワイヤレス マウス チャコール windows mac chrome 国内正規品",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
       }
     ]
   },
@@ -1227,27 +1258,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 21480
-  },
-  "B0GF29FF6N": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990,
-    "past": [
-      {
-        "first_seen": "2026-10-05",
-        "last_seen": "2026-11-22",
-        "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応 PSE技術基準適合",
-        "brand": "Anker",
-        "genre": "モニター・ディスプレイ",
-        "price": 2990,
-        "percent_off": 25
-      }
-    ]
   },
   "B0F9KKHJPB": {
     "first_seen": "2026-12-04",
@@ -5405,16 +5415,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2950
-  },
-  "B0B2QSZRCV": {
-    "first_seen": "2026-09-22",
-    "first_seen_at": "2026-09-22T22:14:54+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Anker 511 Charger (Nano 3, 30W) ブルー | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2790
   },
   "B0D6QP8XTX": {
     "first_seen": "2026-12-06",
