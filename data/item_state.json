@@ -19,6 +19,27 @@
     "genre": "Apple製品",
     "price": 4649
   },
+  "B0DL76T2FJ": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T09:13:39+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+    "percent_off": 16,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 273146,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-05",
+        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 5
+      }
+    ]
+  },
   "B0DL6RT3DN": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T20:16:01+09:00",
@@ -27,7 +48,7 @@
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 249686
+    "price": 249715
   },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
@@ -494,6 +515,16 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 8323
+  },
+  "B08PTPTMH5": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T09:15:04+09:00",
+    "last_seen": "2026-12-08",
+    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
+    "percent_off": 14,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 2303
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
@@ -1302,16 +1333,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 2269
-  },
-  "B08PTPTMH5": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T09:15:04+09:00",
-    "last_seen": "2026-12-08",
-    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
-    "percent_off": 14,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 2303
   },
   "B0CXDDGSD7": {
     "first_seen": "2026-11-27",
@@ -4795,27 +4816,6 @@
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
     "price": 49945
-  },
-  "B0DL76T2FJ": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-    "percent_off": 16,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 273146,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-05",
-        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 5
-      }
-    ]
   },
   "B0F6NFHB31": {
     "first_seen": "2026-07-25",
