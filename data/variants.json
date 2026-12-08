@@ -724,8 +724,8 @@
     },
     "B0DL72ZHHF": {
      "last_seen": "2026-12-08",
-     "pct": 23,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0DL75NDN8": {
      "last_seen": "2026-12-08",
@@ -2627,12 +2627,12 @@
    "members": {
     "B0FQFQDN6K": {
      "last_seen": "2026-12-08",
-     "pct": 6,
+     "pct": 0,
      "points_pct": 1
     },
     "B0FRZ3SZWX": {
      "last_seen": "2026-12-08",
-     "pct": 5,
+     "pct": 0,
      "points_pct": 0
     }
    },
