@@ -539,7 +539,7 @@
     "first_seen": "2026-10-23",
     "first_seen_at": "2026-10-23T21:15:12+09:00",
     "last_seen": "2026-12-08",
-    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
+    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器/iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
     "percent_off": null,
     "brand": "Anker",
     "genre": "充電器",
@@ -606,16 +606,6 @@
     "genre": "充電器",
     "price": 3990
   },
-  "B0BF44GF6J": {
-    "first_seen": "2026-08-09",
-    "first_seen_at": "2026-08-09T01:55:23+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker 523 Charger (Nano 3, 47W) ブラック - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990
-  },
   "B0GF26RSYQ": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -633,7 +623,7 @@
     "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
     "percent_off": null,
     "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
+    "genre": "充電器",
     "price": 3990,
     "past": [
       {
@@ -646,16 +636,6 @@
         "percent_off": 25
       }
     ]
-  },
-  "B0GF1TCR97": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) オレンジ - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 3990
   },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
@@ -688,6 +668,16 @@
       }
     ]
   },
+  "B0DG93MZCR": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-08",
+    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2180
+  },
   "B0DBL3TMRH": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T13:12:56+09:00",
@@ -698,15 +688,15 @@
     "genre": "充電器",
     "price": 2190
   },
-  "B0DG93MZCR": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
+  "B0FYFDD1WW": {
+    "first_seen": "2026-11-14",
+    "first_seen_at": "2026-11-14T01:15:03+09:00",
     "last_seen": "2026-12-08",
-    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
+    "title": "UGREEN 160W 急速 充電器 カラーディスプレイ搭載 Type-C 4C1A 5ポート PD3.2/PPS5A/QC4対応 折り畳み式 | 5ポート USB-C*4とUSB-A*1 ワンタッチで縦横表示切替・アニメーション表示・リアルタイム充電状況確認 MacBook/iPhone18/17/16/15/14/13/Galaxy S26 Ultra/Xperia他各種対応 PSE適合",
     "percent_off": null,
     "brand": "UGREEN",
     "genre": "充電器",
-    "price": 2180
+    "price": 12980
   },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
@@ -878,7 +868,7 @@
     "percent_off": 24,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 109830
+    "price": 109812
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -895,16 +885,6 @@
     "first_seen_at": "2026-11-01T19:15:08+09:00",
     "last_seen": "2026-12-08",
     "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 15,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 23135
-  },
-  "B0GX8DRYCX": {
-    "first_seen": "2026-09-03",
-    "first_seen_at": "2026-09-03T12:14:47+09:00",
-    "last_seen": "2026-12-08",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
     "percent_off": 15,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
@@ -980,16 +960,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 46800
-  },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": null,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 12060
   },
   "B0F1FD99K8": {
     "first_seen": "2026-09-25",
@@ -1194,6 +1164,46 @@
       }
     ]
   },
+  "B0BF44GF6J": {
+    "first_seen": "2026-08-09",
+    "first_seen_at": "2026-08-09T01:55:23+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker 523 Charger (Nano 3, 47W) ブラック - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990
+  },
+  "B0GF1TCR97": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) オレンジ - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 3990
+  },
+  "B0GX8DRYCX": {
+    "first_seen": "2026-09-03",
+    "first_seen_at": "2026-09-03T12:14:47+09:00",
+    "last_seen": "2026-12-08",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 15,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 23135
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": null,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 12060
+  },
   "B09JK9F927": {
     "first_seen": "2026-11-07",
     "first_seen_at": "2026-11-07T07:15:07+09:00",
@@ -1224,16 +1234,6 @@
         "percent_off": 15
       }
     ]
-  },
-  "B0FYFDD1WW": {
-    "first_seen": "2026-11-14",
-    "first_seen_at": "2026-11-14T01:15:03+09:00",
-    "last_seen": "2026-12-08",
-    "title": "UGREEN 160W 急速 充電器 カラーディスプレイ搭載 Type-C 4C1A 5ポート PD3.2/PPS5A/QC4対応 折り畳み式 | 5ポート USB-C*4とUSB-A*1 ワンタッチで縦横表示切替・アニメーション表示・リアルタイム充電状況確認 MacBook/iPhone18/17/16/15/14/13/Galaxy S26 Ultra/Xperia他各種対応 PSE適合",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 12980
   },
   "B0GGZ5698C": {
     "first_seen": "2026-11-27",

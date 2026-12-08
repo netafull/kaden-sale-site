@@ -5286,7 +5286,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - ミラネーゼループ - （46mm）ケース用",
-   "last_sweep_at": "2026-12-08T07:07:23+09:00",
+   "last_sweep_at": "2026-12-08T14:07:12+09:00",
    "members": {
     "B0FQFMCFQ9": {
      "last_seen": "2026-12-08",
@@ -5342,6 +5342,16 @@
    "no_variations": false,
    "seed": "B0FQGG99Y8",
    "variation_count": 10
+  },
+  "B0HTC32H74": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "Apple AirPods Max 2 - シルバー(RED)",
+   "last_sweep_at": "2026-12-08T14:07:12+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B0HTC32H74",
+   "variation_count": null
   }
  },
  "version": 1
