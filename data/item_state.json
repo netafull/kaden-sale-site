@@ -405,6 +405,26 @@
     "genre": "充電器",
     "price": 14990
   },
+  "B09CH44769": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T01:15:06+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker PowerPort III 3-Port 65W Pod ブラック - 最大65W出力の充電器 / USB-C×2 USB-A×1 | 65W USB-C/Type-C 急速充電器 ノートPCとスマホを3台同時充電。USB-C/Type-C 2ポートとUSB-A1ポート搭載。Anker GaN II採用。MacBook Pro MacBook Air iPad iPhone対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 5490
+  },
+  "B099ZNTRL5": {
+    "first_seen": "2026-10-23",
+    "first_seen_at": "2026-10-23T21:15:12+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1790
+  },
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
     "first_seen_at": "2026-08-05T21:15:31+09:00",
@@ -434,6 +454,57 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 5480
+  },
+  "B0BF43HS1G": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker 523 Charger (Nano 3, 47W) ホワイト - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990
+  },
+  "B0BF44GF6J": {
+    "first_seen": "2026-08-09",
+    "first_seen_at": "2026-08-09T01:55:23+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker 523 Charger (Nano 3, 47W) ブラック - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990
+  },
+  "B0D3GG4M9N": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T23:15:03+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker Prime Charger (200W, 6 Ports, GaN) - 合計最大200W・6ポート(USB-C×4 USB-A×2) | 単ポート最大100W・合計最大200Wの超高出力で6台同時充電を実現。MacBook Pro 2台も同時に急速充電でき、デスク上の充電環境を1台に集約できる卓上充電器。Type-C PD対応 ActiveShield 3.0 PSE適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 12990
+  },
+  "B0F2MRRKH7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker Prime Charger (160W, 3 Ports) シルバー - 合計最大160W・3ポート (USB-C×3) 急速充電器 | 合計最大160W・単ポート最大140Wの高出力と約42%小型化を実現。タッチ式ディスプレイで出力や温度を確認でき、ノートPCやスマホを3台同時充電できる充電器。USB-C×3 GaNPrime 2.0 PowerIQ 5.0",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 17990,
+    "past": [
+      {
+        "first_seen": "2026-10-13",
+        "last_seen": "2026-11-03",
+        "title": "Anker Prime Charger (160W, 3 Ports) シルバー | 急速充電器 160W type-c 3ポート【PSE技術基準適合/折りたたみ式プラグ】iphone 18 MacBook PD対応Windows PC iPad Galaxy Android スマートフォン ノートPC 各種",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 22
+      }
+    ]
   },
   "B0GHQ48YFG": {
     "first_seen": "2026-12-03",
@@ -495,6 +566,16 @@
     "brand": "KIOXIA",
     "genre": "SSD・メモリーカード",
     "price": 2303
+  },
+  "B0GF26RSYQ": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 3990
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
@@ -951,16 +1032,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2790
-  },
-  "B0GF26RSYQ": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 3990
   },
   "B0CH7QDDMS": {
     "first_seen": "2026-11-20",
@@ -2262,16 +2333,6 @@
     "genre": "モバイルバッテリー",
     "price": 5980
   },
-  "B09CH44769": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T01:15:06+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker PowerPort III 3-Port 65W Pod ブラック - 最大65W出力の充電器 / USB-C×2 USB-A×1 | 65W USB-C/Type-C 急速充電器 ノートPCとスマホを3台同時充電。USB-C/Type-C 2ポートとUSB-A1ポート搭載。Anker GaN II採用。MacBook Pro MacBook Air iPad iPhone対応",
-    "percent_off": 46,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2990
-  },
   "B09JK9F927": {
     "first_seen": "2026-11-07",
     "first_seen_at": "2026-11-07T07:15:07+09:00",
@@ -2291,16 +2352,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2290
-  },
-  "B099ZNTRL5": {
-    "first_seen": "2026-10-23",
-    "first_seen_at": "2026-10-23T21:15:12+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器 / iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
-    "percent_off": 41,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 990
   },
   "B09BJTCC88": {
     "first_seen": "2026-11-27",
@@ -2333,16 +2384,6 @@
     "genre": "充電器",
     "price": 2690
   },
-  "B0BF43HS1G": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker 523 Charger (Nano 3, 47W) ホワイト - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
-    "percent_off": 31,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2760
-  },
   "B0D8RSX6W2": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T00:15:39+09:00",
@@ -2353,16 +2394,6 @@
     "genre": "充電器",
     "price": 3340
   },
-  "B0BF44GF6J": {
-    "first_seen": "2026-08-09",
-    "first_seen_at": "2026-08-09T01:55:23+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker 523 Charger (Nano 3, 47W) ブラック - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
-    "percent_off": 33,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2670
-  },
   "B0G7HZT7DN": {
     "first_seen": "2026-11-18",
     "first_seen_at": "2026-11-18T22:15:10+09:00",
@@ -2372,16 +2403,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 9395
-  },
-  "B0D3GG4M9N": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T23:15:03+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker Prime Charger (200W, 6 Ports, GaN) - 合計最大200W・6ポート(USB-C×4 USB-A×2) | 単ポート最大100W・合計最大200Wの超高出力で6台同時充電を実現。MacBook Pro 2台も同時に急速充電でき、デスク上の充電環境を1台に集約できる卓上充電器。Type-C PD対応 ActiveShield 3.0 PSE適合",
-    "percent_off": 35,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 8390
   },
   "B09N9F6WSX": {
     "first_seen": "2026-11-27",
@@ -2493,27 +2514,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 8980
-  },
-  "B0F2MRRKH7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Anker Prime Charger (160W, 3 Ports) シルバー - 合計最大160W・3ポート (USB-C×3) 急速充電器 | 合計最大160W・単ポート最大140Wの高出力と約42%小型化を実現。タッチ式ディスプレイで出力や温度を確認でき、ノートPCやスマホを3台同時充電できる充電器。USB-C×3 GaNPrime 2.0 PowerIQ 5.0",
-    "percent_off": 28,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 12990,
-    "past": [
-      {
-        "first_seen": "2026-10-13",
-        "last_seen": "2026-11-03",
-        "title": "Anker Prime Charger (160W, 3 Ports) シルバー | 急速充電器 160W type-c 3ポート【PSE技術基準適合/折りたたみ式プラグ】iphone 18 MacBook PD対応Windows PC iPad Galaxy Android スマートフォン ノートPC 各種",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 22
-      }
-    ]
   },
   "B06ZXXQGZ8": {
     "first_seen": "2026-10-13",
