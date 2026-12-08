@@ -224,26 +224,15 @@
     "genre": "ワイヤレスイヤホン",
     "price": 15200
   },
-  "B0DT4PHGV5": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T21:13:11+09:00",
+  "B0DT4RGDSJ": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T00:15:28+09:00",
     "last_seen": "2026-12-08",
-    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) シルバー | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
+    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 17990,
-    "past": [
-      {
-        "first_seen": "2026-09-15",
-        "last_seen": "2026-10-31",
-        "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) シルバー | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 22
-      }
-    ]
+    "price": 17990
   },
   "B0CL8S3WMX": {
     "first_seen": "2026-12-04",
@@ -397,6 +386,16 @@
     "genre": "モバイルバッテリー",
     "price": 8980
   },
+  "B0GCZMBX21": {
+    "first_seen": "2026-11-19",
+    "first_seen_at": "2026-11-19T00:14:50+09:00",
+    "last_seen": "2026-12-08",
+    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 3980
+  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -478,27 +477,6 @@
       }
     ]
   },
-  "B0CM61GJFN": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 14990,
-    "past": [
-      {
-        "first_seen": "2026-10-18",
-        "last_seen": "2026-11-17",
-        "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 15W / magsafe対応 / Airpods充電 / iPhone 18 / 17 / 16 シリーズ",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 14990,
-        "percent_off": null
-      }
-    ]
-  },
   "B0DW2SYD5H": {
     "first_seen": "2026-08-15",
     "first_seen_at": "2026-08-15T20:37:29+09:00",
@@ -529,11 +507,11 @@
     "genre": "充電器",
     "price": 5480
   },
-  "B0BF44GF6J": {
-    "first_seen": "2026-08-09",
-    "first_seen_at": "2026-08-09T01:55:23+09:00",
+  "B0BF43HS1G": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
     "last_seen": "2026-12-08",
-    "title": "Anker 523 Charger (Nano 3, 47W) ブラック - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
+    "title": "Anker 523 Charger (Nano 3, 47W) ホワイト - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
     "percent_off": null,
     "brand": "Anker",
     "genre": "充電器",
@@ -865,15 +843,15 @@
     "genre": "キーボード・マウス",
     "price": 12200
   },
-  "B0BKPR1SPC": {
-    "first_seen": "2026-11-07",
-    "first_seen_at": "2026-11-07T13:16:06+09:00",
+  "B0BKPL1VKW": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T21:14:48+09:00",
     "last_seen": "2026-12-08",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LGR ラージ グラファイト M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 22,
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 21,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4102
+    "price": 4145
   },
   "B015H5YHEM": {
     "first_seen": "2026-11-30",
@@ -946,6 +924,16 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
+  "B0GL26M6Z2": {
+    "first_seen": "2026-08-21",
+    "first_seen_at": "2026-08-21T12:19:55+09:00",
+    "last_seen": "2026-12-08",
+    "title": "エレコム ワイヤレスキーボード 静音 フルサイズ テンキー付 無線2.4GHz Windows macOS ChromeOS メンブレン式 ブラック TK-QT11FDMABK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2690
+  },
   "B0BHL1ZCY9": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -965,6 +953,68 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13980
+  },
+  "B0DT4PHGV5": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T21:13:11+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) シルバー | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 17990,
+    "past": [
+      {
+        "first_seen": "2026-09-15",
+        "last_seen": "2026-10-31",
+        "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) シルバー | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 22
+      }
+    ]
+  },
+  "B0CM61GJFN": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 14990,
+    "past": [
+      {
+        "first_seen": "2026-10-18",
+        "last_seen": "2026-11-17",
+        "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 15W / magsafe対応 / Airpods充電 / iPhone 18 / 17 / 16 シリーズ",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 14990,
+        "percent_off": null
+      }
+    ]
+  },
+  "B0BF44GF6J": {
+    "first_seen": "2026-08-09",
+    "first_seen_at": "2026-08-09T01:55:23+09:00",
+    "last_seen": "2026-12-08",
+    "title": "Anker 523 Charger (Nano 3, 47W) ブラック - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990
+  },
+  "B0BKPR1SPC": {
+    "first_seen": "2026-11-07",
+    "first_seen_at": "2026-11-07T13:16:06+09:00",
+    "last_seen": "2026-12-08",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LGR ラージ グラファイト M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4102
   },
   "B0D16ZYVPN": {
     "first_seen": "2026-11-28",
@@ -1068,16 +1118,6 @@
       }
     ]
   },
-  "B0GCZMBX21": {
-    "first_seen": "2026-11-19",
-    "first_seen_at": "2026-11-19T00:14:50+09:00",
-    "last_seen": "2026-12-08",
-    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 3980
-  },
   "B0B2QR2VC9": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T23:14:46+09:00",
@@ -1138,16 +1178,6 @@
     "genre": "キーボード・マウス",
     "price": 20029
   },
-  "B0GL26M6Z2": {
-    "first_seen": "2026-08-21",
-    "first_seen_at": "2026-08-21T12:19:55+09:00",
-    "last_seen": "2026-12-08",
-    "title": "エレコム ワイヤレスキーボード 静音 フルサイズ テンキー付 無線2.4GHz Windows macOS ChromeOS メンブレン式 ブラック TK-QT11FDMABK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2690
-  },
   "B0FR7Q59GQ": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T21:14:21+09:00",
@@ -1178,26 +1208,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 21480
   },
-  "B0DT4RGDSJ": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T00:15:28+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 17990
-  },
-  "B0BF43HS1G": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker 523 Charger (Nano 3, 47W) ホワイト - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990
-  },
   "B0GF29FF6N": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T13:12:56+09:00",
@@ -1218,16 +1228,6 @@
         "percent_off": 25
       }
     ]
-  },
-  "B0BKPL1VKW": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T21:14:48+09:00",
-    "last_seen": "2026-12-08",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 21,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4145
   },
   "B0F9KKHJPB": {
     "first_seen": "2026-12-04",
