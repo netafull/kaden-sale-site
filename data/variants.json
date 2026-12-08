@@ -700,7 +700,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2024 iMac 8 コア CPU、8 コア GPU の M4 チ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0DL6MTB5K": {
      "last_seen": "2026-12-08",
@@ -765,7 +765,7 @@
    },
    "no_variations": false,
    "seed": "B0DL6PRKX9",
-   "variation_count": 11
+   "variation_count": 10
   },
   "B0DNQBNQ12": {
    "aliases": {
@@ -774,7 +774,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPad mini(A17 Pro):Apple Intellige",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0DK434GZL": {
      "last_seen": "2026-12-02",
@@ -827,7 +827,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "iPad(A16と第10世代)用Magic Keyboard Folio - 日",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0BJN7ZJF6": {
      "last_seen": "2026-12-08",
@@ -843,7 +843,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Pro（M5）用Magic Keyboard -",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0D3J6Y26W": {
      "last_seen": "2026-12-08",
@@ -934,7 +934,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air (M4) 用Magic Keyboard",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0DZ7YJC17": {
      "last_seen": "2026-12-08",
@@ -1027,7 +1027,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11 インチ iPad (A16): 11 インチモデル、Liqui",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0DZ7VR1V5": {
      "last_seen": "2026-12-04",
@@ -1223,7 +1223,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Pencil (USB-C): ピクセルレベルの精度。傾きを感知する",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0CL7Z6M4J": {
      "last_seen": "2026-12-08",
@@ -1274,7 +1274,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Magic Trackpad (USB-C) - ホワイト(Multi-Touc",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0DL6WXF1G": {
      "last_seen": "2026-12-08",
@@ -1392,7 +1392,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：P",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FQFJN864": {
      "last_seen": "2026-12-08",
@@ -1445,7 +1445,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Series 11(GPSモデル)- 42mmローズゴー",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FQFJ1XJN": {
      "last_seen": "2026-12-08",
@@ -1506,7 +1506,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0HJ9ZMG17": {
      "last_seen": "2026-12-08",
@@ -1577,7 +1577,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPSモデル）",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FQFQ5BGS": {
      "last_seen": "2026-12-08",
@@ -1595,9 +1595,9 @@
      "points_pct": null
     },
     "B0HJ9TYVYH": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 1
     },
     "B0HJ9XLDYS": {
      "last_seen": "2026-12-08",
@@ -1690,9 +1690,9 @@
      "points_pct": null
     },
     "B0HM6ZGWK6": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 2,
+     "points_pct": 0
     },
     "B0HM6ZX9NW": {
      "last_seen": "2026-12-08",
@@ -1700,9 +1700,9 @@
      "points_pct": 0
     },
     "B0HM72WT3V": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
     },
     "B0HM7769YD": {
      "last_seen": "2026-12-05",
@@ -1723,7 +1723,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - モダンバックル - （42mm）ケース用 ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FQFJFZ44": {
      "last_seen": "2026-12-08",
@@ -1752,13 +1752,13 @@
     },
     "B0FQGPHLH1": {
      "last_seen": "2026-12-08",
-     "pct": 0,
+     "pct": 27,
      "points_pct": 1
     },
     "B0FQGWJXBK": {
      "last_seen": "2026-12-08",
-     "pct": 0,
-     "points_pct": 1
+     "pct": 27,
+     "points_pct": 0
     },
     "B0FQGY7V77": {
      "last_seen": "2026-12-08",
@@ -1839,7 +1839,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツバンド - （40mm）ケース用 ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FQFM1QKM": {
      "last_seen": "2026-12-08",
@@ -2286,7 +2286,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツループ - （46mm）ケース用 ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FQFJY7M5": {
      "last_seen": "2026-12-08",
@@ -2644,7 +2644,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0FWD9841J": {
      "last_seen": "2026-12-05",
@@ -2662,7 +2662,7 @@
      "points_pct": 1
     },
     "B0FWDCD7YC": {
-     "last_seen": "2026-12-05",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
@@ -2697,7 +2697,7 @@
      "points_pct": 1
     },
     "B0FX3ZQKNY": {
-     "last_seen": "2026-12-05",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
@@ -2782,8 +2782,8 @@
      "points_pct": 0
     },
     "B0GXXW36PX": {
-     "last_seen": "2026-12-05",
-     "pct": 1,
+     "last_seen": "2026-12-08",
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXY46FP": {
@@ -2799,7 +2799,7 @@
    },
    "no_variations": false,
    "seed": "B0FX46NSHB",
-   "variation_count": 9
+   "variation_count": 12
   },
   "B0FWJR4K4Q": {
    "aliases": {
@@ -2946,7 +2946,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0GQW2939K": {
      "last_seen": "2026-12-05",
@@ -2955,8 +2955,8 @@
     },
     "B0GQW2J67Z": {
      "last_seen": "2026-12-08",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0GQW5P438": {
      "last_seen": "2026-12-08",
@@ -2985,18 +2985,18 @@
     },
     "B0GQWFB3MV": {
      "last_seen": "2026-12-08",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0GQWJCR4K": {
      "last_seen": "2026-12-08",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GQWKGNFD": {
-     "last_seen": "2026-12-01",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GQWKPM36": {
      "last_seen": "2026-12-01",
@@ -3009,9 +3009,9 @@
      "points_pct": 1
     },
     "B0GQWKVZJX": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GQWPPYD8": {
      "last_seen": "2026-12-08",
@@ -3090,8 +3090,8 @@
     },
     "B0GRTHM63D": {
      "last_seen": "2026-12-08",
-     "pct": 1,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GRTHTXL3": {
      "last_seen": "2026-11-29",
@@ -3129,9 +3129,9 @@
      "points_pct": 0
     },
     "B0GRTNVP78": {
-     "last_seen": "2026-12-01",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
     },
     "B0GRTP18HB": {
      "last_seen": "2026-12-08",
@@ -3149,14 +3149,14 @@
      "points_pct": 0
     },
     "B0GRTQ35P3": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
-     "points_pct": 1
+     "points_pct": 0
     },
     "B0GRTQ9N6X": {
      "last_seen": "2026-12-08",
-     "pct": null,
-     "points_pct": null
+     "pct": 1,
+     "points_pct": 0
     },
     "B0GRTRCX5R": {
      "last_seen": "2026-12-08",
@@ -3200,8 +3200,8 @@
     },
     "B0GRTX5F2S": {
      "last_seen": "2026-12-08",
-     "pct": 1,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GRTXC9Q2": {
      "last_seen": "2026-12-08",
@@ -3295,13 +3295,13 @@
     },
     "B0GXXT5GPL": {
      "last_seen": "2026-12-08",
-     "pct": null,
-     "points_pct": null
+     "pct": 1,
+     "points_pct": 0
     },
     "B0GXXT7DG7": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 1,
+     "points_pct": 0
     },
     "B0GXXTR1L7": {
      "last_seen": "2026-12-06",
@@ -3315,8 +3315,8 @@
     },
     "B0GXXW7D17": {
      "last_seen": "2026-12-08",
-     "pct": 1,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GXXWJTLX": {
      "last_seen": "2026-12-07",
@@ -3325,13 +3325,13 @@
     },
     "B0GXXYM3ZX": {
      "last_seen": "2026-12-08",
-     "pct": 1,
-     "points_pct": 0
-    },
-    "B0GXXYWDZP": {
-     "last_seen": "2026-12-01",
      "pct": null,
      "points_pct": null
+    },
+    "B0GXXYWDZP": {
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
     },
     "B0GXXYWLS6": {
      "last_seen": "2026-12-05",
@@ -3356,28 +3356,25 @@
    },
    "no_variations": false,
    "seed": "B0GQWWWH1T",
-   "variation_count": 33
+   "variation_count": 39
   },
   "B0GQZ3GLB6": {
    "aliases": {
-    "B0GQW7QF6T": "2026-12-08",
-    "B0GQW8TCDR": "2026-12-07",
     "B0GQWC2KN7": "2026-12-01",
-    "B0GQWF8V1R": "2026-12-08",
     "B0GQWS3S1F": "2026-11-30",
     "B0GRTSQ5TR": "2026-12-01"
    },
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0GQW7QF6T": {
-     "last_seen": "2026-11-27",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
     "B0GQW8TCDR": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
@@ -3396,13 +3393,18 @@
      "pct": 0,
      "points_pct": 1
     },
+    "B0GQWF3897": {
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 1
+    },
     "B0GQWF8V1R": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
     "B0GQWKT4RJ": {
-     "last_seen": "2026-12-06",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
@@ -3412,14 +3414,14 @@
      "points_pct": 1
     },
     "B0GQWQ5YBN": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
     "B0GQWRMW2J": {
-     "last_seen": "2026-12-04",
+     "last_seen": "2026-12-08",
      "pct": 0,
-     "points_pct": 0
+     "points_pct": 1
     },
     "B0GQWS3S1F": {
      "last_seen": "2026-11-30",
@@ -3427,22 +3429,27 @@
      "points_pct": 1
     },
     "B0GQWW4B1N": {
-     "last_seen": "2026-12-05",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
     "B0GQWW4M8K": {
      "last_seen": "2026-12-08",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0GQX1P8TR": {
-     "last_seen": "2026-12-06",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
     "B0GRTJ7DZK": {
      "last_seen": "2026-11-30",
+     "pct": 0,
+     "points_pct": 0
+    },
+    "B0GRTLPJ7M": {
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
@@ -3452,22 +3459,22 @@
      "points_pct": 0
     },
     "B0GRTMHJZV": {
-     "last_seen": "2026-12-05",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRTPBBJ5": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRTQ4GJC": {
-     "last_seen": "2026-11-30",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRTQ5P34": {
-     "last_seen": "2026-12-06",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
@@ -3482,12 +3489,12 @@
      "points_pct": 0
     },
     "B0GRTW2V5S": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRTW7MQP": {
-     "last_seen": "2026-12-06",
+     "last_seen": "2026-12-08",
      "pct": 1,
      "points_pct": 0
     },
@@ -3502,18 +3509,18 @@
      "points_pct": 0
     },
     "B0GRV3B7PH": {
-     "last_seen": "2026-11-27",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRV4TX94": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0GXXFQDR8": {
-     "last_seen": "2026-12-07",
-     "pct": 2,
+     "last_seen": "2026-12-08",
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXH5K77": {
@@ -3521,14 +3528,19 @@
      "pct": 0,
      "points_pct": 0
     },
+    "B0GXXLGFCJ": {
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
+    },
     "B0GXXLRHP9": {
-     "last_seen": "2026-12-07",
-     "pct": 2,
+     "last_seen": "2026-12-08",
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXNFWQ1": {
-     "last_seen": "2026-11-30",
-     "pct": 2,
+     "last_seen": "2026-12-08",
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXPFGKH": {
@@ -3552,9 +3564,9 @@
      "points_pct": 0
     },
     "B0GXXTTX3T": {
-     "last_seen": "2026-12-06",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
     },
     "B0GXXTY6W8": {
      "last_seen": "2026-11-30",
@@ -3562,29 +3574,29 @@
      "points_pct": null
     },
     "B0GXXVCDCC": {
-     "last_seen": "2026-12-05",
-     "pct": 2,
+     "last_seen": "2026-12-08",
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXWJD19": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
     },
     "B0GXY155HF": {
-     "last_seen": "2026-11-27",
-     "pct": 2,
+     "last_seen": "2026-12-08",
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXY2CTZ8": {
-     "last_seen": "2026-12-06",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 1,
+     "points_pct": 0
     }
    },
    "no_variations": false,
    "seed": "B0GQWQ5BMP",
-   "variation_count": 9
+   "variation_count": 36
   },
   "B0GR526ZC3": {
    "aliases": {
@@ -3702,7 +3714,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-12-05",
@@ -3725,9 +3737,9 @@
      "points_pct": 1
     },
     "B0GR1PZQ8G": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GR1QRHVC": {
      "last_seen": "2026-12-08",
@@ -3770,9 +3782,9 @@
      "points_pct": 0
     },
     "B0GRTLCXX3": {
-     "last_seen": "2026-12-07",
-     "pct": null,
-     "points_pct": null
+     "last_seen": "2026-12-08",
+     "pct": 0,
+     "points_pct": 0
     },
     "B0GRTLSXQV": {
      "last_seen": "2026-12-08",
@@ -3827,7 +3839,7 @@
    },
    "no_variations": false,
    "seed": "B0GR1QRHVC",
-   "variation_count": 20
+   "variation_count": 22
   },
   "B0GT2W1KLS": {
    "aliases": {},
@@ -4624,13 +4636,13 @@
     },
     "B0HJB11VYX": {
      "last_seen": "2026-12-08",
-     "pct": 6,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB1JJ9P": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB1QJH7": {
      "last_seen": "2026-12-04",
@@ -4644,8 +4656,8 @@
     },
     "B0HJB2C5KR": {
      "last_seen": "2026-12-08",
-     "pct": 6,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB2M493": {
      "last_seen": "2026-12-08",
@@ -4664,8 +4676,8 @@
     },
     "B0HJB3GN3F": {
      "last_seen": "2026-12-08",
-     "pct": 6,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB77S18": {
      "last_seen": "2026-12-03",
@@ -4724,13 +4736,13 @@
     },
     "B0HM6NFDC9": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6NGKLJ": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6NH5TX": {
      "last_seen": "2026-12-08",
@@ -4744,13 +4756,13 @@
     },
     "B0HM6NM8VK": {
      "last_seen": "2026-12-08",
-     "pct": 4,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6RHMMX": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6RQVZP": {
      "last_seen": "2026-12-04",
@@ -4759,13 +4771,13 @@
     },
     "B0HM6TPWTL": {
      "last_seen": "2026-12-08",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6V6K5Y": {
      "last_seen": "2026-12-08",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6X9WVZ": {
      "last_seen": "2026-12-08",
@@ -4779,8 +4791,8 @@
     },
     "B0HM6XGFG3": {
      "last_seen": "2026-12-08",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6XJTKJ": {
      "last_seen": "2026-12-08",
@@ -4789,13 +4801,13 @@
     },
     "B0HM6XK4DR": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6Y4JMY": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6Y54ZW": {
      "last_seen": "2026-12-08",
@@ -4824,23 +4836,23 @@
     },
     "B0HM71YB95": {
      "last_seen": "2026-12-08",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM72FZQ1": {
      "last_seen": "2026-12-08",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM72MT2H": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM72RZXN": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM73Z2SM": {
      "last_seen": "2026-12-08",
@@ -4854,18 +4866,18 @@
     },
     "B0HM743C8M": {
      "last_seen": "2026-12-08",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM75Y34P": {
      "last_seen": "2026-12-08",
-     "pct": 4,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM785HPX": {
      "last_seen": "2026-12-08",
-     "pct": 5,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HTNVYTLH": {
      "last_seen": "2026-12-08",
@@ -5199,7 +5211,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro Max (2 TB) - バーガンディ",
-   "last_sweep_at": "2026-12-08T09:07:13+09:00",
+   "last_sweep_at": "2026-12-08T15:07:19+09:00",
    "members": {
     "B0HJ9ZYXPV": {
      "last_seen": "2026-12-05",
@@ -5227,7 +5239,7 @@
      "points_pct": null
     },
     "B0HJBCT1D5": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 1
     },
@@ -5237,12 +5249,12 @@
      "points_pct": 0
     },
     "B0HM6X49ZC": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM6ZJ9HQ": {
-     "last_seen": "2026-12-07",
+     "last_seen": "2026-12-08",
      "pct": 0,
      "points_pct": 0
     },
@@ -5254,7 +5266,7 @@
    },
    "no_variations": false,
    "seed": "B0HJB7L347",
-   "variation_count": 1
+   "variation_count": 4
   },
   "B0HJH2TCDJ": {
    "aliases": {},
