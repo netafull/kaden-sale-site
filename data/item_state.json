@@ -162,6 +162,27 @@
     "genre": "ワイヤレスイヤホン",
     "price": 32300
   },
+  "B0F7RVW2QG": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Soundcore Sleep A30 オフホワイト (睡眠用イヤホン, ノイズ低減) | （ワイヤレスイヤホン Bluetooth 5.3）【睡眠用/完全ワイヤレスイヤホン / IPX4防水規格 / 最大50時間音楽再生 / 専用アプリ対応/睡眠時モニタリング/コンパクト/軽量設計/PSE技術基準適合】",
+    "percent_off": null,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 29990,
+    "past": [
+      {
+        "first_seen": "2026-10-16",
+        "last_seen": "2026-11-13",
+        "title": "Anker Soundcore Sleep A30 オフホワイト | （ワイヤレスイヤホン Bluetooth 5.3）【睡眠用/完全ワイヤレスイヤホン / IPX4防水規格 / 最大50時間音楽再生 / 専用アプリ対応/睡眠時モニタリング/コンパクト/軽量設計/PSE技術基準適合】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 20
+      }
+    ]
+  },
   "B0DLGJCTPK": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T21:13:11+09:00",
@@ -970,27 +991,6 @@
         "genre": null,
         "price": null,
         "percent_off": 29
-      }
-    ]
-  },
-  "B0F7RVW2QG": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Soundcore Sleep A30 オフホワイト (睡眠用イヤホン, ノイズ低減) | （ワイヤレスイヤホン Bluetooth 5.3）【睡眠用/完全ワイヤレスイヤホン / IPX4防水規格 / 最大50時間音楽再生 / 専用アプリ対応/睡眠時モニタリング/コンパクト/軽量設計/PSE技術基準適合】",
-    "percent_off": null,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 29990,
-    "past": [
-      {
-        "first_seen": "2026-10-16",
-        "last_seen": "2026-11-13",
-        "title": "Anker Soundcore Sleep A30 オフホワイト | （ワイヤレスイヤホン Bluetooth 5.3）【睡眠用/完全ワイヤレスイヤホン / IPX4防水規格 / 最大50時間音楽再生 / 専用アプリ対応/睡眠時モニタリング/コンパクト/軽量設計/PSE技術基準適合】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 20
       }
     ]
   },
