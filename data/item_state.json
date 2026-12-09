@@ -1,14 +1,4 @@
 {
-  "B0FX45ZFGP": {
-    "first_seen": "2026-11-26",
-    "first_seen_at": "2026-11-26T12:14:13+09:00",
-    "last_seen": "2026-12-09",
-    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（Nano-textureガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
-    "percent_off": 27,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 285888
-  },
   "B0GJTW9CL8": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -356,11 +346,11 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0D7TQ9JWL": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T13:13:25+09:00",
+  "B0D7TQ5G34": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
     "last_seen": "2026-12-09",
-    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ブラック | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ホワイト | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
@@ -516,6 +506,37 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3990
+  },
+  "B0GF26RSYQ": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-09",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 3990
+  },
+  "B0GF29FF6N": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-09",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990,
+    "past": [
+      {
+        "first_seen": "2026-10-05",
+        "last_seen": "2026-11-22",
+        "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応 PSE技術基準適合",
+        "brand": "Anker",
+        "genre": "モニター・ディスプレイ",
+        "price": 2990,
+        "percent_off": 25
+      }
+    ]
   },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
@@ -984,6 +1005,26 @@
       }
     ]
   },
+  "B0FX45ZFGP": {
+    "first_seen": "2026-11-26",
+    "first_seen_at": "2026-11-26T12:14:13+09:00",
+    "last_seen": "2026-12-09",
+    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（Nano-textureガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
+    "percent_off": 27,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 285888
+  },
+  "B0D7TQ9JWL": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T13:13:25+09:00",
+    "last_seen": "2026-12-09",
+    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ブラック | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 11990
+  },
   "B0B2QSZRCV": {
     "first_seen": "2026-09-22",
     "first_seen_at": "2026-09-22T22:14:54+09:00",
@@ -993,37 +1034,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2790
-  },
-  "B0GF26RSYQ": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-09",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 3990
-  },
-  "B0GF29FF6N": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-09",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990,
-    "past": [
-      {
-        "first_seen": "2026-10-05",
-        "last_seen": "2026-11-22",
-        "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応 PSE技術基準適合",
-        "brand": "Anker",
-        "genre": "モニター・ディスプレイ",
-        "price": 2990,
-        "percent_off": 25
-      }
-    ]
   },
   "B0GX8BVR4L": {
     "first_seen": "2026-11-01",
@@ -1218,16 +1228,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 11980
-  },
-  "B0D7TQ5G34": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ホワイト | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 11990
   },
   "B0FTZ46NF8": {
     "first_seen": "2026-12-05",
