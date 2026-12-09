@@ -4318,8 +4318,8 @@
     },
     "B0HJB343DH": {
      "last_seen": "2026-12-09",
-     "pct": 0,
-     "points_pct": 4
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB3D3LZ": {
      "last_seen": "2026-12-09",
@@ -4945,8 +4945,8 @@
     },
     "B0HJBB5SK7": {
      "last_seen": "2026-12-09",
-     "pct": 0,
-     "points_pct": 4
+     "pct": null,
+     "points_pct": null
     },
     "B0HJBHDFY6": {
      "last_seen": "2026-12-01",
@@ -5203,7 +5203,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro Max (2 TB) - バーガンディ",
-   "last_sweep_at": "2026-12-09T04:07:18+09:00",
+   "last_sweep_at": "2026-12-09T11:07:13+09:00",
    "members": {
     "B0HJ9ZYXPV": {
      "last_seen": "2026-12-09",
@@ -5288,7 +5288,7 @@
    },
    "no_variations": false,
    "seed": "B0HJB7L347",
-   "variation_count": 16
+   "variation_count": 13
   },
   "B0HJH2TCDJ": {
    "aliases": {},
