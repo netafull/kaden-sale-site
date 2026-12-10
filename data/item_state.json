@@ -132,27 +132,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 12700
   },
-  "B0D4VMVCFX": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Soundcore Space One Pro ミッドナイトブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 3.5) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【最大60時間音楽再生 / ウルトラノイズキャンセリング 3.5 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-    "percent_off": 29,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 19203,
-    "past": [
-      {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-02",
-        "title": "Anker Soundcore Space One Pro ミッドナイトブラック | （Bluetooth 5.3 ワイヤレス ヘッドホン）【最大60時間音楽再生 / ウルトラノイズキャンセリング 3.5 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      }
-    ]
-  },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T15:15:01+09:00",
@@ -199,10 +178,31 @@
     "first_seen_at": "2026-11-30T21:13:11+09:00",
     "last_seen": "2026-12-10",
     "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
-    "percent_off": null,
+    "percent_off": 18,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 17990
+    "price": 14700
+  },
+  "B0D4VMVCFX": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Soundcore Space One Pro ミッドナイトブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 3.5) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【最大60時間音楽再生 / ウルトラノイズキャンセリング 3.5 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+    "percent_off": 16,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 22800,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-02",
+        "title": "Anker Soundcore Space One Pro ミッドナイトブラック | （Bluetooth 5.3 ワイヤレス ヘッドホン）【最大60時間音楽再生 / ウルトラノイズキャンセリング 3.5 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      }
+    ]
   },
   "B0DT4RGDSJ": {
     "first_seen": "2026-11-21",
@@ -617,15 +617,25 @@
     "genre": "充電器",
     "price": 3980
   },
+  "B0DMN94Q8M": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T23:14:01+09:00",
+    "last_seen": "2026-12-10",
+    "title": "REGZA ゲーミングモニター 27インチ 240Hz 1ms WQHD Fast IPS RM-G276N | レグザ匠の画づくり・選ぶだけで簡単綺麗な画質モード アイケア 簡単組立 HDMIx2 VRR チルト(上下角度調整) スピーカー内蔵 HDR対応",
+    "percent_off": 5,
+    "brand": "レグザ(Regza)",
+    "genre": "モニター・ディスプレイ",
+    "price": 48032
+  },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-10",
     "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 33,
+    "percent_off": 32,
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
-    "price": 73000,
+    "price": 74000,
     "past": [
       {
         "first_seen": "2026-08-29",
@@ -637,16 +647,6 @@
         "percent_off": 34
       }
     ]
-  },
-  "B0DMN94Q8M": {
-    "first_seen": "2026-12-09",
-    "first_seen_at": "2026-12-09T23:14:01+09:00",
-    "last_seen": "2026-12-10",
-    "title": "REGZA ゲーミングモニター 27インチ 240Hz 1ms WQHD Fast IPS RM-G276N | レグザ匠の画づくり・選ぶだけで簡単綺麗な画質モード アイケア 簡単組立 HDMIx2 VRR チルト(上下角度調整) スピーカー内蔵 HDR対応",
-    "percent_off": 5,
-    "brand": "レグザ(Regza)",
-    "genre": "モニター・ディスプレイ",
-    "price": 48032
   },
   "B0F23V7KK5": {
     "first_seen": "2026-12-08",
@@ -902,16 +902,6 @@
     "genre": "キーボード・マウス",
     "price": 38700
   },
-  "B09Q83ZRZW": {
-    "first_seen": "2026-11-05",
-    "first_seen_at": "2026-11-05T19:15:08+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Logicool G(ロジクール G) PRO ゲーミングキーボード テンキーレス GXスイッチ クリッキー 有線 メカニカル キーボード 静音 日本語配列 LIGHTSYNC RGB 着脱式ケーブル G-PKB-002CK 国内正規品 ※別売りのGXスイッチの入れ替えはできません",
-    "percent_off": 19,
-    "brand": "Logicool G(ロジクール G)",
-    "genre": "キーボード・マウス",
-    "price": 11333
-  },
   "B07DVC25R2": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -962,6 +952,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B09Q83ZRZW": {
+    "first_seen": "2026-11-05",
+    "first_seen_at": "2026-11-05T19:15:08+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Logicool G(ロジクール G) PRO ゲーミングキーボード テンキーレス GXスイッチ クリッキー 有線 メカニカル キーボード 静音 日本語配列 LIGHTSYNC RGB 着脱式ケーブル G-PKB-002CK 国内正規品 ※別売りのGXスイッチの入れ替えはできません",
+    "percent_off": 19,
+    "brand": "Logicool G(ロジクール G)",
+    "genre": "キーボード・マウス",
+    "price": 11333
   },
   "B0BHL1ZCY9": {
     "first_seen": "2026-11-28",
