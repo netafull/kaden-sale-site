@@ -1562,8 +1562,8 @@
     },
     "B0HJB1RSC8": {
      "last_seen": "2026-12-11",
-     "pct": 8,
-     "points_pct": 6
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB41D4Q": {
      "last_seen": "2026-12-11",
@@ -1622,13 +1622,13 @@
     },
     "B0HM6X4Q9B": {
      "last_seen": "2026-12-11",
-     "pct": 8,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6XCJ43": {
      "last_seen": "2026-12-11",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6Z8PSG": {
      "last_seen": "2026-12-11",
@@ -2095,7 +2095,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone Air 512GB (SIMフリー)",
-   "last_sweep_at": "2026-12-11T01:07:15+09:00",
+   "last_sweep_at": "2026-12-11T08:07:13+09:00",
    "members": {
     "B0FQFLWSWZ": {
      "last_seen": "2026-12-11",
@@ -2128,9 +2128,9 @@
      "points_pct": 1
     },
     "B0FQG5LKM2": {
-     "last_seen": "2026-12-09",
-     "pct": 0,
-     "points_pct": 1
+     "last_seen": "2026-12-11",
+     "pct": null,
+     "points_pct": null
     },
     "B0FQGTZLWX": {
      "last_seen": "2026-12-11",
@@ -2200,7 +2200,7 @@
    },
    "no_variations": false,
    "seed": "B0FQFLWSWZ",
-   "variation_count": 11
+   "variation_count": 12
   },
   "B0FQJB7Y6N": {
    "aliases": {},
@@ -4661,8 +4661,8 @@
     },
     "B0HJB9GLPB": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 4
+     "pct": null,
+     "points_pct": null
     },
     "B0HJBBZBQQ": {
      "last_seen": "2026-12-11",
@@ -4786,13 +4786,13 @@
     },
     "B0HM6ZLPKZ": {
      "last_seen": "2026-12-11",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM71L9RL": {
      "last_seen": "2026-12-11",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM71YB95": {
      "last_seen": "2026-12-08",
