@@ -2103,10 +2103,14 @@
    "variation_count": 59
   },
   "B0FQJ766JD": {
-   "aliases": {},
+   "aliases": {
+    "B0FQFHZ5KH": "2026-12-11",
+    "B0FQG5SZS9": "2026-12-11",
+    "B0FQGJTXYQ": "2026-12-11"
+   },
    "genre": "Apple製品",
    "label": "Apple iPhone Air 512GB (SIMフリー)",
-   "last_sweep_at": "2026-12-11T00:07:17+09:00",
+   "last_sweep_at": "2026-12-11T01:07:15+09:00",
    "members": {
     "B0FQFLWSWZ": {
      "last_seen": "2026-12-11",
