@@ -142,16 +142,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 8990
   },
-  "B0GW7WT5SQ": {
-    "first_seen": "2026-10-07",
-    "first_seen_at": "2026-10-07T00:14:58+09:00",
-    "last_seen": "2026-12-10",
-    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修/ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱/LE Audio対応/アクティブノイズキャンセリング/立体音響 / 最大約24時間バッテリー / 急速充電/マイク付き / PS5 スマホ PC Switch グラスパープル",
-    "percent_off": 11,
-    "brand": "Sony",
-    "genre": "ワイヤレスイヤホン",
-    "price": 23250
-  },
   "B0FCSGGHLL": {
     "first_seen": "2026-07-24",
     "first_seen_at": "2026-07-24T12:00:00+09:00",
@@ -729,6 +719,16 @@
       }
     ]
   },
+  "B0GX8BVR4L": {
+    "first_seen": "2026-11-01",
+    "first_seen_at": "2026-11-01T19:15:08+09:00",
+    "last_seen": "2026-12-10",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 18,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 22500
+  },
   "B082KBYJL7": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T21:13:10+09:00",
@@ -856,10 +856,10 @@
     "first_seen_at": "2026-11-05T19:15:08+09:00",
     "last_seen": "2026-12-10",
     "title": "Logicool G(ロジクール G) PRO ゲーミングキーボード テンキーレス GXスイッチ クリッキー 有線 メカニカル キーボード 静音 日本語配列 LIGHTSYNC RGB 着脱式ケーブル G-PKB-002CK 国内正規品 ※別売りのGXスイッチの入れ替えはできません",
-    "percent_off": 22,
+    "percent_off": 23,
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
-    "price": 10891
+    "price": 10782
   },
   "B015H5YHEM": {
     "first_seen": "2026-11-30",
@@ -961,6 +961,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0GW7WT5SQ": {
+    "first_seen": "2026-10-07",
+    "first_seen_at": "2026-10-07T00:14:58+09:00",
+    "last_seen": "2026-12-10",
+    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修/ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱/LE Audio対応/アクティブノイズキャンセリング/立体音響 / 最大約24時間バッテリー / 急速充電/マイク付き / PS5 スマホ PC Switch グラスパープル",
+    "percent_off": 11,
+    "brand": "Sony",
+    "genre": "ワイヤレスイヤホン",
+    "price": 23250
   },
   "B0DL6PS74M": {
     "first_seen": "2026-12-03",
@@ -1564,16 +1574,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2790
-  },
-  "B0GX8BVR4L": {
-    "first_seen": "2026-11-01",
-    "first_seen_at": "2026-11-01T19:15:08+09:00",
-    "last_seen": "2026-12-09",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ホワイト | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 18,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 22500
   },
   "B0GCZMBX21": {
     "first_seen": "2026-11-19",
