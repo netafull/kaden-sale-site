@@ -163,26 +163,15 @@
     "genre": "ワイヤレスイヤホン",
     "price": 8990
   },
-  "B0FCSCKGPH": {
-    "first_seen": "2026-12-10",
-    "first_seen_at": "2026-12-10T21:13:03+09:00",
+  "B0FCSGGHLL": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
     "last_seen": "2026-12-10",
-    "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ディーププラム",
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
     "percent_off": 18,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
-    "price": 32300,
-    "past": [
-      {
-        "first_seen": "2026-09-05",
-        "last_seen": "2026-11-11",
-        "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ディーププラム",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 14
-      }
-    ]
+    "price": 32300
   },
   "B0F7RS5Y76": {
     "first_seen": "2026-11-29",
@@ -225,6 +214,27 @@
     "genre": "モバイルバッテリー",
     "price": 13990
   },
+  "B0CQY7SRTY": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T23:13:36+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 6990,
+    "past": [
+      {
+        "first_seen": "2026-09-13",
+        "last_seen": "2026-11-01",
+        "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 31
+      }
+    ]
+  },
   "B0CL8S3WMX": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T23:13:56+09:00",
@@ -246,16 +256,6 @@
       }
     ]
   },
-  "B0DNLTBVSD": {
-    "first_seen": "2026-12-10",
-    "first_seen_at": "2026-12-10T22:13:12+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブルー | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990
-  },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T00:14:56+09:00",
@@ -265,6 +265,16 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 9990
+  },
+  "B0CCJFY2V4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990
   },
   "B0DNLRYJ9X": {
     "first_seen": "2026-12-08",
@@ -306,16 +316,6 @@
     "genre": "モバイルバッテリー",
     "price": 6880
   },
-  "B0CX4FKYCS": {
-    "first_seen": "2026-10-10",
-    "first_seen_at": "2026-10-10T23:14:49+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ホワイト 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 8990
-  },
   "B0F6LBT3ZX": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -335,16 +335,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 8386
-  },
-  "B0FQTLFFXP": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T21:14:48+09:00",
-    "last_seen": "2026-12-10",
-    "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆Type-C×1／3台同時充電】モバイルバッテリー ピンク PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ピンク",
-    "percent_off": 30,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2980
   },
   "B0F4W73L19": {
     "first_seen": "2026-12-10",
@@ -375,16 +365,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 6280
-  },
-  "B0GMWY26HF": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T23:14:05+09:00",
-    "last_seen": "2026-12-10",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 8580
   },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
@@ -436,46 +416,15 @@
     "genre": "充電器",
     "price": 6490
   },
-  "B0D53WHQD6": {
-    "first_seen": "2026-09-01",
-    "first_seen_at": "2026-09-01T22:14:34+09:00",
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
     "last_seen": "2026-12-10",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ホワイト) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
     "percent_off": null,
     "brand": "CIO",
     "genre": "充電器",
     "price": 6589
-  },
-  "B0DW2LFVBB": {
-    "first_seen": "2026-11-07",
-    "first_seen_at": "2026-11-07T21:14:56+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Zolo Wireless Charger (Magnetic, Pad) ホワイト | ホワイト Qi2対応 マグネット式 ワイヤレス充電/ワイヤレス出力 iPhone MagSafe対応 iPhone 18 / 18 / 17 / 16 / 14 シリーズ対応 Pixel10非対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2990
-  },
-  "B0CM61GJFN": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 14990,
-    "past": [
-      {
-        "first_seen": "2026-10-18",
-        "last_seen": "2026-11-17",
-        "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 15W / magsafe対応 / Airpods充電 / iPhone 18 / 17 / 16 シリーズ",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 14990,
-        "percent_off": null
-      }
-    ]
   },
   "B0BF43HS1G": {
     "first_seen": "2026-07-27",
@@ -497,25 +446,46 @@
     "genre": "充電器",
     "price": 2790
   },
-  "B0GF1TCR97": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
+  "B0GF26RSYQ": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
     "last_seen": "2026-12-10",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) オレンジ - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
     "percent_off": 30,
     "brand": "Anker",
     "genre": "モニター・ディスプレイ",
     "price": 2790
   },
-  "B07WWY33BK": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
+  "B096S2CTHS": {
+    "first_seen": "2026-10-20",
+    "first_seen_at": "2026-10-20T00:15:15+09:00",
     "last_seen": "2026-12-10",
-    "title": "Anker PowerPort III Nano 20W ホワイト | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
+    "title": "Anker PowerPort III Nano 20W ブラック | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
     "percent_off": 39,
     "brand": "Anker",
     "genre": "充電器",
     "price": 1090
+  },
+  "B0GF29FF6N": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": 30,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2790,
+    "past": [
+      {
+        "first_seen": "2026-10-05",
+        "last_seen": "2026-11-22",
+        "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応 PSE技術基準適合",
+        "brand": "Anker",
+        "genre": "モニター・ディスプレイ",
+        "price": 2990,
+        "percent_off": 25
+      }
+    ]
   },
   "B0CLGZGXMD": {
     "first_seen": "2026-11-13",
@@ -577,16 +547,6 @@
     "genre": "充電器",
     "price": 2990
   },
-  "B0C3B132D3": {
-    "first_seen": "2026-09-12",
-    "first_seen_at": "2026-09-12T20:14:38+09:00",
-    "last_seen": "2026-12-10",
-    "title": "UGREEN Nexode 急速 充電器 65W TypeC 2C1A 3ポート PD/PPS 4.5A/QC3.0/FCP対応 折り畳み式 ホワイト | 3台同時充電 USB-C *2とUSB-A*1 GaNII技術 iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術基準適合・2022レッド・ドット・デザイン賞",
-    "percent_off": 32,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2979
-  },
   "B0FYFDD1WW": {
     "first_seen": "2026-11-14",
     "first_seen_at": "2026-11-14T01:15:03+09:00",
@@ -638,6 +598,27 @@
       }
     ]
   },
+  "B0GHQ48YFG": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | ブラック / Qi2 25W / ワイヤレス充電器 / 3in1 充電器/旅行/持ち運び/magsafe対応/apple watch充電/Airpods充電/iPhone 18 / 17 / 16シリーズ対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 19990,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-10",
+        "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 25W / magsafe対応 / Airpods充電 / iPhone 18 / 18 / 17 / 16シリーズ対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 15
+      }
+    ]
+  },
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -648,26 +629,15 @@
     "genre": "充電器",
     "price": 1484
   },
-  "B07WGPPZQK": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T21:13:13+09:00",
+  "B0DBL3TMRH": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
     "last_seen": "2026-12-10",
-    "title": "Anker PowerWave 10 Stand | ワイヤレス充電器 Qi認証 iPhone 16シリーズ / 15シリーズ / 14シリーズ Galaxy 各種対応 最大10W出力",
+    "title": "Anker Charger (25W) ブルー | USB-C 急速充電器 【USB PD 対応/PSE技術基準適合/PPS規格対応】Galaxy S24 / iPhone 16 / iPad 各種 その他機器対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 2499,
-    "past": [
-      {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-17",
-        "title": "Anker PowerWave 10 Stand | ワイヤレス充電器 Qi認証 iPhone 16シリーズ / 15シリーズ / 14シリーズ Galaxy 各種対応 最大10W出力",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 2499,
-        "percent_off": null
-      }
-    ]
+    "price": 2190
   },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
@@ -689,15 +659,36 @@
     "genre": "SSD・メモリーカード",
     "price": 12405
   },
-  "B0FRFMPKP9": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
+  "B0FMY19G96": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-10",
-    "title": "LG 有機EL ゲーミング モニター 27GX704A-B 26.5インチ/WQHD@240Hz/0.03ms/HDR TB400/グレア | FF14推奨/MLA/光沢パネル/DCI-P3 98.5%/VRR/ハードウェアキャリブレーション/Live Color Low Blue Light/HDMI×2 DP/USBハブ/多機能スタンド/VGP2027 特別賞 金賞受賞",
-    "percent_off": 27,
+    "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
+    "percent_off": 33,
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
-    "price": 58500
+    "price": 73300,
+    "past": [
+      {
+        "first_seen": "2026-08-29",
+        "last_seen": "2026-11-09",
+        "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 34
+      }
+    ]
+  },
+  "B0DMN94Q8M": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T23:14:01+09:00",
+    "last_seen": "2026-12-10",
+    "title": "REGZA ゲーミングモニター 27インチ 240Hz 1ms WQHD Fast IPS RM-G276N | レグザ匠の画づくり・選ぶだけで簡単綺麗な画質モード アイケア 簡単組立 HDMIx2 VRR チルト(上下角度調整) スピーカー内蔵 HDR対応",
+    "percent_off": 32,
+    "brand": "レグザ(Regza)",
+    "genre": "モニター・ディスプレイ",
+    "price": 34300
   },
   "B0F23V7KK5": {
     "first_seen": "2026-12-08",
@@ -781,16 +772,6 @@
     "genre": "スマートウォッチ",
     "price": 47329
   },
-  "B0GX8X22M3": {
-    "first_seen": "2026-11-03",
-    "first_seen_at": "2026-11-03T23:15:03+09:00",
-    "last_seen": "2026-12-10",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 シルバー | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 19,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 24635
-  },
   "B0GJSCGFTP": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T14:15:16+09:00",
@@ -800,6 +781,16 @@
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
     "price": 9979
+  },
+  "B0GX8DRYCX": {
+    "first_seen": "2026-09-03",
+    "first_seen_at": "2026-09-03T12:14:47+09:00",
+    "last_seen": "2026-12-10",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 15,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 23135
   },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
@@ -914,15 +905,15 @@
     "genre": "キーボード・マウス",
     "price": 3509
   },
-  "B0BKP5V7M2": {
-    "first_seen": "2026-11-22",
-    "first_seen_at": "2026-11-22T21:13:31+09:00",
+  "B0BKPNYWSJ": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T21:13:25+09:00",
     "last_seen": "2026-12-10",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MRD レギュラー レッド M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LRO ラージ ローズ M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
     "percent_off": 22,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4136
+    "price": 4102
   },
   "B015H5YHEM": {
     "first_seen": "2026-11-30",
@@ -953,6 +944,220 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 38700
+  },
+  "B0CJR8MJTK": {
+    "first_seen": "2026-10-01",
+    "first_seen_at": "2026-10-01T22:15:01+09:00",
+    "last_seen": "2026-12-10",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sBL 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s ブルー 国内正規品",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4372
+  },
+  "B0D16ZYVPN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T20:13:29+09:00",
+    "last_seen": "2026-12-10",
+    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+    "percent_off": 16,
+    "brand": "山善(YAMAZEN)",
+    "genre": "エアフライヤー",
+    "price": 9230,
+    "past": [
+      {
+        "first_seen": "2026-10-01",
+        "last_seen": "2026-11-12",
+        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      }
+    ]
+  },
+  "B0FCSCKGPH": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T21:13:03+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ディーププラム",
+    "percent_off": 18,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 32300,
+    "past": [
+      {
+        "first_seen": "2026-09-05",
+        "last_seen": "2026-11-11",
+        "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ディーププラム",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
+  },
+  "B0DNLTBVSD": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:13:12+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブルー | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990
+  },
+  "B0CX4FKYCS": {
+    "first_seen": "2026-10-10",
+    "first_seen_at": "2026-10-10T23:14:49+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ホワイト 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 8990
+  },
+  "B0FQTLFFXP": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T21:14:48+09:00",
+    "last_seen": "2026-12-10",
+    "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆Type-C×1／3台同時充電】モバイルバッテリー ピンク PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ピンク",
+    "percent_off": 30,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2980
+  },
+  "B0GMWY26HF": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "last_seen": "2026-12-10",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 8580
+  },
+  "B0D53WHQD6": {
+    "first_seen": "2026-09-01",
+    "first_seen_at": "2026-09-01T22:14:34+09:00",
+    "last_seen": "2026-12-10",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ホワイト) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
+  "B0DW2LFVBB": {
+    "first_seen": "2026-11-07",
+    "first_seen_at": "2026-11-07T21:14:56+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Zolo Wireless Charger (Magnetic, Pad) ホワイト | ホワイト Qi2対応 マグネット式 ワイヤレス充電/ワイヤレス出力 iPhone MagSafe対応 iPhone 18 / 18 / 17 / 16 / 14 シリーズ対応 Pixel10非対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2990
+  },
+  "B0CM61GJFN": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 14990,
+    "past": [
+      {
+        "first_seen": "2026-10-18",
+        "last_seen": "2026-11-17",
+        "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ホワイト | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 15W / magsafe対応 / Airpods充電 / iPhone 18 / 17 / 16 シリーズ",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 14990,
+        "percent_off": null
+      }
+    ]
+  },
+  "B0GF1TCR97": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) オレンジ - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": 30,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 2790
+  },
+  "B07WWY33BK": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker PowerPort III Nano 20W ホワイト | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
+    "percent_off": 39,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1090
+  },
+  "B0C3B132D3": {
+    "first_seen": "2026-09-12",
+    "first_seen_at": "2026-09-12T20:14:38+09:00",
+    "last_seen": "2026-12-10",
+    "title": "UGREEN Nexode 急速 充電器 65W TypeC 2C1A 3ポート PD/PPS 4.5A/QC3.0/FCP対応 折り畳み式 ホワイト | 3台同時充電 USB-C *2とUSB-A*1 GaNII技術 iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術基準適合・2022レッド・ドット・デザイン賞",
+    "percent_off": 32,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2979
+  },
+  "B07WGPPZQK": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:13:13+09:00",
+    "last_seen": "2026-12-10",
+    "title": "Anker PowerWave 10 Stand | ワイヤレス充電器 Qi認証 iPhone 16シリーズ / 15シリーズ / 14シリーズ Galaxy 各種対応 最大10W出力",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2499,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-17",
+        "title": "Anker PowerWave 10 Stand | ワイヤレス充電器 Qi認証 iPhone 16シリーズ / 15シリーズ / 14シリーズ Galaxy 各種対応 最大10W出力",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 2499,
+        "percent_off": null
+      }
+    ]
+  },
+  "B0FRFMPKP9": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2026-12-10",
+    "title": "LG 有機EL ゲーミング モニター 27GX704A-B 26.5インチ/WQHD@240Hz/0.03ms/HDR TB400/グレア | FF14推奨/MLA/光沢パネル/DCI-P3 98.5%/VRR/ハードウェアキャリブレーション/Live Color Low Blue Light/HDMI×2 DP/USBハブ/多機能スタンド/VGP2027 特別賞 金賞受賞",
+    "percent_off": 27,
+    "brand": "LG",
+    "genre": "モニター・ディスプレイ",
+    "price": 58500
+  },
+  "B0GX8X22M3": {
+    "first_seen": "2026-11-03",
+    "first_seen_at": "2026-11-03T23:15:03+09:00",
+    "last_seen": "2026-12-10",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 シルバー | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 19,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 24635
+  },
+  "B0BKP5V7M2": {
+    "first_seen": "2026-11-22",
+    "first_seen_at": "2026-11-22T21:13:31+09:00",
+    "last_seen": "2026-12-10",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MRD レギュラー レッド M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4136
   },
   "B0CJR82M5M": {
     "first_seen": "2026-08-04",
@@ -1026,16 +1231,6 @@
       }
     ]
   },
-  "B0CCJFY2V4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990
-  },
   "B0CSSRD4NT": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T21:13:11+09:00",
@@ -1056,16 +1251,6 @@
         "percent_off": 27
       }
     ]
-  },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-10",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
   },
   "B0BF42YVSR": {
     "first_seen": "2026-10-13",
@@ -1106,16 +1291,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 4222
-  },
-  "B0GX8DRYCX": {
-    "first_seen": "2026-09-03",
-    "first_seen_at": "2026-09-03T12:14:47+09:00",
-    "last_seen": "2026-12-10",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 15,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 23135
   },
   "B0BWF4JPWS": {
     "first_seen": "2026-10-22",
@@ -1178,27 +1353,6 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
-  "B0D16ZYVPN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T20:13:29+09:00",
-    "last_seen": "2026-12-10",
-    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-    "percent_off": 16,
-    "brand": "山善(YAMAZEN)",
-    "genre": "エアフライヤー",
-    "price": 9230,
-    "past": [
-      {
-        "first_seen": "2026-10-01",
-        "last_seen": "2026-11-12",
-        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
-      }
-    ]
-  },
   "B0D3T5ZW6Z": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T22:14:55+09:00",
@@ -1208,16 +1362,6 @@
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
     "price": 12700
-  },
-  "B0FCSGGHLL": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
-    "percent_off": 18,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 32300
   },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
@@ -1237,27 +1381,6 @@
         "genre": null,
         "price": null,
         "percent_off": 21
-      }
-    ]
-  },
-  "B0CQY7SRTY": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T23:13:36+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 6990,
-    "past": [
-      {
-        "first_seen": "2026-09-13",
-        "last_seen": "2026-11-01",
-        "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 31
       }
     ]
   },
@@ -1321,57 +1444,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2990
-  },
-  "B096S2CTHS": {
-    "first_seen": "2026-10-20",
-    "first_seen_at": "2026-10-20T00:15:15+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker PowerPort III Nano 20W ブラック | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
-    "percent_off": 39,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1090
-  },
-  "B0DBL3TMRH": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Anker Charger (25W) ブルー | USB-C 急速充電器 【USB PD 対応/PSE技術基準適合/PPS規格対応】Galaxy S24 / iPhone 16 / iPad 各種 その他機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2190
-  },
-  "B0FMY19G96": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-10",
-    "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 33,
-    "brand": "LG",
-    "genre": "モニター・ディスプレイ",
-    "price": 73300,
-    "past": [
-      {
-        "first_seen": "2026-08-29",
-        "last_seen": "2026-11-09",
-        "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 34
-      }
-    ]
-  },
-  "B0DMN94Q8M": {
-    "first_seen": "2026-12-09",
-    "first_seen_at": "2026-12-09T23:14:01+09:00",
-    "last_seen": "2026-12-10",
-    "title": "REGZA ゲーミングモニター 27インチ 240Hz 1ms WQHD Fast IPS RM-G276N | レグザ匠の画づくり・選ぶだけで簡単綺麗な画質モード アイケア 簡単組立 HDMIx2 VRR チルト(上下角度調整) スピーカー内蔵 HDR対応",
-    "percent_off": 32,
-    "brand": "レグザ(Regza)",
-    "genre": "モニター・ディスプレイ",
-    "price": 34300
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1791,37 +1863,6 @@
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
     "price": 20029
-  },
-  "B0GF26RSYQ": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-09",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 3990
-  },
-  "B0GF29FF6N": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-09",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990,
-    "past": [
-      {
-        "first_seen": "2026-10-05",
-        "last_seen": "2026-11-22",
-        "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブルー | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応 PSE技術基準適合",
-        "brand": "Anker",
-        "genre": "モニター・ディスプレイ",
-        "price": 2990,
-        "percent_off": 25
-      }
-    ]
   },
   "B0FKH3WQ41": {
     "first_seen": "2026-07-30",
@@ -2263,27 +2304,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 12060
-  },
-  "B0GHQ48YFG": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | ブラック / Qi2 25W / ワイヤレス充電器 / 3in1 充電器 / 旅行 / 持ち運び / magsafe対応/ apple watch充電/ Airpods充電 / iPhone 18 / 17 / 16シリーズ対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 19990,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-10",
-        "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 25W / magsafe対応 / Airpods充電 / iPhone 18 / 18 / 17 / 16シリーズ対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 15
-      }
-    ]
   },
   "B0GGZ5698C": {
     "first_seen": "2026-11-27",
@@ -6213,16 +6233,6 @@
     "genre": "XR・ARグラス",
     "price": 20780
   },
-  "B0BKPNYWSJ": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T21:13:25+09:00",
-    "last_seen": "2026-12-06",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LRO ラージ ローズ M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 23,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4061
-  },
   "B0FJR8QZ1D": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T22:13:32+09:00",
@@ -7862,16 +7872,6 @@
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
     "price": 4700
-  },
-  "B0CJR8MJTK": {
-    "first_seen": "2026-10-01",
-    "first_seen_at": "2026-10-01T22:15:01+09:00",
-    "last_seen": "2026-12-02",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sBL 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s ブルー 国内正規品",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4372
   },
   "B0DH88ZX26": {
     "first_seen": "2026-12-02",
