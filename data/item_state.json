@@ -197,10 +197,10 @@
     "first_seen_at": "2026-11-30T21:13:11+09:00",
     "last_seen": "2026-12-11",
     "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
-    "percent_off": null,
+    "percent_off": 18,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 17990
+    "price": 14700
   },
   "B0D4VMVCFX": {
     "first_seen": "2026-11-28",
@@ -673,10 +673,10 @@
     "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-11",
     "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 33,
+    "percent_off": 32,
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
-    "price": 73300,
+    "price": 73800,
     "past": [
       {
         "first_seen": "2026-08-29",
@@ -765,10 +765,10 @@
     "first_seen_at": "2026-09-03T12:14:47+09:00",
     "last_seen": "2026-12-11",
     "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 15,
+    "percent_off": 22,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 23135
+    "price": 21200
   },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
@@ -800,6 +800,16 @@
     "brand": "Meta",
     "genre": "XR・ARグラス",
     "price": 55598
+  },
+  "B0FLYF8DDH": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T14:13:19+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 59400
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -8035,16 +8045,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 2990
-  },
-  "B0FLYF8DDH": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T14:13:19+09:00",
-    "last_seen": "2026-12-02",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
-    "percent_off": 25,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 59400
   },
   "B0H33S3D6P": {
     "first_seen": "2026-12-01",
