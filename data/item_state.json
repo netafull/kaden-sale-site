@@ -140,6 +140,16 @@
     "genre": "Apple製品",
     "price": 357488
   },
+  "B0GRTSN9L1": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-12",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - スカイブルー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 245600
+  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -169,6 +179,27 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 138101
+  },
+  "B0GR1RPK7S": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-12",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 212800,
+    "past": [
+      {
+        "first_seen": "2026-11-06",
+        "last_seen": "2026-11-08",
+        "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": null
+      }
+    ]
   },
   "B0DL79BMXJ": {
     "first_seen": "2026-12-10",
@@ -404,16 +435,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2150
-  },
-  "B0D7TQ5G34": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-12",
-    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ホワイト | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 11990
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -870,6 +891,16 @@
     "genre": "スマートウォッチ",
     "price": 9979
   },
+  "B0GX8DRYCX": {
+    "first_seen": "2026-09-03",
+    "first_seen_at": "2026-09-03T12:14:47+09:00",
+    "last_seen": "2026-12-12",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 22,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 21200
+  },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -1089,10 +1120,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-12",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 27,
+    "percent_off": 28,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19800
+    "price": 19404
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1204,6 +1235,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0D7TQ5G34": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-12",
+    "title": "Anker MagGo Power Bank (10000mAh, 35W, For Apple Watch) ホワイト | モバイルバッテリー 10000mAh 35W出力 大容量 USB-Cケーブル 一体型 同時充電)【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 11990
   },
   "B0DNLTBVSD": {
     "first_seen": "2026-12-10",
@@ -1747,16 +1788,6 @@
     "genre": "スマートウォッチ",
     "price": 47329
   },
-  "B0GX8DRYCX": {
-    "first_seen": "2026-09-03",
-    "first_seen_at": "2026-09-03T12:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 22,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 21200
-  },
   "B0D3T5ZW6Z": {
     "first_seen": "2026-11-09",
     "first_seen_at": "2026-11-09T22:14:55+09:00",
@@ -1847,37 +1878,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2190
-  },
-  "B0GRTSN9L1": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - スカイブルー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 245600
-  },
-  "B0GR1RPK7S": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 212800,
-    "past": [
-      {
-        "first_seen": "2026-11-06",
-        "last_seen": "2026-11-08",
-        "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": null
-      }
-    ]
   },
   "B0DZ88B84T": {
     "first_seen": "2026-10-23",
