@@ -131,16 +131,6 @@
       }
     ]
   },
-  "B0DZ88B84T": {
-    "first_seen": "2026-10-23",
-    "first_seen_at": "2026-10-23T22:16:04+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple 11 イン チ iPad Air (M4) 用 Apple Magic Keyboard ケース: 快適にタイピングできるキー ボード、内蔵トラックパッド、日本語 - ホワイト",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 47879
-  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -365,6 +355,26 @@
     "genre": "モバイルバッテリー",
     "price": 2150
   },
+  "B0GMX4WKYG": {
+    "first_seen": "2026-11-23",
+    "first_seen_at": "2026-11-23T16:13:07+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6280
+  },
+  "B0CJY37RT3": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T19:13:33+09:00",
+    "last_seen": "2026-12-11",
+    "title": "UGREEN 300W モバイルバッテリー 48000mAh 5ポート 3*USB-C＋2*Type-A LEDライト iPhone 18 Pro対応 | 240W充電ケーブル付 PD3.1 単ポート140W ハンドル付 縦置型コンパクト NTC温調 パススルー/低電流モード PSE適合 MacBook/iPhone 18 17など/スマホ/ノートPC/出張/防災/旅行 PB770【VGP2025受賞】",
+    "percent_off": 20,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 18480
+  },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T23:14:01+09:00",
@@ -374,6 +384,16 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 6880
+  },
+  "B0FTZ63967": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T11:13:11+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY Ex05 Wireless2.2 Pro CABLE SS10K (ブラック) | iPhone18 Pro対応, Qi2.2対応, 着脱可能ケーブル内蔵,3台同時充電可能, 35W急速充電",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 8980
   },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
@@ -405,6 +425,26 @@
     "genre": "充電器",
     "price": 1790
   },
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
+  "B0BF43HS1G": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Anker 523 Charger (Nano 3, 47W) ホワイト - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
+    "percent_off": 30,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2790
+  },
   "B0DW2SYD5H": {
     "first_seen": "2026-08-15",
     "first_seen_at": "2026-08-15T20:37:29+09:00",
@@ -424,26 +464,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 4990
-  },
-  "B0BF43HS1G": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Anker 523 Charger (Nano 3, 47W) ホワイト - 最大47W・2ポート (USB-C×2) 急速充電器 | 最大47W・USB-C 2ポートでスマホとタブレットを同時に急速充電。小型でもMacBook Airにも対応。USB-C 充電器 急速充電器 47W PD GaN iPhone iPad",
-    "percent_off": 30,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2790
-  },
-  "B0GF26RSYQ": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": 30,
-    "brand": "Anker",
-    "genre": "モニター・ディスプレイ",
-    "price": 2790
   },
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
@@ -485,6 +505,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 1490
+  },
+  "B0D53VKL36": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 5480
   },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
@@ -617,6 +647,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 14990
+  },
+  "B0GF26RSYQ": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": 30,
+    "brand": "Anker",
+    "genre": "モニター・ディスプレイ",
+    "price": 2790
   },
   "B0DMN94Q8M": {
     "first_seen": "2026-12-09",
@@ -954,6 +994,16 @@
       }
     ]
   },
+  "B0DZ88B84T": {
+    "first_seen": "2026-10-23",
+    "first_seen_at": "2026-10-23T22:16:04+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple 11 イン チ iPad Air (M4) 用 Apple Magic Keyboard ケース: 快適にタイピングできるキー ボード、内蔵トラックパッド、日本語 - ホワイト",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 47879
+  },
   "B0DGJBNYVY": {
     "first_seen": "2026-09-05",
     "first_seen_at": "2026-09-05T08:14:38+09:00",
@@ -1084,16 +1134,6 @@
     "genre": "Apple製品",
     "price": 52001
   },
-  "B0GMX4WKYG": {
-    "first_seen": "2026-11-23",
-    "first_seen_at": "2026-11-23T16:13:07+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6280
-  },
   "B0HJB1CR9Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -1114,16 +1154,6 @@
     "genre": "モバイルバッテリー",
     "price": 8580
   },
-  "B0FTZ63967": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T11:13:11+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY Ex05 Wireless2.2 Pro CABLE SS10K (ブラック) | iPhone18 Pro対応, Qi2.2対応, 着脱可能ケーブル内蔵,3台同時充電可能, 35W急速充電",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 8980
-  },
   "B09CH44769": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T01:15:06+09:00",
@@ -1133,26 +1163,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 5490
-  },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
-  },
-  "B0D53VKL36": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 5480
   },
   "B0HJB1RSC8": {
     "first_seen": "2026-11-27",
@@ -5753,16 +5763,6 @@
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
     "price": 9990
-  },
-  "B0CJY37RT3": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T19:13:33+09:00",
-    "last_seen": "2026-12-07",
-    "title": "UGREEN 300W モバイルバッテリー 48000mAh 5ポート 3*USB-C＋2*Type-A LEDライト iPhone 18 Pro対応 | 240W充電ケーブル付 PD3.1 単ポート140W ハンドル付 縦置型コンパクト NTC温調 パススルー/低電流モード PSE適合 MacBook/iPhone 18 17など/スマホ/ノートPC/出張/防災/旅行 PB770【VGP2025受賞】",
-    "percent_off": 41,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 13649
   },
   "B0BN5ZG2T8": {
     "first_seen": "2026-11-27",
