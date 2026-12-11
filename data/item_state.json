@@ -70,21 +70,21 @@
     "genre": "Apple製品",
     "price": 141599
   },
-  "B0HJB96X85": {
-    "first_seen": "2026-11-26",
-    "first_seen_at": "2026-11-26T22:13:50+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0HJBCTPN2": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T15:14:56+09:00",
     "last_seen": "2026-12-11",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B0HJB96X85": {
+    "first_seen": "2026-11-26",
+    "first_seen_at": "2026-11-26T22:13:50+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -151,16 +151,6 @@
     "genre": "Apple製品",
     "price": 357488
   },
-  "B0GRTSN9L1": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - スカイブルー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 245600
-  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -180,27 +170,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 138101
-  },
-  "B0GR1RPK7S": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 212800,
-    "past": [
-      {
-        "first_seen": "2026-11-06",
-        "last_seen": "2026-11-08",
-        "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": null
-      }
-    ]
   },
   "B0DL79BMXJ": {
     "first_seen": "2026-12-10",
@@ -455,6 +424,16 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 8980
+  },
+  "B098SQSRRV": {
+    "first_seen": "2026-07-31",
+    "first_seen_at": "2026-07-31T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
+    "percent_off": 47,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1400
   },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
@@ -719,16 +698,6 @@
     "genre": "モニター・ディスプレイ",
     "price": 2790
   },
-  "B0DMN94Q8M": {
-    "first_seen": "2026-12-09",
-    "first_seen_at": "2026-12-09T23:14:01+09:00",
-    "last_seen": "2026-12-11",
-    "title": "REGZA ゲーミングモニター 27インチ 240Hz 1ms WQHD Fast IPS RM-G276N | レグザ匠の画づくり・選ぶだけで簡単綺麗な画質モード アイケア 簡単組立 HDMIx2 VRR チルト(上下角度調整) スピーカー内蔵 HDR対応",
-    "percent_off": 5,
-    "brand": "レグザ(Regza)",
-    "genre": "モニター・ディスプレイ",
-    "price": 48032
-  },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -749,6 +718,16 @@
         "percent_off": 34
       }
     ]
+  },
+  "B0DMN94Q8M": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T23:14:01+09:00",
+    "last_seen": "2026-12-11",
+    "title": "REGZA ゲーミングモニター 27インチ 240Hz 1ms WQHD Fast IPS RM-G276N | レグザ匠の画づくり・選ぶだけで簡単綺麗な画質モード アイケア 簡単組立 HDMIx2 VRR チルト(上下角度調整) スピーカー内蔵 HDR対応",
+    "percent_off": 32,
+    "brand": "レグザ(Regza)",
+    "genre": "モニター・ディスプレイ",
+    "price": 34300
   },
   "B0F23V7KK5": {
     "first_seen": "2026-12-08",
@@ -949,10 +928,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-11",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 27,
+    "percent_off": 28,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19800
+    "price": 19404
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -994,16 +973,6 @@
     "genre": "キーボード・マウス",
     "price": 1900
   },
-  "B08TGDD1R4": {
-    "first_seen": "2026-11-22",
-    "first_seen_at": "2026-11-22T20:13:11+09:00",
-    "last_seen": "2026-12-11",
-    "title": "エレコム ワイヤレスキーボード TK-FDM110TKBK 薄型 メンブレン式 抗菌 テンキー付 ブラック",
-    "percent_off": 20,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1600
-  },
   "B0DPF33WVV": {
     "first_seen": "2026-09-17",
     "first_seen_at": "2026-09-17T00:14:58+09:00",
@@ -1034,6 +1003,16 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
+  "B08TGDD1R4": {
+    "first_seen": "2026-11-22",
+    "first_seen_at": "2026-11-22T20:13:11+09:00",
+    "last_seen": "2026-12-11",
+    "title": "エレコム ワイヤレスキーボード TK-FDM110TKBK 薄型 メンブレン式 抗菌 テンキー付 ブラック",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1697
+  },
   "B09HB4B15V": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -1062,6 +1041,37 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0GRTSN9L1": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - スカイブルー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 245600
+  },
+  "B0GR1RPK7S": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 212800,
+    "past": [
+      {
+        "first_seen": "2026-11-06",
+        "last_seen": "2026-11-08",
+        "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": null
       }
     ]
   },
@@ -6100,16 +6110,6 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 20009
-  },
-  "B098SQSRRV": {
-    "first_seen": "2026-07-31",
-    "first_seen_at": "2026-07-31T12:00:00+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
-    "percent_off": 63,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 973
   },
   "B09B2RLPLV": {
     "first_seen": "2026-11-27",

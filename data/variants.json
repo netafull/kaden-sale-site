@@ -3716,8 +3716,8 @@
     },
     "B0GR1RPK7S": {
      "last_seen": "2026-12-11",
-     "pct": 5,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0GR1RYD3C": {
      "last_seen": "2026-12-11",
@@ -3781,8 +3781,8 @@
     },
     "B0GRTSN9L1": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GRTVCFM7": {
      "last_seen": "2026-12-10",
@@ -5188,7 +5188,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro Max (2 TB) - バーガンディ",
-   "last_sweep_at": "2026-12-11T10:07:12+09:00",
+   "last_sweep_at": "2026-12-11T16:07:19+09:00",
    "members": {
     "B0HJ9ZYXPV": {
      "last_seen": "2026-12-11",
@@ -5212,8 +5212,8 @@
     },
     "B0HJBCT1D5": {
      "last_seen": "2026-12-11",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJBHQY2N": {
      "last_seen": "2026-12-10",
@@ -5273,13 +5273,13 @@
    },
    "no_variations": false,
    "seed": "B0HJB7L347",
-   "variation_count": 5
+   "variation_count": 3
   },
   "B0HJH2TCDJ": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレス",
-   "last_sweep_at": "2026-12-11T10:07:12+09:00",
+   "last_sweep_at": "2026-12-11T16:07:19+09:00",
    "members": {
     "B0DGJ63QY8": {
      "last_seen": "2026-12-11",
@@ -5299,13 +5299,13 @@
    },
    "no_variations": false,
    "seed": "B0DGJBNYVY",
-   "variation_count": 3
+   "variation_count": 2
   },
   "B0HJTL253Y": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - ミラネーゼループ - （46mm）ケース用",
-   "last_sweep_at": "2026-12-11T09:07:13+09:00",
+   "last_sweep_at": "2026-12-11T16:07:19+09:00",
    "members": {
     "B0FQFMCFQ9": {
      "last_seen": "2026-12-11",
