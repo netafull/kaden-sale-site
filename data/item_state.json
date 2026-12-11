@@ -1,4 +1,24 @@
 {
+  "B0DGJBNYVY": {
+    "first_seen": "2026-09-05",
+    "first_seen_at": "2026-09-05T08:14:38+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレスイヤホン、Bluetooth 5.3、ライブ翻訳、適応型オーディオ、外部音取り込みモード、パーソナライズされた空間オーディオ、USB-C充電ケース、ワイヤレス充電、H2チップ、防塵性能と耐汗耐水性能、「探す」対応、Qi充電",
+    "percent_off": 30,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 22800
+  },
+  "B0DT3XJKH9": {
+    "first_seen": "2026-09-05",
+    "first_seen_at": "2026-09-05T21:15:05+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple AirPods 4ワイヤレスイヤーバッド、Bluetoothヘッドフォン、アクティブノイズ キャンセリング搭載、適応型オーディオ、外部音取り込みモード、パーソナライズされ た空間オーディオ、USB-C充電ケース、ワイヤレス充電、H2チップ + 延長2年 AppleCare+ for Headphones - AirPods",
+    "percent_off": 26,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 28000
+  },
   "B0FQFQDN6K": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T00:16:25+09:00",
@@ -50,11 +70,11 @@
       }
     ]
   },
-  "B0HJB1CR9Q": {
+  "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -297,10 +317,10 @@
     "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-11",
     "title": "Anker Soundcore Space One Pro ミッドナイトブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 3.5) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【最大60時間音楽再生 / ウルトラノイズキャンセリング 3.5 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-    "percent_off": 16,
+    "percent_off": null,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 22800,
+    "price": 26990,
     "past": [
       {
         "first_seen": "2026-10-17",
@@ -455,16 +475,6 @@
     "genre": "モバイルバッテリー",
     "price": 6280
   },
-  "B0GMWY26HF": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T23:14:05+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 8580
-  },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T23:14:01+09:00",
@@ -475,16 +485,6 @@
     "genre": "モバイルバッテリー",
     "price": 6880
   },
-  "B0FTZ63967": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T11:13:11+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY Ex05 Wireless2.2 Pro CABLE SS10K (ブラック) | iPhone18 Pro対応, Qi2.2対応, 着脱可能ケーブル内蔵,3台同時充電可能, 35W急速充電",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 8980
-  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -494,16 +494,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 14990
-  },
-  "B09CH44769": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T01:15:06+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Anker PowerPort III 3-Port 65W Pod ブラック - 最大65W出力の充電器 / USB-C×2 USB-A×1 | 65W USB-C/Type-C 急速充電器 ノートPCとスマホを3台同時充電。USB-C/Type-C 2ポートとUSB-A1ポート搭載。Anker GaN II採用。MacBook Pro MacBook Air iPad iPhone対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 5490
   },
   "B099ZNTRL5": {
     "first_seen": "2026-10-23",
@@ -534,16 +524,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 4880
-  },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
   },
   "B0DW2SYD5H": {
     "first_seen": "2026-08-15",
@@ -625,16 +605,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 4990
-  },
-  "B0D53VKL36": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-11",
-    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 5480
   },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
@@ -1104,6 +1074,66 @@
       }
     ]
   },
+  "B0HJB1CR9Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 38600
+  },
+  "B0GMWY26HF": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T23:14:05+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (シルバー) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 8580
+  },
+  "B0FTZ63967": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T11:13:11+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY Ex05 Wireless2.2 Pro CABLE SS10K (ブラック) | iPhone18 Pro対応, Qi2.2対応, 着脱可能ケーブル内蔵,3台同時充電可能, 35W急速充電",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 8980
+  },
+  "B09CH44769": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T01:15:06+09:00",
+    "last_seen": "2026-12-11",
+    "title": "Anker PowerPort III 3-Port 65W Pod ブラック - 最大65W出力の充電器 / USB-C×2 USB-A×1 | 65W USB-C/Type-C 急速充電器 ノートPCとスマホを3台同時充電。USB-C/Type-C 2ポートとUSB-A1ポート搭載。Anker GaN II採用。MacBook Pro MacBook Air iPad iPhone対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 5490
+  },
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
+  "B0D53VKL36": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-11",
+    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 5480
+  },
   "B0HJB1RSC8": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -1173,16 +1203,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 17990
-  },
-  "B0HJB41D4Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 38600
   },
   "B0HM6QGJY8": {
     "first_seen": "2026-12-02",
@@ -2960,16 +2980,6 @@
         "percent_off": 27
       }
     ]
-  },
-  "B0DGJBNYVY": {
-    "first_seen": "2026-09-05",
-    "first_seen_at": "2026-09-05T08:14:38+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレスイヤホン、Bluetooth 5.3、ライブ翻訳、適応型オーディオ、外部音取り込みモード、パーソナライズされた空間オーディオ、USB-C充電ケース、ワイヤレス充電、H2チップ、防塵性能と耐汗耐水性能、「探す」対応、Qi充電",
-    "percent_off": 30,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 23030
   },
   "B0D3J7MFTT": {
     "first_seen": "2026-11-27",
@@ -9524,16 +9534,6 @@
         "percent_off": 14
       }
     ]
-  },
-  "B0DT3XJKH9": {
-    "first_seen": "2026-09-05",
-    "first_seen_at": "2026-09-05T21:15:05+09:00",
-    "last_seen": "2026-11-27",
-    "title": "Apple AirPods 4ワイヤレスイヤーバッド、Bluetoothヘッドフォン、アクティブノイズ キャンセリング搭載、適応型オーディオ、外部音取り込みモード、パーソナライズされ た空間オーディオ、USB-C充電ケース、ワイヤレス充電、H2チップ + 延長2年 AppleCare+ for Headphones - AirPods",
-    "percent_off": 37,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 23900
   },
   "B0DVJ64ZLT": {
     "first_seen": "2026-11-27",
