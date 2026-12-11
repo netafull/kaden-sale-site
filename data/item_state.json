@@ -90,16 +90,6 @@
     "genre": "Apple製品",
     "price": 89800
   },
-  "B0FRZ3SZWX": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-12",
-    "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電 + 2年延長 AppleCare+ for AIRPODS PRO 3",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 45100
-  },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
@@ -109,6 +99,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 43232
+  },
+  "B0FRZ3SZWX": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T04:13:46+09:00",
+    "last_seen": "2026-12-12",
+    "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電 + 2年延長 AppleCare+ for AIRPODS PRO 3",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 45100
   },
   "B0GQW5P438": {
     "first_seen": "2026-10-31",
@@ -790,16 +790,6 @@
     "genre": "充電器",
     "price": 2691
   },
-  "B0HF7N8S3H": {
-    "first_seen": "2026-12-10",
-    "first_seen_at": "2026-12-10T22:13:12+09:00",
-    "last_seen": "2026-12-12",
-    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
-    "percent_off": 24,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 12405
-  },
   "B0GF26RSYQ": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -891,16 +881,6 @@
     "genre": "スマートウォッチ",
     "price": 9979
   },
-  "B0GX8DRYCX": {
-    "first_seen": "2026-09-03",
-    "first_seen_at": "2026-09-03T12:14:47+09:00",
-    "last_seen": "2026-12-12",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 22,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 21200
-  },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -930,7 +910,7 @@
     "percent_off": 20,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 42491
+    "price": 42487
   },
   "B0F9LB5PQF": {
     "first_seen": "2026-12-07",
@@ -1120,10 +1100,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-12",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 28,
+    "percent_off": 27,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19404
+    "price": 19800
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1235,6 +1215,26 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0HF7N8S3H": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:13:12+09:00",
+    "last_seen": "2026-12-12",
+    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
+    "percent_off": 24,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 12405
+  },
+  "B0GX8DRYCX": {
+    "first_seen": "2026-09-03",
+    "first_seen_at": "2026-09-03T12:14:47+09:00",
+    "last_seen": "2026-12-12",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 22,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 21200
   },
   "B0D7TQ5G34": {
     "first_seen": "2026-12-08",
