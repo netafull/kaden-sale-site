@@ -1547,13 +1547,13 @@
     },
     "B0HJ9XLDYS": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 5
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB11K2N": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 5
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB1CR9Q": {
      "last_seen": "2026-12-11",
@@ -1582,8 +1582,8 @@
     },
     "B0HM6591T6": {
      "last_seen": "2026-12-11",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6LHBSL": {
      "last_seen": "2026-12-11",
@@ -1612,13 +1612,13 @@
     },
     "B0HM6V6KBK": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6VWYHM": {
      "last_seen": "2026-12-11",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6X4Q9B": {
      "last_seen": "2026-12-11",
@@ -1637,18 +1637,18 @@
     },
     "B0HM6ZGWK6": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6ZX9NW": {
      "last_seen": "2026-12-11",
-     "pct": 7,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM72WT3V": {
      "last_seen": "2026-12-11",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM7769YD": {
      "last_seen": "2026-12-05",
@@ -4294,7 +4294,7 @@
     "B0HJB3D3LZ": {
      "last_seen": "2026-12-11",
      "pct": 0,
-     "points_pct": 4
+     "points_pct": 1
     },
     "B0HJB5FWD3": {
      "last_seen": "2026-12-11",
