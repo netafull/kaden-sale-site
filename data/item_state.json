@@ -1034,15 +1034,15 @@
     "genre": "XR・ARグラス",
     "price": 55598
   },
-  "B0FLYF8DDH": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T14:13:19+09:00",
+  "B0GQZVG4MD": {
+    "first_seen": "2026-11-10",
+    "first_seen_at": "2026-11-10T15:15:03+09:00",
     "last_seen": "2026-12-12",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
-    "percent_off": 25,
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
+    "percent_off": 12,
     "brand": "Meta",
     "genre": "XR・ARグラス",
-    "price": 59400
+    "price": 77963
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1121,10 +1121,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-12",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 27,
+    "percent_off": 28,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19800
+    "price": 19404
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1246,6 +1246,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0FLYF8DDH": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T14:13:19+09:00",
+    "last_seen": "2026-12-12",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 59400
   },
   "B0FQG234S7": {
     "first_seen": "2026-11-30",
@@ -7625,16 +7635,6 @@
     "brand": "シャオミ(Xiaomi)",
     "genre": "スマートウォッチ",
     "price": 12460
-  },
-  "B0GQZVG4MD": {
-    "first_seen": "2026-11-10",
-    "first_seen_at": "2026-11-10T15:15:03+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
-    "percent_off": 13,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 77960
   },
   "B0GVJG7D7K": {
     "first_seen": "2026-07-31",
