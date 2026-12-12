@@ -107,7 +107,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - 41mmケース用ライトピンクスポーツバンド",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0CHX1VB2D": {
      "last_seen": "2026-12-12",
@@ -208,7 +208,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - 46mm Natural Link Bra",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0DGJL1BBK": {
      "last_seen": "2026-12-12",
@@ -234,7 +234,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - Ocean Band - (49mm)ケー",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0DGJ587GY": {
      "last_seen": "2026-12-12",
@@ -305,7 +305,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - 46mmケース用ストーングレイスポーツバン",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0DGJ2SJCL": {
      "last_seen": "2026-12-12",
@@ -601,7 +601,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Magic Keyboard - 日本語(JIS)",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0DL6ZMCV9": {
      "last_seen": "2026-12-12",
@@ -627,7 +627,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 16 Plus (256 GB) - ブラック SIM",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0DGHQ71DD": {
      "last_seen": "2026-12-01",
@@ -1260,13 +1260,22 @@
   "B0FQH5FZMM": {
    "aliases": {
     "B0FQFPJCW1": "2026-12-12",
-    "B0FQFWNSB8": "2026-12-12",
     "B0FQFWP46C": "2026-12-12"
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 256GB (SIMフリー)：ProMotion",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
+    "B0FQFJSMNZ": {
+     "last_seen": "2026-12-12",
+     "pct": 0,
+     "points_pct": 1
+    },
+    "B0FQFWNSB8": {
+     "last_seen": "2026-12-12",
+     "pct": 0,
+     "points_pct": 1
+    },
     "B0FQG1QPL9": {
      "last_seen": "2026-12-12",
      "pct": 0,
@@ -1279,8 +1288,8 @@
     },
     "B0FQG91G3M": {
      "last_seen": "2026-12-12",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0FQG97CDB": {
      "last_seen": "2026-12-09",
@@ -1294,8 +1303,8 @@
     },
     "B0FQGJ6H6X": {
      "last_seen": "2026-12-12",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0FRZ25N8S": {
      "last_seen": "2026-12-09",
@@ -1305,7 +1314,7 @@
    },
    "no_variations": false,
    "seed": "B0FQG91G3M",
-   "variation_count": 5
+   "variation_count": 7
   },
   "B0FQHD1GNH": {
    "aliases": {
@@ -2447,7 +2456,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Ultra 3(GPS + Cellularモデル)- ",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0FQFW26JS": {
      "last_seen": "2026-12-06",
@@ -2518,7 +2527,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャ",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0FQFQDN6K": {
      "last_seen": "2026-12-12",
@@ -2739,7 +2748,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2025 MacBook Pro 10 コアCPU、10 コアGPU",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0GR1LNP9V": {
      "last_seen": "2026-12-12",
@@ -2815,17 +2824,17 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 17e 256GB：6.1インチSuper Retin",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0GQVHLG38": {
      "last_seen": "2026-12-12",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GQVTTNQW": {
      "last_seen": "2026-12-12",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GQVYHYFK": {
      "last_seen": "2026-12-12",
@@ -2833,17 +2842,17 @@
      "points_pct": null
     },
     "B0GRTJ3BS3": {
-     "last_seen": "2026-12-06",
+     "last_seen": "2026-12-12",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRTRCFLS": {
-     "last_seen": "2026-12-06",
+     "last_seen": "2026-12-12",
      "pct": 0,
      "points_pct": 0
     },
     "B0GRTRH41Z": {
-     "last_seen": "2026-12-02",
+     "last_seen": "2026-12-12",
      "pct": 0,
      "points_pct": 0
     },
@@ -2858,14 +2867,14 @@
      "points_pct": 0
     },
     "B0GRTS98HT": {
-     "last_seen": "2026-12-02",
+     "last_seen": "2026-12-12",
      "pct": 0,
      "points_pct": 0
     }
    },
    "no_variations": false,
    "seed": "B0GQVHLG38",
-   "variation_count": 5
+   "variation_count": 6
   },
   "B0GQZ31H8T": {
    "aliases": {},
@@ -2995,8 +3004,8 @@
     },
     "B0GQX196G9": {
      "last_seen": "2026-12-12",
-     "pct": 5,
-     "points_pct": 4
+     "pct": null,
+     "points_pct": null
     },
     "B0GQX1MR9M": {
      "last_seen": "2026-12-04",
@@ -3090,8 +3099,8 @@
     },
     "B0GRTS4RWC": {
      "last_seen": "2026-12-12",
-     "pct": 6,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GRTSM6TF": {
      "last_seen": "2026-12-04",
@@ -3265,8 +3274,8 @@
     },
     "B0GXY4GP2J": {
      "last_seen": "2026-12-12",
-     "pct": 4,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     }
    },
    "no_variations": false,
@@ -3521,10 +3530,10 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載15インチノートブッ",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0GR1JD976": {
-     "last_seen": "2026-12-02",
+     "last_seen": "2026-12-12",
      "pct": 0,
      "points_pct": 1
     },
@@ -3584,8 +3593,8 @@
      "points_pct": 0
     },
     "B0GRTRHHDK": {
-     "last_seen": "2026-12-02",
-     "pct": 1,
+     "last_seen": "2026-12-12",
+     "pct": 3,
      "points_pct": 0
     },
     "B0GRTVCQQX": {
@@ -3621,7 +3630,7 @@
    },
    "no_variations": false,
    "seed": "B0GR1K6TPF",
-   "variation_count": 8
+   "variation_count": 10
   },
   "B0GR5JCTNC": {
    "aliases": {},
@@ -3758,7 +3767,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods Max 2 - スターライト",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0GSS8DBTH": {
      "last_seen": "2026-12-12",
@@ -4209,7 +4218,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Series 12（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0HJ9SBCS2": {
      "last_seen": "2026-12-11",
@@ -4532,7 +4541,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Series 12（GPSモデル）",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0HJ9V2FK4": {
      "last_seen": "2026-12-08",
@@ -4821,7 +4830,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Ultra 4（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0HJ9SL1FK": {
      "last_seen": "2026-12-02",
@@ -4937,7 +4946,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro (256 GB) - シルバー",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0HJ9TVNN6": {
      "last_seen": "2026-12-12",
@@ -4961,8 +4970,8 @@
     },
     "B0HJ9ZN22R": {
      "last_seen": "2026-12-12",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJ9ZQ95N": {
      "last_seen": "2026-12-03",
@@ -4996,8 +5005,8 @@
     },
     "B0HM6LJMW7": {
      "last_seen": "2026-12-12",
-     "pct": 0,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6LQKYR": {
      "last_seen": "2026-12-12",
@@ -5075,7 +5084,7 @@
      "points_pct": 0
     },
     "B0HM75LR1J": {
-     "last_seen": "2026-12-09",
+     "last_seen": "2026-12-12",
      "pct": 0,
      "points_pct": 0
     },
@@ -5129,7 +5138,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "ワイヤレス充電ケース付きApple AirPods 5ワイヤレスイヤーバッド",
-   "last_sweep_at": "2026-12-12T08:07:19+09:00",
+   "last_sweep_at": "2026-12-12T15:07:19+09:00",
    "members": {
     "B0HJ9VNBZ8": {
      "last_seen": "2026-12-12",
