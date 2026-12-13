@@ -60,21 +60,21 @@
       }
     ]
   },
-  "B0HJB96X85": {
-    "first_seen": "2026-11-26",
-    "first_seen_at": "2026-11-26T22:13:50+09:00",
-    "last_seen": "2026-12-13",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0HJBCTPN2": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T15:14:56+09:00",
     "last_seen": "2026-12-13",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B0HJB96X85": {
+    "first_seen": "2026-11-26",
+    "first_seen_at": "2026-11-26T22:13:50+09:00",
+    "last_seen": "2026-12-13",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -453,6 +453,16 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 4880
+  },
+  "B099ZNTRL5": {
+    "first_seen": "2026-10-23",
+    "first_seen_at": "2026-10-23T21:15:12+09:00",
+    "last_seen": "2026-12-13",
+    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器/iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1790
   },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
@@ -1058,10 +1068,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-13",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 27,
+    "percent_off": 28,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19800
+    "price": 19404
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -2402,16 +2412,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 18480
-  },
-  "B099ZNTRL5": {
-    "first_seen": "2026-10-23",
-    "first_seen_at": "2026-10-23T21:15:12+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器/iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1790
   },
   "B07TJ1CRLF": {
     "first_seen": "2026-12-11",
