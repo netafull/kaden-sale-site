@@ -404,15 +404,36 @@
     "genre": "モバイルバッテリー",
     "price": 8386
   },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
+  "B0CSSRD4NT": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T21:13:11+09:00",
     "last_seen": "2026-12-13",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": 28,
+    "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆USB-C×1／3台同時充電】モバイルバッテリー ブラック PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ブラック",
+    "percent_off": 27,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
-    "price": 2150
+    "price": 3116,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-17",
+        "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆USB-C×1／3台同時充電】モバイルバッテリー ブラック PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ブラック",
+        "brand": "UGREEN",
+        "genre": "モバイルバッテリー",
+        "price": 3116,
+        "percent_off": 27
+      }
+    ]
+  },
+  "B0GCZMBX21": {
+    "first_seen": "2026-11-19",
+    "first_seen_at": "2026-11-19T00:14:50+09:00",
+    "last_seen": "2026-12-13",
+    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2979
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -647,16 +668,6 @@
     "genre": "充電器",
     "price": 8009
   },
-  "B0DG93MZCR": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-13",
-    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
-    "percent_off": 25,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 1484
-  },
   "B0GHQ48YFG": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T22:14:13+09:00",
@@ -724,10 +735,31 @@
     "first_seen_at": "2026-10-17T21:15:05+09:00",
     "last_seen": "2026-12-13",
     "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
-    "percent_off": null,
+    "percent_off": 17,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 14990
+    "price": 12380
+  },
+  "B0FPCYJ6K5": {
+    "first_seen": "2026-12-12",
+    "first_seen_at": "2026-12-12T12:13:17+09:00",
+    "last_seen": "2026-12-13",
+    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2180,
+    "past": [
+      {
+        "first_seen": "2026-09-26",
+        "last_seen": "2026-11-25",
+        "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 2180,
+        "percent_off": null
+      }
+    ]
   },
   "B0FK4LRZQH": {
     "first_seen": "2026-11-27",
@@ -1131,10 +1163,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-13",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 28,
+    "percent_off": 27,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19404
+    "price": 19800
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1237,57 +1269,25 @@
       }
     ]
   },
-  "B0CSSRD4NT": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T21:13:11+09:00",
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
     "last_seen": "2026-12-13",
-    "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆USB-C×1／3台同時充電】モバイルバッテリー ブラック PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ブラック",
-    "percent_off": 27,
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 28,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
-    "price": 3116,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-17",
-        "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆USB-C×1／3台同時充電】モバイルバッテリー ブラック PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ブラック",
-        "brand": "UGREEN",
-        "genre": "モバイルバッテリー",
-        "price": 3116,
-        "percent_off": 27
-      }
-    ]
+    "price": 2150
   },
-  "B0GCZMBX21": {
-    "first_seen": "2026-11-19",
-    "first_seen_at": "2026-11-19T00:14:50+09:00",
+  "B0DG93MZCR": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
     "last_seen": "2026-12-13",
-    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
+    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
     "percent_off": 25,
     "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2979
-  },
-  "B0FPCYJ6K5": {
-    "first_seen": "2026-12-12",
-    "first_seen_at": "2026-12-12T12:13:17+09:00",
-    "last_seen": "2026-12-13",
-    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
-    "percent_off": null,
-    "brand": "UGREEN",
     "genre": "充電器",
-    "price": 2180,
-    "past": [
-      {
-        "first_seen": "2026-09-26",
-        "last_seen": "2026-11-25",
-        "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 2180,
-        "percent_off": null
-      }
-    ]
+    "price": 1484
   },
   "B0H33PTLSH": {
     "first_seen": "2026-11-14",
