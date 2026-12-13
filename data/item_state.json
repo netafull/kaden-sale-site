@@ -687,6 +687,16 @@
     "genre": "充電器",
     "price": 8009
   },
+  "B0DG93MZCR": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 1484
+  },
   "B0GHQ48YFG": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T22:14:13+09:00",
@@ -768,27 +778,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 12380
-  },
-  "B0FPCYJ6K5": {
-    "first_seen": "2026-12-12",
-    "first_seen_at": "2026-12-12T12:13:17+09:00",
-    "last_seen": "2026-12-14",
-    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2180,
-    "past": [
-      {
-        "first_seen": "2026-09-26",
-        "last_seen": "2026-11-25",
-        "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 2180,
-        "percent_off": null
-      }
-    ]
   },
   "B0FK4LRZQH": {
     "first_seen": "2026-11-27",
@@ -1190,10 +1179,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-14",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 28,
+    "percent_off": 27,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19404
+    "price": 19800
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1303,6 +1292,27 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0FPCYJ6K5": {
+    "first_seen": "2026-12-12",
+    "first_seen_at": "2026-12-12T12:13:17+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2180,
+    "past": [
+      {
+        "first_seen": "2026-09-26",
+        "last_seen": "2026-11-25",
+        "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 2180,
+        "percent_off": null
       }
     ]
   },
@@ -2013,16 +2023,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 2690
-  },
-  "B0DG93MZCR": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-13",
-    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
-    "percent_off": 25,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 1484
   },
   "B0CT2JNCT5": {
     "first_seen": "2026-10-21",
