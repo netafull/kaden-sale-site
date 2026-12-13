@@ -130,6 +130,16 @@
     "genre": "Apple製品",
     "price": 123300
   },
+  "B0GRTSN9L1": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - スカイブルー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 245600
+  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -334,27 +344,6 @@
       }
     ]
   },
-  "B0F48HV99S": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-14",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ブルー",
-    "percent_off": 39,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 4186,
-    "past": [
-      {
-        "first_seen": "2026-09-27",
-        "last_seen": "2026-10-31",
-        "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ブルー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 35
-      }
-    ]
-  },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T00:14:56+09:00",
@@ -374,6 +363,16 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
+  },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 36,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5586
   },
   "B0DNLVY85L": {
     "first_seen": "2026-10-01",
@@ -425,6 +424,16 @@
     "genre": "モバイルバッテリー",
     "price": 2150
   },
+  "B0GMX4WKYG": {
+    "first_seen": "2026-11-23",
+    "first_seen_at": "2026-11-23T16:13:07+09:00",
+    "last_seen": "2026-12-14",
+    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6280
+  },
   "B0FTZ63967": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T11:13:11+09:00",
@@ -464,6 +473,16 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 4880
+  },
+  "B099ZNTRL5": {
+    "first_seen": "2026-10-23",
+    "first_seen_at": "2026-10-23T21:15:12+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器/iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1790
   },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
@@ -544,16 +563,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 8490
-  },
-  "B0B2QSZRCV": {
-    "first_seen": "2026-09-22",
-    "first_seen_at": "2026-09-22T22:14:54+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker 511 Charger (Nano 3, 30W) ブルー | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2790
   },
   "B0F99GKMZH": {
     "first_seen": "2026-12-11",
@@ -1166,6 +1175,16 @@
     "genre": "キーボード・マウス",
     "price": 1899
   },
+  "B0F1FD99K8": {
+    "first_seen": "2026-09-25",
+    "first_seen_at": "2026-09-25T22:14:49+09:00",
+    "last_seen": "2026-12-14",
+    "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
+    "percent_off": 27,
+    "brand": "Razer(レイザー)",
+    "genre": "キーボード・マウス",
+    "price": 19800
+  },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -1276,6 +1295,37 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0F48HV99S": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ブルー",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4186,
+    "past": [
+      {
+        "first_seen": "2026-09-27",
+        "last_seen": "2026-10-31",
+        "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ブルー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 35
+      }
+    ]
+  },
+  "B0B2QSZRCV": {
+    "first_seen": "2026-09-22",
+    "first_seen_at": "2026-09-22T22:14:54+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker 511 Charger (Nano 3, 30W) ブルー | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2790
   },
   "B0GCZMBX21": {
     "first_seen": "2026-11-19",
@@ -1532,16 +1582,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 17810
-  },
-  "B0F1FD99K8": {
-    "first_seen": "2026-09-25",
-    "first_seen_at": "2026-09-25T22:14:49+09:00",
-    "last_seen": "2026-12-13",
-    "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 27,
-    "brand": "Razer(レイザー)",
-    "genre": "キーボード・マウス",
-    "price": 19800
   },
   "B0BFDQG4T6": {
     "first_seen": "2026-12-13",
@@ -1963,36 +2003,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 2690
-  },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-13",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 36,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5586
-  },
-  "B0GMX4WKYG": {
-    "first_seen": "2026-11-23",
-    "first_seen_at": "2026-11-23T16:13:07+09:00",
-    "last_seen": "2026-12-13",
-    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6280
-  },
-  "B099ZNTRL5": {
-    "first_seen": "2026-10-23",
-    "first_seen_at": "2026-10-23T21:15:12+09:00",
-    "last_seen": "2026-12-13",
-    "title": "Anker Nano Charger (20W) ホワイト - 最大20W出力 (USB-C/Type-C×1) の充電器/iPhone対応 | 約45%小型化を実現した手のひらサイズの超コンパクト急速充電器。USB PD対応の最大20W出力でiPhoneやスマホを最大3倍速く充電でき、持ち運びにも最適。USB-C×1 Type-C PSE適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1790
   },
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
@@ -2536,16 +2546,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 357488
-  },
-  "B0GRTSN9L1": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-12",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - スカイブルー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 245600
   },
   "B0GR1RPK7S": {
     "first_seen": "2026-11-27",
