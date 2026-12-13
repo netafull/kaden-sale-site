@@ -302,6 +302,16 @@
     "genre": "モバイルバッテリー",
     "price": 13990
   },
+  "B0DSPXHFBM": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T19:13:14+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN 巻取式ケーブル内蔵 165W モバイルバッテリー 20000mAh 2ポート:1*USB-C＋1*USB-A | PD・PPS 5A仕様対応 TFTディスプレイ搭載 急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 17シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB726【VGP2026受賞】",
+    "percent_off": 40,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 7966
+  },
   "B0CQY7SRTY": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T23:13:36+09:00",
@@ -453,16 +463,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 1400
-  },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
@@ -728,16 +728,6 @@
     "genre": "充電器",
     "price": 1090
   },
-  "B0GN246NL5": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T00:13:24+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | 【アマゾン限定】【2026グッドデザイン受賞】マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、小型軽量持ち運び、旅行・出張に便利、2年保証・最大2,500米ドルCEW",
-    "percent_off": 7,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 13311
-  },
   "B07WGPPZQK": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T21:13:13+09:00",
@@ -800,6 +790,16 @@
       }
     ]
   },
+  "B0FK4LRZQH": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
+    "percent_off": null,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 17810
+  },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T06:13:27+09:00",
@@ -819,6 +819,16 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 7910
+  },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
   },
   "B0DHTT13KN": {
     "first_seen": "2026-11-04",
@@ -1180,10 +1190,10 @@
     "first_seen_at": "2026-09-25T22:14:49+09:00",
     "last_seen": "2026-12-14",
     "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 27,
+    "percent_off": 28,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 19800
+    "price": 19404
   },
   "B0FJRCJ1SN": {
     "first_seen": "2026-07-26",
@@ -1295,6 +1305,26 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
+  "B0GN246NL5": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T00:13:24+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | 【アマゾン限定】【2026グッドデザイン受賞】マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、小型軽量持ち運び、旅行・出張に便利、2年保証・最大2,500米ドルCEW",
+    "percent_off": 7,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 13311
   },
   "B0F48HV99S": {
     "first_seen": "2026-12-13",
@@ -1635,16 +1665,6 @@
       }
     ]
   },
-  "B0DSPXHFBM": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T19:13:14+09:00",
-    "last_seen": "2026-12-13",
-    "title": "UGREEN 巻取式ケーブル内蔵 165W モバイルバッテリー 20000mAh 2ポート:1*USB-C＋1*USB-A | PD・PPS 5A仕様対応 TFTディスプレイ搭載 急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 17シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB726【VGP2026受賞】",
-    "percent_off": 40,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 7966
-  },
   "B0CSSRD4NT": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T21:13:11+09:00",
@@ -1932,16 +1952,6 @@
     "genre": "充電器",
     "price": 2997
   },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-13",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
-  },
   "B0HF7N8S3H": {
     "first_seen": "2026-12-10",
     "first_seen_at": "2026-12-10T22:13:12+09:00",
@@ -2013,16 +2023,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 1484
-  },
-  "B0FK4LRZQH": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-13",
-    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
-    "percent_off": null,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 17810
   },
   "B0CT2JNCT5": {
     "first_seen": "2026-10-21",
