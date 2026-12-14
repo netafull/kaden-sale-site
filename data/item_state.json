@@ -229,7 +229,7 @@
     "percent_off": 55,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12690
+    "price": 12500
   },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
@@ -300,27 +300,6 @@
         "genre": null,
         "price": null,
         "percent_off": 31
-      }
-    ]
-  },
-  "B0CL8S3WMX": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T23:13:56+09:00",
-    "last_seen": "2026-12-15",
-    "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 6990,
-    "past": [
-      {
-        "first_seen": "2026-10-15",
-        "last_seen": "2026-11-15",
-        "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 6990,
-        "percent_off": null
       }
     ]
   },
@@ -931,27 +910,6 @@
     "genre": "スマートウォッチ",
     "price": 117315
   },
-  "B0FS1DGRML": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T12:13:15+09:00",
-    "last_seen": "2026-12-15",
-    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 65283,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-16",
-        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
-        "brand": "ガーミン(GARMIN)",
-        "genre": "スマートウォッチ",
-        "price": 64972,
-        "percent_off": 19
-      }
-    ]
-  },
   "B0BWF162WJ": {
     "first_seen": "2026-09-21",
     "first_seen_at": "2026-09-21T17:14:46+09:00",
@@ -1244,6 +1202,48 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0CL8S3WMX": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T23:13:56+09:00",
+    "last_seen": "2026-12-15",
+    "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 6990,
+    "past": [
+      {
+        "first_seen": "2026-10-15",
+        "last_seen": "2026-11-15",
+        "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 6990,
+        "percent_off": null
+      }
+    ]
+  },
+  "B0FS1DGRML": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T12:13:15+09:00",
+    "last_seen": "2026-12-15",
+    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65283,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-16",
+        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
+        "brand": "ガーミン(GARMIN)",
+        "genre": "スマートウォッチ",
+        "price": 64972,
+        "percent_off": 19
+      }
+    ]
   },
   "B07B7NXV4R": {
     "first_seen": "2026-07-30",
