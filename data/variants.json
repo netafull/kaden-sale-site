@@ -1358,7 +1358,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0HJ9ZMG17": {
      "last_seen": "2026-12-15",
@@ -1429,7 +1429,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPSモデル）",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FQFQ5BGS": {
      "last_seen": "2026-12-15",
@@ -1458,8 +1458,8 @@
     },
     "B0HJB11K2N": {
      "last_seen": "2026-12-15",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 0
     },
     "B0HJB1CR9Q": {
      "last_seen": "2026-12-15",
@@ -1468,13 +1468,13 @@
     },
     "B0HJB1RSC8": {
      "last_seen": "2026-12-15",
-     "pct": 0,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB41D4Q": {
      "last_seen": "2026-12-15",
-     "pct": 0,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HJB5B1SW": {
      "last_seen": "2026-12-09",
@@ -1575,7 +1575,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - モダンバックル - （42mm）ケース用 ",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FQFJFZ44": {
      "last_seen": "2026-12-15",
@@ -1691,7 +1691,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツバンド - （40mm）ケース用 ",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FQFM1QKM": {
      "last_seen": "2026-12-15",
@@ -2001,7 +2001,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone Air 512GB (SIMフリー)",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FQFLWSWZ": {
      "last_seen": "2026-12-15",
@@ -2112,7 +2112,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツループ - （46mm）ケース用 ",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FQFJY7M5": {
      "last_seen": "2026-12-15",
@@ -2257,7 +2257,7 @@
     "B0HJ9V97D7": {
      "last_seen": "2026-12-15",
      "pct": 0,
-     "points_pct": 1
+     "points_pct": 5
     },
     "B0HJ9VR783": {
      "last_seen": "2026-12-15",
@@ -2470,7 +2470,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバ",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FWD9841J": {
      "last_seen": "2026-12-05",
@@ -2787,7 +2787,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0GQW2939K": {
      "last_seen": "2026-12-09",
@@ -3137,7 +3137,7 @@
    },
    "no_variations": false,
    "seed": "B0GQWWWH1T",
-   "variation_count": 30
+   "variation_count": 27
   },
   "B0GQZ3GLB6": {
    "aliases": {
@@ -3494,7 +3494,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-12-15",
@@ -4940,7 +4940,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone Duo (256 GB) - スターホワイト | 7.",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0HJ9S8FF9": {
      "last_seen": "2026-12-15",
@@ -5011,7 +5011,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro Max (2 TB) - バーガンディ",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0HJ9ZYXPV": {
      "last_seen": "2026-12-15",
@@ -5142,7 +5142,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple AirPods 4 アクティブノイズ キャンセリング搭載、ワイヤレス",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0DGJ63QY8": {
      "last_seen": "2026-12-15",
@@ -5168,7 +5168,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - ミラネーゼループ - （46mm）ケース用",
-   "last_sweep_at": "2026-12-15T01:07:13+09:00",
+   "last_sweep_at": "2026-12-15T07:07:14+09:00",
    "members": {
     "B0FQFMCFQ9": {
      "last_seen": "2026-12-15",
