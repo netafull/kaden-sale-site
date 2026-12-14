@@ -201,6 +201,27 @@
     "genre": "Apple製品",
     "price": 138101
   },
+  "B0GR1RPK7S": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 212800,
+    "past": [
+      {
+        "first_seen": "2026-11-06",
+        "last_seen": "2026-11-08",
+        "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": null
+      }
+    ]
+  },
   "B0FQFJN864": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T00:13:38+09:00",
@@ -424,16 +445,6 @@
     "genre": "モバイルバッテリー",
     "price": 8386
   },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-14",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": 28,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2150
-  },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T16:13:07+09:00",
@@ -464,6 +475,16 @@
     "genre": "充電器",
     "price": 1400
   },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
     "first_seen_at": "2026-08-05T21:15:31+09:00",
@@ -493,26 +514,6 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 6589
-  },
-  "B0DW2SYD5H": {
-    "first_seen": "2026-08-15",
-    "first_seen_at": "2026-08-15T20:37:29+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Zolo Wireless Charger (Magnetic, Pad) ブラック | ブラック Qi2対応 マグネット式 ワイヤレス充電/ワイヤレス出力 iPhone MagSafe対応 iPhone 18 / 18 / 17 / 16 / 14 シリーズ対応 Pixel10非対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2990
-  },
-  "B0D8RSX6W2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T00:15:39+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990
   },
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
@@ -615,6 +616,16 @@
     "genre": "充電器",
     "price": 2790
   },
+  "B0D8RSX6W2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T00:15:39+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990
+  },
   "B0GF29FF6N": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T13:12:56+09:00",
@@ -687,27 +698,6 @@
     "genre": "充電器",
     "price": 8009
   },
-  "B0GHQ48YFG": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | ブラック / Qi2 25W / ワイヤレス充電器 / 3in1 充電器/旅行/持ち運び/magsafe対応/apple watch充電/Airpods充電/iPhone 18 / 17 / 16シリーズ対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 19990,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-10",
-        "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 25W / magsafe対応 / Airpods充電 / iPhone 18 / 18 / 17 / 16シリーズ対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 15
-      }
-    ]
-  },
   "B0DBL3TMRH": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T13:12:56+09:00",
@@ -749,6 +739,16 @@
       }
     ]
   },
+  "B0CM66LY5F": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 14990
+  },
   "B0FWJ65HX2": {
     "first_seen": "2026-11-11",
     "first_seen_at": "2026-11-11T11:15:04+09:00",
@@ -759,15 +759,26 @@
     "genre": "充電器",
     "price": 2490
   },
-  "B0CM66LY5F": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
+  "B0FPCYJ6K5": {
+    "first_seen": "2026-12-12",
+    "first_seen_at": "2026-12-12T12:13:17+09:00",
     "last_seen": "2026-12-14",
-    "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
-    "percent_off": 17,
-    "brand": "Anker",
+    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
     "genre": "充電器",
-    "price": 12380
+    "price": 2180,
+    "past": [
+      {
+        "first_seen": "2026-09-26",
+        "last_seen": "2026-11-25",
+        "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 2180,
+        "percent_off": null
+      }
+    ]
   },
   "B0FK4LRZQH": {
     "first_seen": "2026-11-27",
@@ -798,16 +809,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 7910
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0DHTT13KN": {
     "first_seen": "2026-11-04",
@@ -1285,6 +1286,57 @@
       }
     ]
   },
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 28,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2150
+  },
+  "B0DW2SYD5H": {
+    "first_seen": "2026-08-15",
+    "first_seen_at": "2026-08-15T20:37:29+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Zolo Wireless Charger (Magnetic, Pad) ブラック | ブラック Qi2対応 マグネット式 ワイヤレス充電/ワイヤレス出力 iPhone MagSafe対応 iPhone 18 / 18 / 17 / 16 / 14 シリーズ対応 Pixel10非対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2990
+  },
+  "B0GHQ48YFG": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | ブラック / Qi2 25W / ワイヤレス充電器 / 3in1 充電器/旅行/持ち運び/magsafe対応/apple watch充電/Airpods充電/iPhone 18 / 17 / 16シリーズ対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 19990,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-10",
+        "title": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Foldable) | 旅行 / 持ち運び 充電器 / ワイヤレス充電器 / magsafe充電器 / apple watch 充電器 / Qi2 25W / magsafe対応 / Airpods充電 / iPhone 18 / 18 / 17 / 16シリーズ対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
   "B0CT2JNCT5": {
     "first_seen": "2026-10-21",
     "first_seen_at": "2026-10-21T21:15:05+09:00",
@@ -1305,27 +1357,6 @@
     "genre": "モバイルバッテリー",
     "price": 2979
   },
-  "B0FPCYJ6K5": {
-    "first_seen": "2026-12-12",
-    "first_seen_at": "2026-12-12T12:13:17+09:00",
-    "last_seen": "2026-12-14",
-    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2180,
-    "past": [
-      {
-        "first_seen": "2026-09-26",
-        "last_seen": "2026-11-25",
-        "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 2180,
-        "percent_off": null
-      }
-    ]
-  },
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -1335,16 +1366,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 1484
-  },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0GN246NL5": {
     "first_seen": "2026-12-14",
@@ -2546,27 +2567,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 357488
-  },
-  "B0GR1RPK7S": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-12",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 212800,
-    "past": [
-      {
-        "first_seen": "2026-11-06",
-        "last_seen": "2026-11-08",
-        "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSDストレージ、12MPセンターフレームカメラ、日本語キーボード、Touch ID - スカイブルー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": null
-      }
-    ]
   },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
