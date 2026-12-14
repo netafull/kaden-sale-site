@@ -303,6 +303,27 @@
       }
     ]
   },
+  "B0CL8S3WMX": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T23:13:56+09:00",
+    "last_seen": "2026-12-15",
+    "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 6990,
+    "past": [
+      {
+        "first_seen": "2026-10-15",
+        "last_seen": "2026-11-15",
+        "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 6990,
+        "percent_off": null
+      }
+    ]
+  },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T00:14:56+09:00",
@@ -819,16 +840,6 @@
     "genre": "モニター・ディスプレイ",
     "price": 49800
   },
-  "B07B7NXV4R": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-15",
-    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4222
-  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -960,6 +971,16 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 24800
+  },
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-15",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 17,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 40100
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1224,15 +1245,15 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
-  "B0FKH3WQ41": {
+  "B07B7NXV4R": {
     "first_seen": "2026-07-30",
     "first_seen_at": "2026-07-30T12:00:00+09:00",
     "last_seen": "2026-12-15",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 17,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 40100
+    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 4222
   },
   "B0CCJFF6ZB": {
     "first_seen": "2026-12-15",
@@ -1802,27 +1823,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 4102
-  },
-  "B0CL8S3WMX": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T23:13:56+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 6990,
-    "past": [
-      {
-        "first_seen": "2026-10-15",
-        "last_seen": "2026-11-15",
-        "title": "Anker Power Bank (30W, Fusion, Built-In USB-C ケーブル) ブラック | 5K 22.5W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ搭載/USB-Cケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 6990,
-        "percent_off": null
-      }
-    ]
   },
   "B0DSPXHFBM": {
     "first_seen": "2026-12-13",
