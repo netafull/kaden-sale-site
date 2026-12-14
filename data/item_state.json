@@ -216,10 +216,10 @@
     "first_seen_at": "2026-11-09T22:14:55+09:00",
     "last_seen": "2026-12-14",
     "title": "JBL LIVE BEAM 3 ワイヤレスイヤホン スマート充電ケース/LDAC対応ハイレゾ/マルチポイント/ハイブリッド ノイズキャンセリング/IP55防水/ワイヤレス充電対応/ブラック/JBLLIVEBEAM3BLK",
-    "percent_off": 55,
+    "percent_off": 56,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12500
+    "price": 12434
   },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
@@ -414,6 +414,16 @@
     "genre": "モバイルバッテリー",
     "price": 8386
   },
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-14",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 28,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2150
+  },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T16:13:07+09:00",
@@ -473,27 +483,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 1790
-  },
-  "B09SYV3P5B": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T12:12:58+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
-    "percent_off": 44,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990,
-    "past": [
-      {
-        "first_seen": "2026-09-09",
-        "last_seen": "2026-11-21",
-        "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 5900,
-        "percent_off": 34
-      }
-    ]
   },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
@@ -759,6 +748,16 @@
     "genre": "充電器",
     "price": 17810
   },
+  "B0GN22TKRW": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T15:13:02+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | 【アマゾン限定】【2026グッドデザイン受賞】マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、小型軽量持ち運び、旅行・出張に便利、2年保証・最大2,500米ドルCEW",
+    "percent_off": null,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 14390
+  },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T06:13:27+09:00",
@@ -788,6 +787,16 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 2691
+  },
+  "B08PTPTMH5": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T09:15:04+09:00",
+    "last_seen": "2026-12-14",
+    "title": "【Amazon.co.jp限定】KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
+    "percent_off": 16,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 2250
   },
   "B0DMN94Q8M": {
     "first_seen": "2026-12-09",
@@ -870,11 +879,11 @@
     "genre": "スマートウォッチ",
     "price": 47329
   },
-  "B0HF4W2YVP": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T17:13:25+09:00",
+  "B0HF4M4B69": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T15:13:02+09:00",
     "last_seen": "2026-12-14",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 22mm F9 Drab Green ComfortFit Fabric (Long) | 円周152~227mmの手首にフィット。",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
     "percent_off": 27,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
@@ -1000,7 +1009,7 @@
     "percent_off": 17,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 39800
+    "price": 40200
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1021,16 +1030,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 46800
-  },
-  "B082KBYJL7": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-14",
-    "title": "OAKLEY (オークリー) Meta スマートグラス HSTN IPX4防水 最大48h駆動ブラック / クリア 51mm 0OW8002",
-    "percent_off": 28,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 55598
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1225,15 +1224,46 @@
       }
     ]
   },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
+  "B09SYV3P5B": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T12:12:58+09:00",
     "last_seen": "2026-12-14",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
+    "percent_off": 44,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990,
+    "past": [
+      {
+        "first_seen": "2026-09-09",
+        "last_seen": "2026-11-21",
+        "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 5900,
+        "percent_off": 34
+      }
+    ]
+  },
+  "B0HF4W2YVP": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T17:13:25+09:00",
+    "last_seen": "2026-12-14",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 22mm F9 Drab Green ComfortFit Fabric (Long) | 円周152~227mmの手首にフィット。",
+    "percent_off": 27,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 7200
+  },
+  "B082KBYJL7": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-14",
+    "title": "OAKLEY (オークリー) Meta スマートグラス HSTN IPX4防水 最大48h駆動ブラック / クリア 51mm 0OW8002",
     "percent_off": 28,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2150
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 55598
   },
   "B0CTC7KYZF": {
     "first_seen": "2026-09-26",
@@ -3582,16 +3612,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2790
-  },
-  "B08PTPTMH5": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T09:15:04+09:00",
-    "last_seen": "2026-12-08",
-    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
-    "percent_off": 14,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 2302
   },
   "B0FR7Q59GQ": {
     "first_seen": "2026-12-05",
