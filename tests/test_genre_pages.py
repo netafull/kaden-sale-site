@@ -366,7 +366,7 @@ class TestGenrePageSummary(GenreConfigPatch):
         hist = [{"asin": "H1", "first_seen": "2026-09-01", "last_seen": "2026-09-05",
                  "title": "旧", "price": 100, "percent_off": 30}]
         out = self.summary([], hist)
-        self.assertIn("現在セール中の商品はありません", out)
+        self.assertNotIn("現在セール中の商品はありません", out)  # 既存の .empty が出すので要約では重ねない
         self.assertIn("30%OFF(2026年9月の掲載)", out)
         self.assertNotIn("価格帯", out)
         self.assertNotIn("ブランド内訳", out)

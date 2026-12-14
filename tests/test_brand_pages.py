@@ -291,7 +291,7 @@ class TestBrandPageSummary(BrandConfigPatch):
         hist = [{"asin": "H", "first_seen": "2026-07-01", "last_seen": "2026-07-09",
                  "title": "旧", "percent_off": 65}]
         out = gs.brand_page_summary(self.brand([], hist), sales(), None)
-        self.assertIn("現在セール中の商品はありません", out)
+        self.assertNotIn("現在セール中の商品はありません", out)  # 既存の .empty が出すので要約では重ねない
         self.assertIn("<dt>過去の履歴</dt><dd>1件</dd>", out)
         self.assertNotIn("ジャンル内訳", out)
         self.assertNotIn("価格帯", out)

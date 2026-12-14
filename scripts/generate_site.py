@@ -637,8 +637,12 @@ def brand_canonical_genre_url(brand: dict, genre_data: list[dict] | None) -> str
 
 def _summary_today(data: dict) -> datetime.date:
     """要約の「今日」。ページの最終更新(fetched_at)のJST日付を使う。"""
-    fetched = datetime.datetime.fromisoformat(data["fetched_at"])
-    return fetched.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+    jst = datetime.timezone(datetime.timedelta(hours=9))
+    try:
+        fetched = datetime.datetime.fromisoformat(data["fetched_at"])
+    except (KeyError, TypeError, ValueError):
+        return datetime.datetime.now(jst).date()
+    return fetched.astimezone(jst).date()
 
 
 def _summary_breakdown(counts: list[tuple[str, int, str | None]]) -> str:
@@ -716,13 +720,11 @@ def render_page_summary(
                 when = f"({d.year}年{d.month}月の掲載)"
                 break
             rows.append(("過去の最大割引", f'{top["percent_off"]}%OFF{when}'))
-    out = ""
-    if not items:
-        out += '<p class="pdesc">現在セール中の商品はありません。</p>\n'
-    if rows:
-        body = "\n".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
-        out += f'<dl class="psum">\n{body}\n</dl>'
-    return out
+    # 現在0件のときの「ありません」は既存の現在セクション(.empty)が出すので、ここでは重ねない
+    if not rows:
+        return ""
+    body = "\n".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
+    return f'<dl class="psum">\n{body}\n</dl>'
 
 
 def genre_page_summary(genre: dict, data: dict, brand_data: list[dict]) -> str:
