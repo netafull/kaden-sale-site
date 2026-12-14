@@ -928,7 +928,7 @@ gtag('config', '{esc(ga_id)}');
 <p>{esc(CONFIG["site_description"])} ｜ 最終更新: {updated}</p>
 </header>
 {header_ad}
-{render_genre_nav(genre_data or [], base="../")}
+{render_genre_nav(genre_data or [], base="../../genres/")}
 {render_brand_nav(brand_data, current_slug=brand["slug"], base="../")}
 <main>
 <h1 class="ptitle">{esc(name)}のセール・値下げ情報</h1>
@@ -1121,7 +1121,7 @@ gtag('config', '{esc(ga_id)}');
 </header>
 {header_ad}
 {render_genre_nav(genre_data, current_slug=genre["slug"], base="../")}
-{render_brand_nav(brand_data, base="../")}
+{render_brand_nav(brand_data, base="../../brands/")}
 <main>
 <h1 class="ptitle">{esc(name)}のセール・値下げ情報</h1>
 <p class="pdesc">{esc(name)}の商品だけを集めたページです。現在セール中の商品は{len(current)}件、過去のセール履歴は{len(history)}件を掲載しています。</p>

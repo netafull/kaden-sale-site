@@ -197,7 +197,9 @@ class TestGenerateGenrePage(GenreConfigPatch):
         # ジャンルナビは自ジャンルが現在地、ブランドナビも併せて出る
         self.assertIn('href="../charger/" data-google-vignette="false" '
                       'class="cur" aria-current="page"', html_text)
-        self.assertIn('href="../anker/"', html_text)
+        # ブランドナビは /brands/ 配下を指す(../anker/ だと /genres/anker/ になり404)
+        self.assertIn('href="../../brands/anker/"', html_text)
+        self.assertNotIn('href="../anker/"', html_text)
         self.assertIn('href="../../"', html_text)
 
     def test_page_history_only_shows_empty_current(self):
@@ -219,7 +221,9 @@ class TestBrandPageIncludesGenreNav(GenreConfigPatch):
         genres = gs.collect_genre_data(data, {})
         html_text = gs.generate_brand_page(brands[0], data, brands, genres)
         self.assertIn('aria-label="ジャンル別セール"', html_text)
-        self.assertIn('href="../charger/"', html_text)
+        # ジャンルナビは /genres/ 配下を指す(../charger/ だと /brands/charger/ になり404)
+        self.assertIn('href="../../genres/charger/"', html_text)
+        self.assertNotIn('href="../charger/"', html_text)
         # 現在地ハイライトはブランドナビ側だけに付く
         self.assertEqual(html_text.count('class="cur"'), 1)
         self.assertIn('href="../anker/" data-google-vignette="false" '
