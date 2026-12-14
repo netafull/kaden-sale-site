@@ -191,6 +191,16 @@
     "genre": "Apple製品",
     "price": 138101
   },
+  "B0GRTPSDTP": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 247749
+  },
   "B0FQFJN864": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T00:13:38+09:00",
@@ -281,16 +291,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 24970
-  },
-  "B0DT4RGDSJ": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T00:15:28+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
-    "percent_off": 22,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 13990
   },
   "B0DSPXHFBM": {
     "first_seen": "2026-12-13",
@@ -433,6 +433,16 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2979
+  },
+  "B0DT4RGDSJ": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T00:15:28+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
+    "percent_off": 22,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 13990
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -737,16 +747,6 @@
     "genre": "充電器",
     "price": 17810
   },
-  "B0GN22TKRW": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T15:13:02+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | 【アマゾン限定】【2026グッドデザイン受賞】マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、小型軽量持ち運び、旅行・出張に便利、2年保証・最大2,500米ドルCEW",
-    "percent_off": null,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 14390
-  },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T06:13:27+09:00",
@@ -776,16 +776,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 2691
-  },
-  "B08PTPTMH5": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T09:15:04+09:00",
-    "last_seen": "2026-12-14",
-    "title": "【Amazon.co.jp限定】KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
-    "percent_off": 16,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 2250
   },
   "B0DMN94Q8M": {
     "first_seen": "2026-12-09",
@@ -1222,6 +1212,26 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0GN22TKRW": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T15:13:02+09:00",
+    "last_seen": "2026-12-14",
+    "title": "Belkin Qi2 25W 2in1 変形式ワイヤレス充電器 MagSafe対応 iPhone 18・Apple Watch対応 持ち運びに便利 | 【アマゾン限定】【2026グッドデザイン受賞】マグセーフ充電器 Qi2公式認証、最大25W急速充電、iPhone18〜12対応、Apple Watch高速充電器、2台同時充電、小型軽量持ち運び、旅行・出張に便利、2年保証・最大2,500米ドルCEW",
+    "percent_off": null,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 14390
+  },
+  "B08PTPTMH5": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T09:15:04+09:00",
+    "last_seen": "2026-12-14",
+    "title": "【Amazon.co.jp限定】KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB UHS-I Class10 (最大読出速度100MB/s) Nintendo Switch動作確認済 国内サポート正規品 メーカー保証5年 KLMEA128G",
+    "percent_off": 16,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 2250
   },
   "B0DZ1TGX6T": {
     "first_seen": "2026-07-24",
@@ -3972,16 +3982,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 67475
-  },
-  "B0GRTPSDTP": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 240140
   },
   "B0GRTXQRZL": {
     "first_seen": "2026-11-27",
