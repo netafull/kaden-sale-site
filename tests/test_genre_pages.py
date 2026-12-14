@@ -302,5 +302,114 @@ class TestFetchRecordsGenre(unittest.TestCase):
         self.assertEqual(r["genre"], "充電器")
 
 
+class TestGenrePageSummary(GenreConfigPatch):
+    """ジャンルページ冒頭の要約ブロック(2026-11-14 03:00 UTC = JST 12:00 が今日)。"""
+
+    def summary(self, current, history=None, brands_for_nav=True):
+        g = {"slug": "charger", "name": "充電器",
+             "current": current, "history": history or []}
+        brands = gs.collect_brand_data(
+            sales(("充電器", current)), {}
+        ) if brands_for_nav else []
+        return gs.genre_page_summary(g, sales(), brands)
+
+    def test_rows_with_current_and_history(self):
+        a = item("A1", "Anker 充電器 65W", "Anker", price=3000, pct=20)
+        b = item("A2", "Anker 充電器 100W", "アンカー", price=8000, pct=45)
+        b["points_percent"] = 5
+        b["since"] = "2026-11-10"
+        c = item("A3", "無名 充電器", "NoName", price=1000, pct=10)
+        c["points_percent"] = 8
+        c["since"] = "2026-11-06"  # 8日前: 対象外
+        d = item("A4", "ブランド無し", None, price=None, pct=None)
+        hist = [
+            {"asin": "H1", "first_seen": "2026-08-01", "last_seen": "2026-08-20",
+             "title": "旧", "price": 100, "percent_off": 60},
+            {"asin": "H2", "first_seen": "2026-09-01", "last_seen": "2026-09-05",
+             "title": "旧2", "price": 100, "percent_off": 30},
+        ]
+        out = self.summary([a, b, c, d], hist)
+        self.assertIn("<dt>現在セール中</dt><dd>4件</dd>", out)
+        self.assertIn("&yen;1,000〜&yen;8,000", out)
+        self.assertIn("45%OFF(Anker 充電器 100W)", out)
+        self.assertIn("最大8%", out)
+        self.assertIn(
+            '<a href="../../brands/anker/" data-google-vignette="false">Anker</a> 2件、その他 2件',
+            out,
+        )
+        self.assertIn("<dt>直近7日の新着</dt><dd>1件</dd>", out)
+        self.assertIn("<dt>過去の履歴</dt><dd>2件</dd>", out)
+        self.assertIn("60%OFF(2026年8月の掲載)", out)
+        self.assertNotIn("最安", out)
+
+    def test_optional_rows_hidden(self):
+        out = self.summary([item("A1", "x", "NoName", price=None, pct=None)])
+        self.assertNotIn("価格帯", out)
+        self.assertNotIn("最大割引", out)
+        self.assertNotIn("ポイント還元", out)
+        self.assertNotIn("直近7日", out)
+        self.assertNotIn("過去の", out)
+        self.assertIn("その他 1件", out)
+
+    def test_single_price_and_no_link_without_brand_page(self):
+        out = self.summary([item("A1", "Anker x", "Anker", price=2500)],
+                           brands_for_nav=False)
+        self.assertIn("<dd>&yen;2,500</dd>", out)
+        self.assertNotIn("brands/anker", out)
+        self.assertIn("Anker 1件", out)
+
+    def test_since_missing_not_counted(self):
+        a = item("A1", "x", "Anker")
+        self.assertNotIn("直近7日", self.summary([a]))
+
+    def test_zero_current_shows_history_only(self):
+        hist = [{"asin": "H1", "first_seen": "2026-09-01", "last_seen": "2026-09-05",
+                 "title": "旧", "price": 100, "percent_off": 30}]
+        out = self.summary([], hist)
+        self.assertIn("現在セール中の商品はありません", out)
+        self.assertIn("30%OFF(2026年9月の掲載)", out)
+        self.assertNotIn("価格帯", out)
+        self.assertNotIn("ブランド内訳", out)
+
+    def test_page_embeds_summary_after_pdesc(self):
+        a = item("A1", "Anker 充電器", "Anker")
+        g = {"slug": "charger", "name": "充電器", "current": [a], "history": []}
+        brands = gs.collect_brand_data(sales(("充電器", [a])), {})
+        page = gs.generate_genre_page(g, sales(), brands, [g])
+        self.assertLess(page.index('class="pdesc"'), page.index('class="psum"'))
+        self.assertLess(page.index('class="psum"'), page.index("現在セール中の商品 (1件)"))
+
+
+class TestMonitorExcludeInHistory(GenreConfigPatch):
+    def test_history_excluded_by_genre_exclude_any(self):
+        cfg = {"genres": [{"name": "充電器", "exclude_any": ["Charger", "ケーブル"]}]}
+        state = {
+            "H1": {"first_seen": "2026-10-01", "last_seen": "2026-10-02",
+                   "title": "Anker Nano charger ディスプレイ付き", "genre": "充電器",
+                   "archived": True, "percent_off": 30},
+            "H2": {"first_seen": "2026-10-01", "last_seen": "2026-10-02",
+                   "title": "Anker 充電器 65W", "genre": "充電器",
+                   "archived": True, "percent_off": 30},
+        }
+        with mock.patch.dict(gs.CONFIG, cfg, clear=False):
+            genres = gs.collect_genre_data(sales(), state)
+        self.assertEqual([r["asin"] for r in genres[0]["history"]], ["H2"])
+
+    def test_real_config_excludes_charger_from_monitor(self):
+        import json
+        real = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+        mon = [g for g in real["genres"] if g["name"] == "モニター・ディスプレイ"][0]
+        self.assertIn("充電器", mon["exclude_any"])
+        self.assertIn("Charger", mon["exclude_any"])
+        title = "Anker Nano Charger 充電状況が見えるディスプレイ搭載"
+        self.assertTrue(fd.is_excluded(title, mon["exclude_any"]))
+        state = {"H1": {"first_seen": "2026-10-01", "last_seen": "2026-10-02",
+                        "title": title, "genre": "モニター・ディスプレイ",
+                        "archived": True}}
+        defs = [{"slug": "monitor", "name": "モニター・ディスプレイ"}]
+        with mock.patch.dict(gs.CONFIG, {"genres": real["genres"], "genre_pages": defs}):
+            self.assertEqual(gs.collect_genre_data(sales(), state), [])
+
+
 if __name__ == "__main__":
     unittest.main()

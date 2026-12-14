@@ -148,6 +148,12 @@ footer { max-width: 960px; margin: 0 auto; padding: 16px;
 .ptitle { font-size: 20px; margin: 10px 0 4px; padding-left: 10px;
   border-left: 4px solid var(--accent); }
 .pdesc { color: var(--muted); font-size: 13px; margin-bottom: 8px; }
+.psum { margin: 8px 0 0; font-size: 13px; }
+.psum div { display: flex; gap: 8px; padding: 3px 0;
+  border-bottom: 1px solid var(--line); }
+.psum dt { color: var(--muted); min-width: 9em; flex: none; }
+.psum dd { margin: 0; }
+.psum a { color: var(--accent); }
 .bsec { margin-top: 28px; }
 .hist { list-style: none; margin-top: 12px; }
 .hrow { background: var(--card); border: 1px solid var(--line);
@@ -495,6 +501,11 @@ def collect_genre_data(data: dict, state: dict) -> list[dict]:
         return (b.get("percent_off") or 0) + (b.get("points_percent") or 0)
 
     defs_by_name = {d["name"]: d for d in defs}
+    genre_excludes = {
+        g.get("name"): g.get("exclude_any") or []
+        for g in CONFIG.get("genres") or []
+        if isinstance(g, dict)
+    }
     seen_asins: set[str] = set()
     for g in data.get("genres") or []:
         d = defs_by_name.get(g.get("name"))
@@ -528,6 +539,13 @@ def collect_genre_data(data: dict, state: dict) -> list[dict]:
             d = defs_by_name.get(r.get("genre"))
             if d is None or not r.get("title"):
                 continue
+            # 現行の exclude_any に当たる履歴は出さない(過去に除外前の定義で
+            # 記録された商品が残るため。判定は fetch_deals.is_excluded と同じ)
+            excl = genre_excludes.get(d["name"])
+            if excl:
+                lowered = r["title"].lower()
+                if any(kw.lower() in lowered for kw in excl if kw):
+                    continue
             bucket(d)["history"].append({"asin": asin, **r})
     for b in by_slug.values():
         b["history"].sort(
@@ -617,6 +635,141 @@ def brand_canonical_genre_url(brand: dict, genre_data: list[dict] | None) -> str
     return None
 
 
+def _summary_today(data: dict) -> datetime.date:
+    """要約の「今日」。ページの最終更新(fetched_at)のJST日付を使う。"""
+    fetched = datetime.datetime.fromisoformat(data["fetched_at"])
+    return fetched.astimezone(datetime.timezone(datetime.timedelta(hours=9))).date()
+
+
+def _summary_breakdown(counts: list[tuple[str, int, str | None]]) -> str:
+    """(表示名, 件数, リンク先 or None) を件数の多い順に並べたHTML。"""
+    parts = []
+    for label, n, href in counts:
+        label_html = (
+            f'<a href="{esc(href)}" data-google-vignette="false">{esc(label)}</a>'
+            if href
+            else esc(label)
+        )
+        parts.append(f"{label_html} {n}件")
+    return "、".join(parts)
+
+
+def render_page_summary(
+    items: list[dict],
+    history: list[dict],
+    today: datetime.date,
+    breakdown_label: str,
+    breakdown: list[tuple[str, int, str | None]],
+) -> str:
+    """ジャンル・ブランドページ冒頭の要約ブロック。
+
+    現在の商品(items)と履歴(history)から生成時に計算するだけで、
+    API呼び出しは増やさない。履歴の価格・割引率は「そのラウンドで最後に
+    観測した値」なので、最安値の意味では書かない。
+    """
+    rows: list[tuple[str, str]] = []
+    if items:
+        rows.append(("現在セール中", f"{len(items)}件"))
+        prices = [i["price"] for i in items if i.get("price")]
+        if prices:
+            lo, hi = int(min(prices)), int(max(prices))
+            rng = f"&yen;{lo:,}" if lo == hi else f"&yen;{lo:,}〜&yen;{hi:,}"
+            rows.append(("価格帯", rng))
+        with_off = [i for i in items if i.get("percent_off")]
+        if with_off:
+            top = max(with_off, key=lambda i: i["percent_off"])
+            rows.append(
+                (
+                    "最大割引",
+                    f'{top["percent_off"]}%OFF({esc(shorten_title(top.get("title") or ""))})',
+                )
+            )
+        pts = [i["points_percent"] for i in items if i.get("points_percent")]
+        if pts:
+            rows.append(("ポイント還元", f"最大{max(pts)}%"))
+        if breakdown:
+            rows.append((breakdown_label, _summary_breakdown(breakdown)))
+        recent = 0
+        for i in items:
+            since = i.get("since")
+            if not (isinstance(since, str) and since):
+                continue
+            try:
+                d = datetime.date.fromisoformat(since[:10])
+            except ValueError:
+                continue
+            if 0 <= (today - d).days <= 7:
+                recent += 1
+        if recent:
+            rows.append(("直近7日の新着", f"{recent}件"))
+    if history:
+        rows.append(("過去の履歴", f"{len(history)}件"))
+        with_off = [r for r in history if r.get("percent_off")]
+        if with_off:
+            top = max(with_off, key=lambda r: r["percent_off"])
+            when = ""
+            for key in ("last_seen", "first_seen"):
+                try:
+                    d = datetime.date.fromisoformat((top.get(key) or "")[:10])
+                except ValueError:
+                    continue
+                when = f"({d.year}年{d.month}月の掲載)"
+                break
+            rows.append(("過去の最大割引", f'{top["percent_off"]}%OFF{when}'))
+    out = ""
+    if not items:
+        out += '<p class="pdesc">現在セール中の商品はありません。</p>\n'
+    if rows:
+        body = "\n".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in rows)
+        out += f'<dl class="psum">\n{body}\n</dl>'
+    return out
+
+
+def genre_page_summary(genre: dict, data: dict, brand_data: list[dict]) -> str:
+    defs = brand_page_defs()
+    pages = {b["slug"] for b in brand_data}
+    counts: dict[str, int] = {}
+    others = 0
+    for item in genre["current"]:
+        d = match_brand_page(defs, item.get("brand"))
+        if d is None:
+            others += 1
+        else:
+            counts[d["slug"]] = counts.get(d["slug"], 0) + 1
+    names = {d["slug"]: d["name"] for d in defs}
+    order = {d["slug"]: n for n, d in enumerate(defs)}
+    rows = [
+        (names[sl], n, f"../../brands/{sl}/" if sl in pages else None)
+        for sl, n in sorted(counts.items(), key=lambda kv: (-kv[1], order[kv[0]]))
+    ]
+    if others:
+        rows.append(("その他", others, None))
+    return render_page_summary(
+        genre["current"], genre["history"], _summary_today(data), "ブランド内訳", rows
+    )
+
+
+def brand_page_summary(
+    brand: dict, data: dict, genre_data: list[dict] | None
+) -> str:
+    slugs = {d["name"]: d["slug"] for d in genre_page_defs()}
+    pages = {g["slug"] for g in genre_data or []}
+    counts: dict[str, int] = {}
+    for gname, _item in brand["current"]:
+        counts[gname] = counts.get(gname, 0) + 1
+    rows = []
+    for gname, n in sorted(counts.items(), key=lambda kv: -kv[1]):
+        sl = slugs.get(gname)
+        rows.append((gname, n, f"../../genres/{sl}/" if sl in pages else None))
+    return render_page_summary(
+        [item for _g, item in brand["current"]],
+        brand["history"],
+        _summary_today(data),
+        "ジャンル内訳",
+        rows,
+    )
+
+
 def generate_brand_page(
     brand: dict,
     data: dict,
@@ -678,6 +831,7 @@ gtag('config', '{esc(ga_id)}');
             f'<div class="sites"><span class="lbl">関連サイト</span>\n{links}\n</div>'
         )
 
+    brand_summary = brand_page_summary(brand, data, genre_data)
     current = brand["current"]
     if current:
         cards = intersperse_ads(
@@ -777,6 +931,7 @@ gtag('config', '{esc(ga_id)}');
 <main>
 <h1 class="ptitle">{esc(name)}のセール・値下げ情報</h1>
 <p class="pdesc">{esc(name)}の商品だけを集めたページです。現在セール中の商品は{len(current)}件、過去のセール履歴は{len(history)}件を掲載しています。</p>
+{brand_summary}
 {current_section}
 {history_section}
 </main>
@@ -870,6 +1025,7 @@ gtag('config', '{esc(ga_id)}');
             f'<div class="sites"><span class="lbl">関連サイト</span>\n{links}\n</div>'
         )
 
+    genre_summary = genre_page_summary(genre, data, brand_data)
     current = genre["current"]
     if current:
         cards = intersperse_ads([render_book(item) for item in current])
@@ -967,6 +1123,7 @@ gtag('config', '{esc(ga_id)}');
 <main>
 <h1 class="ptitle">{esc(name)}のセール・値下げ情報</h1>
 <p class="pdesc">{esc(name)}の商品だけを集めたページです。現在セール中の商品は{len(current)}件、過去のセール履歴は{len(history)}件を掲載しています。</p>
+{genre_summary}
 {current_section}
 {history_section}
 </main>

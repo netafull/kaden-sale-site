@@ -249,5 +249,64 @@ class TestLoadStateForDisplay(unittest.TestCase):
                                  {"A1": {"first_seen": "2026-01-01"}})
 
 
+class TestBrandPageSummary(BrandConfigPatch):
+    GENRES = [{"slug": "charger", "name": "充電器"},
+              {"slug": "mobile-battery", "name": "モバイルバッテリー"}]
+
+    def setUp(self):
+        super().setUp()
+        p = mock.patch.dict(gs.CONFIG, {"genre_pages": self.GENRES}, clear=False)
+        self.addCleanup(p.stop)
+        p.start()
+
+    def brand(self, current, history=None):
+        return {"slug": "anker", "name": "Anker",
+                "current": current, "history": history or []}
+
+    def test_rows(self):
+        a = item("A1", "Anker 充電器", "Anker", price=3000, pct=20)
+        b = item("A2", "Anker バッテリー 大容量", "Anker", price=9000, pct=50)
+        b["points_percent"] = 3
+        b["since"] = "2026-11-14"
+        c = item("A3", "Anker 謎", "Anker", price=4000, pct=10)
+        cur = [("充電器", a), ("モバイルバッテリー", b), ("充電器", c)]
+        gd = [{"slug": "charger", "name": "充電器", "current": [], "history": []}]
+        hist = [{"asin": "H", "first_seen": "2026-07-01", "last_seen": None,
+                 "title": "旧", "percent_off": 65}]
+        out = gs.brand_page_summary(self.brand(cur, hist), sales(), gd)
+        self.assertIn("<dt>現在セール中</dt><dd>3件</dd>", out)
+        self.assertIn("&yen;3,000〜&yen;9,000", out)
+        self.assertIn("50%OFF(Anker バッテリー 大容量)", out)
+        self.assertIn("最大3%", out)
+        # 件数の多い順。ページのあるジャンルだけリンク
+        self.assertIn(
+            '<a href="../../genres/charger/" data-google-vignette="false">充電器</a> 2件、モバイルバッテリー 1件',
+            out,
+        )
+        self.assertNotIn("genres/mobile-battery", out)
+        self.assertIn("<dt>直近7日の新着</dt><dd>1件</dd>", out)
+        self.assertIn("65%OFF(2026年7月の掲載)", out)
+
+    def test_zero_current(self):
+        hist = [{"asin": "H", "first_seen": "2026-07-01", "last_seen": "2026-07-09",
+                 "title": "旧", "percent_off": 65}]
+        out = gs.brand_page_summary(self.brand([], hist), sales(), None)
+        self.assertIn("現在セール中の商品はありません", out)
+        self.assertIn("<dt>過去の履歴</dt><dd>1件</dd>", out)
+        self.assertNotIn("ジャンル内訳", out)
+        self.assertNotIn("価格帯", out)
+
+    def test_no_genre_links_without_genre_data(self):
+        cur = [("充電器", item("A1", "Anker x", "Anker"))]
+        out = gs.brand_page_summary(self.brand(cur), sales(), None)
+        self.assertIn("充電器 1件", out)
+        self.assertNotIn("genres/", out)
+
+    def test_page_embeds_summary(self):
+        cur = [("充電器", item("A1", "Anker x", "Anker"))]
+        page = gs.generate_brand_page(self.brand(cur), sales(), [], None)
+        self.assertLess(page.index('class="pdesc"'), page.index('class="psum"'))
+
+
 if __name__ == "__main__":
     unittest.main()
