@@ -123,21 +123,21 @@
       }
     ]
   },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-15",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0HJB96X85": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T22:13:50+09:00",
     "last_seen": "2026-12-15",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-15",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -539,6 +539,27 @@
     "genre": "モバイルバッテリー",
     "price": 13990
   },
+  "B0D4F34SB4": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T17:13:13+09:00",
+    "last_seen": "2026-12-15",
+    "title": "UGREEN 145W 4-in-1モバイルバッテリー 20000mAh 15Wマグネット式ワイヤレス充電対応 3ポート | Qi2/Magsafe対応 TFTディスプレイ 大容量 縦置き 急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 17シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB771",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 21980,
+    "past": [
+      {
+        "first_seen": "2026-07-24",
+        "last_seen": "2026-11-01",
+        "title": "UGREEN 145W 4-in-1モバイルバッテリー 20000mAh 15Wワイヤレス充電対応 3ポート iPhone 18 Pro/Duo対応 | Qi2/Magsafe対応 TFTディスプレイ 大容量 縦置き 急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 17シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB771",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 40
+      }
+    ]
+  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -890,7 +911,7 @@
     "percent_off": 30,
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
-    "price": 76300,
+    "price": 76000,
     "past": [
       {
         "first_seen": "2026-08-29",
@@ -1085,16 +1106,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 24800
-  },
-  "B0FKH3WQ41": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-15",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 17,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 40100
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1368,6 +1379,16 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-15",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 17,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 40100
   },
   "B0BWF162WJ": {
     "first_seen": "2026-09-21",
@@ -5007,27 +5028,6 @@
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
     "price": 2276
-  },
-  "B0D4F34SB4": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T17:13:13+09:00",
-    "last_seen": "2026-12-07",
-    "title": "UGREEN 145W 4-in-1モバイルバッテリー 20000mAh 15Wマグネット式ワイヤレス充電対応 3ポート | Qi2/Magsafe対応 TFTディスプレイ 大容量 縦置き 急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 17シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB771",
-    "percent_off": 43,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 12190,
-    "past": [
-      {
-        "first_seen": "2026-07-24",
-        "last_seen": "2026-11-01",
-        "title": "UGREEN 145W 4-in-1モバイルバッテリー 20000mAh 15Wワイヤレス充電対応 3ポート iPhone 18 Pro/Duo対応 | Qi2/Magsafe対応 TFTディスプレイ 大容量 縦置き 急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 17シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB771",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 40
-      }
-    ]
   },
   "B0CTLQRSFX": {
     "first_seen": "2026-11-27",
