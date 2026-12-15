@@ -60,21 +60,21 @@
     "genre": "Apple製品",
     "price": 248988
   },
-  "B0HJB96X85": {
-    "first_seen": "2026-11-26",
-    "first_seen_at": "2026-11-26T22:13:50+09:00",
-    "last_seen": "2026-12-15",
-    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0HJBCTPN2": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T15:14:56+09:00",
     "last_seen": "2026-12-15",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B0HJB96X85": {
+    "first_seen": "2026-11-26",
+    "first_seen_at": "2026-11-26T22:13:50+09:00",
+    "last_seen": "2026-12-15",
+    "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - S/M。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -239,7 +239,7 @@
     "percent_off": 55,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 12690
+    "price": 12560
   },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
@@ -334,16 +334,6 @@
       }
     ]
   },
-  "B0DB17C63X": {
-    "first_seen": "2026-09-26",
-    "first_seen_at": "2026-09-26T00:14:56+09:00",
-    "last_seen": "2026-12-15",
-    "title": "Anker MagGo Power Bank (10000mAh, Slim) ブラック Qi2認証 薄型 | モバイルバッテリー 10000mAh Qi2認証 ワイヤレス充電 最大出力15W マグセーフ対応 マグネット式ワイヤレス充電対応 コンパクト 薄型 小型 magsafe iPhone 18 / 17 / 16 / 15 シリーズ対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 9990
-  },
   "B0CCJFY2V4": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T00:15:51+09:00",
@@ -395,6 +385,16 @@
     "genre": "モバイルバッテリー",
     "price": 8990
   },
+  "B0DB17C63X": {
+    "first_seen": "2026-09-26",
+    "first_seen_at": "2026-09-26T00:14:56+09:00",
+    "last_seen": "2026-12-15",
+    "title": "Anker MagGo Power Bank (10000mAh, Slim) ブラック Qi2認証 薄型 | モバイルバッテリー 10000mAh Qi2認証 ワイヤレス充電 最大出力15W マグセーフ対応 マグネット式ワイヤレス充電対応 コンパクト 薄型 小型 magsafe iPhone 18 / 17 / 16 / 15 シリーズ対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 9990
+  },
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
     "first_seen_at": "2026-08-29T03:42:48+09:00",
@@ -414,6 +414,16 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2150
+  },
+  "B0GMX4WKYG": {
+    "first_seen": "2026-11-23",
+    "first_seen_at": "2026-11-23T16:13:07+09:00",
+    "last_seen": "2026-12-15",
+    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
+    "percent_off": 10,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 5680
   },
   "B0DT4RGDSJ": {
     "first_seen": "2026-11-21",
@@ -1244,16 +1254,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0GMX4WKYG": {
-    "first_seen": "2026-11-23",
-    "first_seen_at": "2026-11-23T16:13:07+09:00",
-    "last_seen": "2026-12-15",
-    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
-    "percent_off": 10,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 5680
   },
   "B0CT2JNCT5": {
     "first_seen": "2026-10-21",
