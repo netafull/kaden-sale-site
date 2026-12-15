@@ -485,6 +485,27 @@
     "genre": "充電器",
     "price": 5380
   },
+  "B09SYV3P5B": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T12:12:58+09:00",
+    "last_seen": "2026-12-15",
+    "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
+    "percent_off": 44,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990,
+    "past": [
+      {
+        "first_seen": "2026-09-09",
+        "last_seen": "2026-11-21",
+        "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 5900,
+        "percent_off": 34
+      }
+    ]
+  },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
     "first_seen_at": "2026-08-09T19:54:50+09:00",
@@ -1913,27 +1934,6 @@
         "genre": null,
         "price": null,
         "percent_off": 22
-      }
-    ]
-  },
-  "B09SYV3P5B": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T12:12:58+09:00",
-    "last_seen": "2026-12-14",
-    "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
-    "percent_off": 44,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990,
-    "past": [
-      {
-        "first_seen": "2026-09-09",
-        "last_seen": "2026-11-21",
-        "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 5900,
-        "percent_off": 34
       }
     ]
   },
