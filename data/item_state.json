@@ -539,16 +539,6 @@
       }
     ]
   },
-  "B0FF42H4QX": {
-    "first_seen": "2026-12-16",
-    "first_seen_at": "2026-12-16T14:13:12+09:00",
-    "last_seen": "2026-12-16",
-    "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4990
-  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -871,6 +861,16 @@
     "genre": "SSD・メモリーカード",
     "price": 5333
   },
+  "B08PTP6CJC": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T19:13:19+09:00",
+    "last_seen": "2026-12-16",
+    "title": "【Amazon.co.jp限定】KIOXIA(キオクシア)【日本製】SDカード 256GB SDXC UHS-I Class10 読出速度100MB/s 国内正規品 メーカー保証5年 KLNEA256G",
+    "percent_off": 15,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 5902
+  },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -988,10 +988,10 @@
     "first_seen_at": "2026-09-03T12:14:47+09:00",
     "last_seen": "2026-12-16",
     "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 15,
+    "percent_off": 22,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 23135
+    "price": 21200
   },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
@@ -1024,6 +1024,16 @@
     "genre": "スマートウォッチ",
     "price": 42485
   },
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-16",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 20,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 38570
+  },
   "B0F9LB5PQF": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T00:13:37+09:00",
@@ -1043,16 +1053,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 24800
-  },
-  "B0FKH3WQ41": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-16",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 17,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 40100
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1316,6 +1316,16 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0FF42H4QX": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T14:13:12+09:00",
+    "last_seen": "2026-12-16",
+    "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4990
   },
   "B0DT4RGDSJ": {
     "first_seen": "2026-11-21",
