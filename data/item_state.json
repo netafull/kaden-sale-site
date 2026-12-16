@@ -539,6 +539,16 @@
       }
     ]
   },
+  "B0FF42H4QX": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T14:13:12+09:00",
+    "last_seen": "2026-12-16",
+    "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4990
+  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -1276,16 +1286,6 @@
     "genre": "キーボード・マウス",
     "price": 31680
   },
-  "B0H33PTLSH": {
-    "first_seen": "2026-11-14",
-    "first_seen_at": "2026-11-14T21:14:56+09:00",
-    "last_seen": "2026-12-16",
-    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JGNNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ミント",
-    "percent_off": 27,
-    "brand": "NINJA",
-    "genre": "エアフライヤー",
-    "price": 18000
-  },
   "B0D16ZYVPN": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T20:13:29+09:00",
@@ -1317,15 +1317,15 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
-  "B0FF42H4QX": {
-    "first_seen": "2026-12-16",
-    "first_seen_at": "2026-12-16T14:13:12+09:00",
+  "B0H33PTLSH": {
+    "first_seen": "2026-11-14",
+    "first_seen_at": "2026-11-14T21:14:56+09:00",
     "last_seen": "2026-12-16",
-    "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4990
+    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JGNNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ミント",
+    "percent_off": 27,
+    "brand": "NINJA",
+    "genre": "エアフライヤー",
+    "price": 18000
   },
   "B0DT4RGDSJ": {
     "first_seen": "2026-11-21",
