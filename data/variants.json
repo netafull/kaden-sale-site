@@ -2774,10 +2774,13 @@
    "variation_count": 6
   },
   "B0GQZ31H8T": {
-   "aliases": {},
+   "aliases": {
+    "B0GQWQ2DQ8": "2026-12-17",
+    "B0GRTSY8SH": "2026-12-17"
+   },
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-17T03:07:21+09:00",
+   "last_sweep_at": "2026-12-17T04:07:15+09:00",
    "members": {
     "B0GQW2939K": {
      "last_seen": "2026-12-09",
