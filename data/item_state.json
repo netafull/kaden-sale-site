@@ -255,6 +255,16 @@
     "genre": "Apple製品",
     "price": 51919
   },
+  "B0FQGJ2YKK": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T10:14:15+09:00",
+    "last_seen": "2026-12-16",
+    "title": "Apple iPhone 17 512GB (SIMフリー)：ProMotionを採用した6.3インチディスプレイ、A19チップ、グループセルフィーを一段とスマートに撮れるセンターフレームフロントカメラ、向上した耐擦傷性能、一日中使えるバッテリー；ラベンダー",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 186929
+  },
   "B0GR1NTKL9": {
     "first_seen": "2026-11-24",
     "first_seen_at": "2026-11-24T10:13:28+09:00",
@@ -578,16 +588,6 @@
     "genre": "充電器",
     "price": 4680
   },
-  "B0CZKS697C": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-16",
-    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
-    "percent_off": 8,
-    "brand": "CIO MATE",
-    "genre": "充電器",
-    "price": 1825
-  },
   "B0GGYV99SR": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T08:14:41+09:00",
@@ -637,27 +637,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 13455
-  },
-  "B0F99GKMZH": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T21:13:01+09:00",
-    "last_seen": "2026-12-16",
-    "title": "Anker Nano Charger (70W, 3 Ports) ブルー - 最大70W出力の充電器 / USB-C×2 USB-A×1 | 70W USB-C急速充電器 小型で3台同時充電。USB-C2ポートとUSB-A1ポート搭載。GaN採用で持ち運びにも便利。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 33,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-11",
-        "title": "Anker Nano Charger (70W, 3 Ports) ブルー | 70W USB-C急速充電器 小型で3台同時充電。USB-C2ポートとUSB-A1ポート搭載。GaN採用で持ち運びにも便利。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": null
-      }
-    ]
   },
   "B091BGMKYS": {
     "first_seen": "2026-07-27",
@@ -968,10 +947,10 @@
     "first_seen_at": "2026-09-03T12:14:47+09:00",
     "last_seen": "2026-12-16",
     "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 22,
+    "percent_off": 15,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 21200
+    "price": 23135
   },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
@@ -1023,16 +1002,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 24800
-  },
-  "B0FKH3WQ41": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-16",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 17,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 40100
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1266,6 +1235,16 @@
     "genre": "キーボード・マウス",
     "price": 31680
   },
+  "B0H33PTLSH": {
+    "first_seen": "2026-11-14",
+    "first_seen_at": "2026-11-14T21:14:56+09:00",
+    "last_seen": "2026-12-16",
+    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JGNNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ミント",
+    "percent_off": 27,
+    "brand": "NINJA",
+    "genre": "エアフライヤー",
+    "price": 18000
+  },
   "B0D16ZYVPN": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T20:13:29+09:00",
@@ -1296,6 +1275,47 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0CZKS697C": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-16",
+    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
+    "percent_off": 8,
+    "brand": "CIO MATE",
+    "genre": "充電器",
+    "price": 1825
+  },
+  "B0F99GKMZH": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T21:13:01+09:00",
+    "last_seen": "2026-12-16",
+    "title": "Anker Nano Charger (70W, 3 Ports) ブルー - 最大70W出力の充電器 / USB-C×2 USB-A×1 | 70W USB-C急速充電器 小型で3台同時充電。USB-C2ポートとUSB-A1ポート搭載。GaN採用で持ち運びにも便利。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 33,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-11",
+        "title": "Anker Nano Charger (70W, 3 Ports) ブルー | 70W USB-C急速充電器 小型で3台同時充電。USB-C2ポートとUSB-A1ポート搭載。GaN採用で持ち運びにも便利。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": null
+      }
+    ]
+  },
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-16",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 17,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 40100
   },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
@@ -1336,16 +1356,6 @@
         "percent_off": 20
       }
     ]
-  },
-  "B0H33PTLSH": {
-    "first_seen": "2026-11-14",
-    "first_seen_at": "2026-11-14T21:14:56+09:00",
-    "last_seen": "2026-12-16",
-    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JGNNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ミント",
-    "percent_off": 27,
-    "brand": "NINJA",
-    "genre": "エアフライヤー",
-    "price": 18000
   },
   "B0FK4JD7BZ": {
     "first_seen": "2026-11-28",
