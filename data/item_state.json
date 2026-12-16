@@ -533,10 +533,10 @@
     "first_seen_at": "2026-12-16T14:13:12+09:00",
     "last_seen": "2026-12-16",
     "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
+    "percent_off": 18,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 4990
+    "price": 4100
   },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
@@ -749,16 +749,6 @@
     "genre": "充電器",
     "price": 1690
   },
-  "B0C8JY6S4V": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T19:13:10+09:00",
-    "last_seen": "2026-12-16",
-    "title": "Anker Charger (20W, 2-Port) ブラック | 【PSE技術基準適合/USB PD対応/20W急速充電器/コンパクトサイズ】 Android スマートフォン iPad その他 各種機器対応",
-    "percent_off": 22,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1090
-  },
   "B07WGPPZQK": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T21:13:13+09:00",
@@ -785,10 +775,10 @@
     "first_seen_at": "2026-10-17T21:15:05+09:00",
     "last_seen": "2026-12-16",
     "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
-    "percent_off": null,
+    "percent_off": 19,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 14990
+    "price": 12200
   },
   "B0FWJ65HX2": {
     "first_seen": "2026-11-11",
@@ -932,11 +922,11 @@
     "genre": "スマートウォッチ",
     "price": 47329
   },
-  "B0HF4M4B69": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T15:13:02+09:00",
+  "B0HF4W2YVP": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T17:13:25+09:00",
     "last_seen": "2026-12-16",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 22mm F9 Drab Green ComfortFit Fabric (Long) | 円周152~227mmの手首にフィット。",
     "percent_off": 27,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
@@ -1021,7 +1011,7 @@
     "percent_off": 17,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 39800
+    "price": 40100
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1285,6 +1275,26 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0C8JY6S4V": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T19:13:10+09:00",
+    "last_seen": "2026-12-16",
+    "title": "Anker Charger (20W, 2-Port) ブラック | 【PSE技術基準適合/USB PD対応/20W急速充電器/コンパクトサイズ】 Android スマートフォン iPad その他 各種機器対応",
+    "percent_off": 22,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1090
+  },
+  "B0HF4M4B69": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T15:13:02+09:00",
+    "last_seen": "2026-12-16",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
+    "percent_off": 27,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 7200
   },
   "B0FLYF8DDH": {
     "first_seen": "2026-12-01",
@@ -2499,16 +2509,6 @@
         "percent_off": 22
       }
     ]
-  },
-  "B0HF4W2YVP": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T17:13:25+09:00",
-    "last_seen": "2026-12-14",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 22mm F9 Drab Green ComfortFit Fabric (Long) | 円周152~227mmの手首にフィット。",
-    "percent_off": 27,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 7200
   },
   "B0F7GGN94D": {
     "first_seen": "2026-11-29",
