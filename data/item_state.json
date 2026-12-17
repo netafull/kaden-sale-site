@@ -957,10 +957,10 @@
     "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-18",
     "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 30,
+    "percent_off": 31,
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
-    "price": 76000,
+    "price": 74725,
     "past": [
       {
         "first_seen": "2026-08-29",
@@ -1204,6 +1204,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8665
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": 20,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 12060
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -4709,16 +4719,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 81675
-  },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-08",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": null,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 12060
   },
   "B0DL72ZHHF": {
     "first_seen": "2026-12-04",
