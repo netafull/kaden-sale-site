@@ -1,4 +1,34 @@
 {
+  "B0FWDFGWTT": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T10:14:14+09:00",
+    "last_seen": "2026-12-17",
+    "title": "Apple 11インチiPad Air (M4) 用Magic Keyboard - 中国語(注音) - ブラック",
+    "percent_off": 22,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 39978,
+    "past": [
+      {
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-11-04",
+        "title": "Apple 11インチiPad Air (M4) 用Magic Keyboard - 中国語(注音) - ブラック",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 23
+      },
+      {
+        "first_seen": "2026-11-24",
+        "last_seen": "2026-11-27",
+        "title": "Apple 11インチiPad Air (M4) 用Magic Keyboard - 中国語(注音) - ブラック",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 35200,
+        "percent_off": 32
+      }
+    ]
+  },
   "B0FQFQDN6K": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T00:16:25+09:00",
@@ -181,6 +211,27 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 123300
+  },
+  "B0DL6PS74M": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T09:13:39+09:00",
+    "last_seen": "2026-12-17",
+    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 299473,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-16",
+        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 243654,
+        "percent_off": 25
+      }
+    ]
   },
   "B0GRTST8MJ": {
     "first_seen": "2026-11-24",
@@ -506,16 +557,6 @@
     "genre": "充電器",
     "price": 1400
   },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
-  },
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
     "first_seen_at": "2026-08-05T21:15:31+09:00",
@@ -778,6 +819,16 @@
     "genre": "充電器",
     "price": 2490
   },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-17",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
   "B0FK4LRZQH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -1020,6 +1071,16 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 42485
+  },
+  "B0FKH3WQ41": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-17",
+    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
+    "percent_off": 20,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 38570
   },
   "B0F9LB5PQF": {
     "first_seen": "2026-12-07",
@@ -1314,6 +1375,16 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2026-12-17",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
   },
   "B0FQJ1LWCQ": {
     "first_seen": "2026-11-29",
@@ -1611,16 +1682,6 @@
         "percent_off": null
       }
     ]
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-16",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0GGZ5698C": {
     "first_seen": "2026-11-27",
@@ -1991,16 +2052,6 @@
         "percent_off": 20
       }
     ]
-  },
-  "B0FKH3WQ41": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-16",
-    "title": "HUAWEI WATCH GT 6 Pro 46mm スマートウォッチ 大画面 GPS搭載 21日間バッテリー 心電図 ゴルフ GPS 通知 ブラック | iPhone対応 android対応 1.47インチ画面 3000nits高輝度 サイクリング/登山/進化したゴルフナビ スポーツモード100種類以上 ランニング 防水 健康管理 情緒測定",
-    "percent_off": 20,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 38570
   },
   "B09R1TYM93": {
     "first_seen": "2026-12-11",
@@ -4133,27 +4184,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 23250
-  },
-  "B0DL6PS74M": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-10",
-    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 299473,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-16",
-        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 243654,
-        "percent_off": 25
-      }
-    ]
   },
   "B09JK9F927": {
     "first_seen": "2026-11-07",
@@ -10645,28 +10675,6 @@
         "genre": null,
         "price": null,
         "percent_off": 29
-      }
-    ],
-    "archived": true
-  },
-  "B0FWDFGWTT": {
-    "first_seen": "2026-11-24",
-    "first_seen_at": "2026-11-24T13:13:28+09:00",
-    "last_seen": "2026-11-27",
-    "title": "Apple 11インチiPad Air (M4) 用Magic Keyboard - 中国語(注音) - ブラック",
-    "percent_off": 32,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35200,
-    "past": [
-      {
-        "first_seen": "2026-10-26",
-        "last_seen": "2026-11-04",
-        "title": "Apple 11インチiPad Air (M4) 用Magic Keyboard - 中国語(注音) - ブラック",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 23
       }
     ],
     "archived": true
