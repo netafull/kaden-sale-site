@@ -384,6 +384,16 @@
     "genre": "ワイヤレスイヤホン",
     "price": 17990
   },
+  "B0CKFHB9P3": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
+    "last_seen": "2026-12-18",
+    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修 / ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱 / LE Audio対応 / アクティブノイズキャンセリング / 立体音響 / 最大約24時間バッテリー / 急速充電 / マイク付き",
+    "percent_off": 15,
+    "brand": "Sony",
+    "genre": "ワイヤレスイヤホン",
+    "price": 25298
+  },
   "B0BVKR35GS": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T19:14:04+09:00",
@@ -402,6 +412,27 @@
         "genre": "モバイルバッテリー",
         "price": 4490,
         "percent_off": null
+      }
+    ]
+  },
+  "B0CQY7SRTY": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T23:13:36+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 6990,
+    "past": [
+      {
+        "first_seen": "2026-09-13",
+        "last_seen": "2026-11-01",
+        "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 31
       }
     ]
   },
@@ -576,6 +607,16 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 1400
+  },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
   },
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
@@ -861,11 +902,11 @@
     "genre": "充電器",
     "price": 16030
   },
-  "B0FK4JD7BZ": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
+  "B0FK4L1S7C": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-18",
-    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブルー",
+    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブラック",
     "percent_off": null,
     "brand": "Belkin",
     "genre": "充電器",
@@ -1287,6 +1328,16 @@
     "genre": "キーボード・マウス",
     "price": 1900
   },
+  "B07DVC25R2": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ブラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
+    "percent_off": 18,
+    "brand": "Logicool G(ロジクール G)",
+    "genre": "キーボード・マウス",
+    "price": 4700
+  },
   "B0CJR8Y56J": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -1297,15 +1348,15 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
-  "B0GL26M6Z2": {
-    "first_seen": "2026-08-21",
-    "first_seen_at": "2026-08-21T12:19:55+09:00",
+  "B0G7RLC8BB": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-18",
-    "title": "エレコム ワイヤレスキーボード 静音 フルサイズ テンキー付 無線2.4GHz Windows macOS ChromeOS メンブレン式 ブラック TK-QT11FDMABK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
+    "title": "REALFORCE GX1Plus キーボード 45g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC11",
+    "percent_off": 10,
+    "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 2690
+    "price": 31680
   },
   "B0D16ZYVPN": {
     "first_seen": "2026-11-28",
@@ -1338,6 +1389,26 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
+  "B0FK4JD7BZ": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブルー",
+    "percent_off": null,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 7910
+  },
+  "B0GL26M6Z2": {
+    "first_seen": "2026-08-21",
+    "first_seen_at": "2026-08-21T12:19:55+09:00",
+    "last_seen": "2026-12-18",
+    "title": "エレコム ワイヤレスキーボード 静音 フルサイズ テンキー付 無線2.4GHz Windows macOS ChromeOS メンブレン式 ブラック TK-QT11FDMABK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2690
+  },
   "B0DPX8BQ4P": {
     "first_seen": "2026-11-29",
     "first_seen_at": "2026-11-29T21:14:23+09:00",
@@ -1357,16 +1428,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 17990
-  },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0G7HPMG6C": {
     "first_seen": "2026-12-11",
@@ -1418,16 +1479,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 9082
-  },
-  "B0FK4L1S7C": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Belkin Qi2 25W 2in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 2台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電、パッシブ冷却設計 iPhone18〜12・Google Pixel 10 Pro XL対応、AirPods同時充電、折りたたみ可能 持ち運びにも最適、2年保証 ブラック",
-    "percent_off": null,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 7910
   },
   "B0D9896MPY": {
     "first_seen": "2026-12-12",
@@ -1705,16 +1756,6 @@
       }
     ]
   },
-  "B07DVC25R2": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ブラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
-    "percent_off": 18,
-    "brand": "Logicool G(ロジクール G)",
-    "genre": "キーボード・マウス",
-    "price": 4700
-  },
   "B0CJR82M5M": {
     "first_seen": "2026-08-04",
     "first_seen_at": "2026-08-04T21:17:38+09:00",
@@ -1730,37 +1771,6 @@
     "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-17",
     "title": "REALFORCE GX1Plus キーボード 30g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC13",
-    "percent_off": 10,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 31680
-  },
-  "B0CQY7SRTY": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T23:13:36+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 6990,
-    "past": [
-      {
-        "first_seen": "2026-09-13",
-        "last_seen": "2026-11-01",
-        "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 31
-      }
-    ]
-  },
-  "B0G7RLC8BB": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-17",
-    "title": "REALFORCE GX1Plus キーボード 45g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC11",
     "percent_off": 10,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
@@ -3194,16 +3204,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 7966
-  },
-  "B0CKFHB9P3": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
-    "last_seen": "2026-12-14",
-    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修 / ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱 / LE Audio対応 / アクティブノイズキャンセリング / 立体音響 / 最大約24時間バッテリー / 急速充電 / マイク付き / PS5 スマホ PC Switch ホワイト",
-    "percent_off": 16,
-    "brand": "Sony",
-    "genre": "ワイヤレスイヤホン",
-    "price": 24970
   },
   "B08PTPTMH5": {
     "first_seen": "2026-10-13",
