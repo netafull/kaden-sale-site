@@ -496,16 +496,6 @@
     "genre": "モバイルバッテリー",
     "price": 5680
   },
-  "B0GMWY5SFS": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
-    "last_seen": "2026-12-17",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": 9,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 7790
-  },
   "B0D4F34SB4": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T17:13:13+09:00",
@@ -536,16 +526,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 14800
-  },
-  "B0FF42H4QX": {
-    "first_seen": "2026-12-16",
-    "first_seen_at": "2026-12-16T14:13:12+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4990
   },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
@@ -667,16 +647,6 @@
     "genre": "充電器",
     "price": 8490
   },
-  "B0G7HZT7DN": {
-    "first_seen": "2026-11-18",
-    "first_seen_at": "2026-11-18T22:15:10+09:00",
-    "last_seen": "2026-12-17",
-    "title": "UGREEN Nexode 急速充電器 200W Type-C 3C1A 4ポート 単ポート140W PD3.1/PPS 5A/QC4規格対応 | USB-C *3とUSB-A*1 iPhone18/17/16/15/14 /S26 Ultra/Android Galaxy 2 /Macbook iPad向け/ノートPC/その他USB-C機器対応 PSE技術基準適合 安全保護機能",
-    "percent_off": 33,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 9980
-  },
   "B091BGMKYS": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -686,16 +656,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 2979
-  },
-  "B0CTC7KYZF": {
-    "first_seen": "2026-09-26",
-    "first_seen_at": "2026-09-26T23:15:00+09:00",
-    "last_seen": "2026-12-17",
-    "title": "UGREEN 卓上急速充電器 300W Type-C 4C1A 単ポート140W常時対応 縦型省スペースPD3.1/PPS 5A/QC5.0 | 5ポート同時急速充電 USB-C *4とUSB-A*1 ダブルGaN MacBook Pro16/PD対応Macbook M4/iPad/iphone18/17/16/Galaxy/Android/PCに急速充電対応【レッドドット・デザイン賞受賞】",
-    "percent_off": 32,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 15200
   },
   "B0BF43HS1G": {
     "first_seen": "2026-07-27",
@@ -1009,7 +969,7 @@
     "percent_off": 22,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 21200
+    "price": 21414
   },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
@@ -1335,6 +1295,46 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13140
+  },
+  "B0GMWY5SFS": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-17",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": 9,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 7790
+  },
+  "B0FF42H4QX": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T14:13:12+09:00",
+    "last_seen": "2026-12-17",
+    "title": "Anker Zolo Power Bank (10000mAh, 22.5W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 【USB PD/PowerIQ搭載/PSE技術基準適合】10K 10000mAh iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4990
+  },
+  "B0G7HZT7DN": {
+    "first_seen": "2026-11-18",
+    "first_seen_at": "2026-11-18T22:15:10+09:00",
+    "last_seen": "2026-12-17",
+    "title": "UGREEN Nexode 急速充電器 200W Type-C 3C1A 4ポート 単ポート140W PD3.1/PPS 5A/QC4規格対応 | USB-C *3とUSB-A*1 iPhone18/17/16/15/14 /S26 Ultra/Android Galaxy 2 /Macbook iPad向け/ノートPC/その他USB-C機器対応 PSE技術基準適合 安全保護機能",
+    "percent_off": 33,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 9980
+  },
+  "B0CTC7KYZF": {
+    "first_seen": "2026-09-26",
+    "first_seen_at": "2026-09-26T23:15:00+09:00",
+    "last_seen": "2026-12-17",
+    "title": "UGREEN 卓上急速充電器 300W Type-C 4C1A 単ポート140W常時対応 縦型省スペースPD3.1/PPS 5A/QC5.0 | 5ポート同時急速充電 USB-C *4とUSB-A*1 ダブルGaN MacBook Pro16/PD対応Macbook M4/iPad/iphone18/17/16/Galaxy/Android/PCに急速充電対応【レッドドット・デザイン賞受賞】",
+    "percent_off": 32,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 15200
   },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
