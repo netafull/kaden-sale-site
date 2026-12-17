@@ -384,6 +384,16 @@
     "genre": "ワイヤレスイヤホン",
     "price": 32300
   },
+  "B0DLGJCTPK": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T21:13:11+09:00",
+    "last_seen": "2026-12-17",
+    "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
+    "percent_off": null,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 17990
+  },
   "B0CQY7SRTY": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T23:13:36+09:00",
@@ -495,6 +505,16 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 5680
+  },
+  "B0GMWY5SFS": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-17",
+    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
+    "percent_off": 9,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 7790
   },
   "B0D4F34SB4": {
     "first_seen": "2026-11-27",
@@ -834,20 +854,10 @@
     "first_seen_at": "2026-12-16T19:13:19+09:00",
     "last_seen": "2026-12-17",
     "title": "【Amazon.co.jp限定】KIOXIA(キオクシア)【日本製】SDカード 256GB SDXC UHS-I Class10 読出速度100MB/s 国内正規品 メーカー保証5年 KLNEA256G",
-    "percent_off": 14,
+    "percent_off": 16,
     "brand": "KIOXIA",
     "genre": "SSD・メモリーカード",
-    "price": 6000
-  },
-  "B0H4YXRJ53": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T21:13:50+09:00",
-    "last_seen": "2026-12-17",
-    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
-    "percent_off": 16,
-    "brand": "SANDISK",
-    "genre": "SSD・メモリーカード",
-    "price": 5333
+    "price": 5859
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
@@ -920,16 +930,6 @@
     "brand": "アイオーデータ",
     "genre": "モニター・ディスプレイ",
     "price": 49800
-  },
-  "B07B7NXV4R": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-17",
-    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4222
   },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
@@ -1071,16 +1071,6 @@
     "brand": "RayNeo",
     "genre": "XR・ARグラス",
     "price": 57782
-  },
-  "B082KBYJL7": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-17",
-    "title": "OAKLEY (オークリー) Meta スマートグラス HSTN IPX4防水 最大48h駆動ブラック / クリア 51mm 0OW8002",
-    "percent_off": 14,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 66370
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1296,15 +1286,35 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
-  "B0GMWY5SFS": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
+  "B0H4YXRJ53": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T21:13:50+09:00",
     "last_seen": "2026-12-17",
-    "title": "CIO 半固体モバイルバッテリー 10000mAh SMARTCOBY SLIMⅡ Wireless2.2 Pro SS10K (ブラック) | Qi2.2 ワイヤレス充電 25W / USB-C35W出力, iPhone18対応, iPad対応, パススルー充電対応",
-    "percent_off": 9,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 7790
+    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
+    "percent_off": 16,
+    "brand": "SANDISK",
+    "genre": "SSD・メモリーカード",
+    "price": 5333
+  },
+  "B07B7NXV4R": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-17",
+    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 4222
+  },
+  "B082KBYJL7": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-17",
+    "title": "OAKLEY (オークリー) Meta スマートグラス HSTN IPX4防水 最大48h駆動ブラック / クリア 51mm 0OW8002",
+    "percent_off": 14,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 66370
   },
   "B0FF42H4QX": {
     "first_seen": "2026-12-16",
@@ -1743,16 +1753,6 @@
         "percent_off": 14
       }
     ]
-  },
-  "B0DLGJCTPK": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T21:13:11+09:00",
-    "last_seen": "2026-12-16",
-    "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
-    "percent_off": null,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 17990
   },
   "B0CFFCHQDT": {
     "first_seen": "2026-12-11",
