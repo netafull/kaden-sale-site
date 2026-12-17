@@ -4689,12 +4689,12 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro (256 GB) - シルバー",
-   "last_sweep_at": "2026-12-17T14:07:14+09:00",
+   "last_sweep_at": "2026-12-17T21:07:14+09:00",
    "members": {
     "B0HJ9TVNN6": {
      "last_seen": "2026-12-17",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJ9VQ6Q8": {
      "last_seen": "2026-12-17",
@@ -4859,7 +4859,7 @@
    },
    "no_variations": false,
    "seed": "B0HJB462SW",
-   "variation_count": 27
+   "variation_count": 22
   },
   "B0HJC83N5V": {
    "aliases": {},
@@ -4901,7 +4901,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "ワイヤレス充電ケース付きApple AirPods 5ワイヤレスイヤーバッド",
-   "last_sweep_at": "2026-12-17T14:07:14+09:00",
+   "last_sweep_at": "2026-12-17T21:07:14+09:00",
    "members": {
     "B0HJ9VNBZ8": {
      "last_seen": "2026-12-17",
