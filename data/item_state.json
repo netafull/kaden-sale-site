@@ -730,27 +730,6 @@
     "genre": "充電器",
     "price": 8490
   },
-  "B0DL993DZB": {
-    "first_seen": "2026-12-18",
-    "first_seen_at": "2026-12-18T07:13:30+09:00",
-    "last_seen": "2026-12-18",
-    "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
-    "percent_off": 34,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 9799,
-    "past": [
-      {
-        "first_seen": "2026-10-16",
-        "last_seen": "2026-11-17",
-        "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 11500,
-        "percent_off": 22
-      }
-    ]
-  },
   "B091BGMKYS": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -893,6 +872,16 @@
     "genre": "充電器",
     "price": 2490
   },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
   "B0FK4LRZQH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T01:13:10+09:00",
@@ -932,16 +921,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 2691
-  },
-  "B0HF7N8S3H": {
-    "first_seen": "2026-12-10",
-    "first_seen_at": "2026-12-10T22:13:12+09:00",
-    "last_seen": "2026-12-18",
-    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
-    "percent_off": 24,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 12405
   },
   "B0H4YXRJ53": {
     "first_seen": "2026-12-15",
@@ -1034,36 +1013,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 4222
-  },
-  "B0GHP2D9YF": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T22:14:11+09:00",
-    "last_seen": "2026-12-18",
-    "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
-    "percent_off": 16,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 40633,
-    "past": [
-      {
-        "first_seen": "2026-10-03",
-        "last_seen": "2026-10-31",
-        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
-      },
-      {
-        "first_seen": "2026-11-20",
-        "last_seen": "2026-11-20",
-        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 40633,
-        "percent_off": 20
-      }
-    ]
   },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
@@ -1419,6 +1368,67 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
+  "B0DL993DZB": {
+    "first_seen": "2026-12-18",
+    "first_seen_at": "2026-12-18T07:13:30+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
+    "percent_off": 34,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 9799,
+    "past": [
+      {
+        "first_seen": "2026-10-16",
+        "last_seen": "2026-11-17",
+        "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 11500,
+        "percent_off": 22
+      }
+    ]
+  },
+  "B0HF7N8S3H": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:13:12+09:00",
+    "last_seen": "2026-12-18",
+    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
+    "percent_off": 24,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 12405
+  },
+  "B0GHP2D9YF": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T22:14:11+09:00",
+    "last_seen": "2026-12-18",
+    "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
+    "percent_off": 16,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 40633,
+    "past": [
+      {
+        "first_seen": "2026-10-03",
+        "last_seen": "2026-10-31",
+        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      },
+      {
+        "first_seen": "2026-11-20",
+        "last_seen": "2026-11-20",
+        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 40633,
+        "percent_off": 20
+      }
+    ]
+  },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
     "first_seen_at": "2026-09-07T21:14:48+09:00",
@@ -1459,16 +1469,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 42485
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 18,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 5300
   },
   "B0H33S3D6P": {
     "first_seen": "2026-12-01",
