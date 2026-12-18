@@ -506,6 +506,16 @@
       }
     ]
   },
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 28,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2150
+  },
   "B0CHVY8FMG": {
     "first_seen": "2026-11-29",
     "first_seen_at": "2026-11-29T21:14:23+09:00",
@@ -628,6 +638,16 @@
       }
     ]
   },
+  "B0B2QR8HN9": {
+    "first_seen": "2026-08-09",
+    "first_seen_at": "2026-08-09T19:54:50+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Anker 511 Charger (Nano 3, 30W) ホワイト | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
+    "percent_off": 34,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1840
+  },
   "B0D53VKL36": {
     "first_seen": "2026-07-29",
     "first_seen_at": "2026-07-29T12:00:00+09:00",
@@ -667,27 +687,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3850
-  },
-  "B0B2QQDKR8": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Anker 511 Charger (Nano 3, 30W) ブラック | (充電器 USB-C)【USB PD 対応/PSE技術基準適合/PPS規格対応】MacBook Windows PC iPad iphone 18 シリーズ Galaxy Android スマートフォン ノートPC 各種 その他機器対応 (ブラック)",
-    "percent_off": 29,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1990,
-    "past": [
-      {
-        "first_seen": "2026-10-29",
-        "last_seen": "2026-11-20",
-        "title": "Anker 511 Charger (Nano 3, 30W) ブラック | (充電器 USB-C)【USB PD 対応/PSE技術基準適合/PPS規格対応】MacBook Windows PC iPad iphone 18 シリーズ Galaxy Android スマートフォン ノートPC 各種 その他機器対応 (ブラック)",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 2790,
-        "percent_off": null
-      }
-    ]
   },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
@@ -1278,6 +1277,27 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
+  "B0B2QQDKR8": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T13:12:56+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Anker 511 Charger (Nano 3, 30W) ブラック | (充電器 USB-C)【USB PD 対応/PSE技術基準適合/PPS規格対応】MacBook Windows PC iPad iphone 18 シリーズ Galaxy Android スマートフォン ノートPC 各種 その他機器対応 (ブラック)",
+    "percent_off": 29,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1990,
+    "past": [
+      {
+        "first_seen": "2026-10-29",
+        "last_seen": "2026-11-20",
+        "title": "Anker 511 Charger (Nano 3, 30W) ブラック | (充電器 USB-C)【USB PD 対応/PSE技術基準適合/PPS規格対応】MacBook Windows PC iPad iphone 18 シリーズ Galaxy Android スマートフォン ノートPC 各種 その他機器対応 (ブラック)",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 2790,
+        "percent_off": null
+      }
+    ]
+  },
   "B0F6WBD45J": {
     "first_seen": "2026-12-16",
     "first_seen_at": "2026-12-16T21:14:13+09:00",
@@ -1470,16 +1490,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 46800
-  },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-18",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": 28,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2150
   },
   "B0F6NFHB31": {
     "first_seen": "2026-07-25",
@@ -1979,16 +1989,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 7790
-  },
-  "B0B2QR8HN9": {
-    "first_seen": "2026-08-09",
-    "first_seen_at": "2026-08-09T19:54:50+09:00",
-    "last_seen": "2026-12-17",
-    "title": "Anker 511 Charger (Nano 3, 30W) ホワイト | 30W USB-C急速充電器 手のひらサイズでノートPCにも給電。GaN採用で折りたたみ式プラグ搭載。PD PPS対応 MacBook Air iPhone iPad Galaxy Pixel対応 PSE技術基準適合",
-    "percent_off": 34,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1840
   },
   "B08PTP6CJC": {
     "first_seen": "2026-12-16",
