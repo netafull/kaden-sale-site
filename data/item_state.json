@@ -730,6 +730,27 @@
     "genre": "充電器",
     "price": 8490
   },
+  "B0DL993DZB": {
+    "first_seen": "2026-12-18",
+    "first_seen_at": "2026-12-18T07:13:30+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
+    "percent_off": 34,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 9799,
+    "past": [
+      {
+        "first_seen": "2026-10-16",
+        "last_seen": "2026-11-17",
+        "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 11500,
+        "percent_off": 22
+      }
+    ]
+  },
   "B091BGMKYS": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -871,16 +892,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2490
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0FK4LRZQH": {
     "first_seen": "2026-11-27",
@@ -1083,16 +1094,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 24800
-  },
-  "B0GQL9JZS7": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Xiaomi Redmi Watch 6 シャオミ スマートウォッチ GPS Bluetooth通話 着信通知 防水 24日間持続 iPhone対応 | 2.07インチ有機EL 2000nits高輝度 薄型軽量 GPS/GNSS搭載 Bluetooth通話対応 録音機能 24日間バッテリー 24時間モニタリング 女性健康管理 スポーツモード ランニング 5ATM防水 水中心拍測定",
-    "percent_off": 15,
-    "brand": "シャオミ(Xiaomi)",
-    "genre": "スマートウォッチ",
-    "price": 12620
   },
   "B094VSZPPP": {
     "first_seen": "2026-10-07",
@@ -1368,26 +1369,25 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
-  "B0DL993DZB": {
-    "first_seen": "2026-12-18",
-    "first_seen_at": "2026-12-18T07:13:30+09:00",
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
     "last_seen": "2026-12-18",
-    "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
-    "percent_off": 34,
-    "brand": "UGREEN",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
     "genre": "充電器",
-    "price": 9799,
-    "past": [
-      {
-        "first_seen": "2026-10-16",
-        "last_seen": "2026-11-17",
-        "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 11500,
-        "percent_off": 22
-      }
-    ]
+    "price": 6490
+  },
+  "B0GQL9JZS7": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Xiaomi Redmi Watch 6 シャオミ スマートウォッチ GPS Bluetooth通話 着信通知 防水 24日間持続 iPhone対応 | 2.07インチ有機EL 2000nits高輝度 薄型軽量 GPS/GNSS搭載 Bluetooth通話対応 録音機能 24日間バッテリー 24時間モニタリング 女性健康管理 スポーツモード ランニング 5ATM防水 水中心拍測定",
+    "percent_off": 15,
+    "brand": "シャオミ(Xiaomi)",
+    "genre": "スマートウォッチ",
+    "price": 12620
   },
   "B0HF7N8S3H": {
     "first_seen": "2026-12-10",
