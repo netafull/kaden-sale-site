@@ -343,15 +343,15 @@
     "genre": "ワイヤレスイヤホン",
     "price": 12800
   },
-  "B0F7M1JXVV": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T21:14:01+09:00",
+  "B0FCSGGHLL": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
     "last_seen": "2026-12-18",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ホワイトスモーク",
-    "percent_off": 23,
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
+    "percent_off": 18,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
-    "price": 30600
+    "price": 32300
   },
   "B0DLGJCTPK": {
     "first_seen": "2026-11-30",
@@ -394,16 +394,6 @@
       }
     ]
   },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
-    "last_seen": "2026-12-18",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 39,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 4186
-  },
   "B0DNLTBVSD": {
     "first_seen": "2026-12-10",
     "first_seen_at": "2026-12-10T22:13:12+09:00",
@@ -423,6 +413,27 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
+  },
+  "B0C3GTMX5M": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T14:13:27+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
+    "percent_off": 36,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 6370,
+    "past": [
+      {
+        "first_seen": "2026-09-18",
+        "last_seen": "2026-11-21",
+        "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
+        "brand": "UGREEN",
+        "genre": "モバイルバッテリー",
+        "price": 6998,
+        "percent_off": 30
+      }
+    ]
   },
   "B0CX4PBCKH": {
     "first_seen": "2026-12-11",
@@ -495,6 +506,27 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2980
+  },
+  "B0GSVP1PFB": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN×崩壊：スターレイル【爻光限定モデル】マグネット式モバイルバッテリー 10000mAh Qi2認証 15W MagSafe対応 PB570 | 薄型、ケーブル内蔵、USB-C PD 30W高出力、軽量、小型、携帯便利、パススルー充電対応、 iPhone18 Pro/17/16/15 シリーズ/Air対応",
+    "percent_off": 29,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 6041,
+    "past": [
+      {
+        "first_seen": "2026-10-31",
+        "last_seen": "2026-11-12",
+        "title": "UGREEN×崩壊：スターレイル【爻光限定モデル】マグネット式モバイルバッテリー 10000mAh Qi2認証 15W MagSafe対応 PB570 | 薄型、ケーブル内蔵、USB-C PD 30W高出力、軽量、小型、携帯便利、パススルー充電対応、 iPhone18 Pro/17/16/15 シリーズ/ Air対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 29
+      }
+    ]
   },
   "B0CHVY8FMG": {
     "first_seen": "2026-11-29",
@@ -617,16 +649,6 @@
     "genre": "充電器",
     "price": 5380
   },
-  "B0CMQK8CMJ": {
-    "first_seen": "2026-08-05",
-    "first_seen_at": "2026-08-05T21:15:31+09:00",
-    "last_seen": "2026-12-18",
-    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
-    "percent_off": 45,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 4880
-  },
   "B09SYV3P5B": {
     "first_seen": "2026-12-14",
     "first_seen_at": "2026-12-14T12:12:58+09:00",
@@ -677,6 +699,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 1090
+  },
+  "B0CLGZGXMD": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T14:14:50+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN Nexode USB-C*2+USB-A*1 65W PD充電器 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
+    "percent_off": 40,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 3600
   },
   "B0F99FCSX7": {
     "first_seen": "2026-07-27",
@@ -738,6 +770,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 5490
+  },
+  "B0D8RSX6W2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T00:15:39+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990
   },
   "B0GF29FF6N": {
     "first_seen": "2026-12-08",
@@ -923,16 +965,6 @@
     "genre": "充電器",
     "price": 2691
   },
-  "B0H4YXRJ53": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T21:13:50+09:00",
-    "last_seen": "2026-12-18",
-    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
-    "percent_off": 16,
-    "brand": "SANDISK",
-    "genre": "SSD・メモリーカード",
-    "price": 5333
-  },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:14:07+09:00",
@@ -1067,15 +1099,15 @@
       }
     ]
   },
-  "B0BWF4JPWS": {
-    "first_seen": "2026-10-22",
-    "first_seen_at": "2026-10-22T13:15:00+09:00",
+  "B0BWF35J1G": {
+    "first_seen": "2026-10-15",
+    "first_seen_at": "2026-10-15T14:15:44+09:00",
     "last_seen": "2026-12-18",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music Aqua 【日本正規品】",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
     "percent_off": 15,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 53446
+    "price": 53445
   },
   "B0HF4QH3DH": {
     "first_seen": "2026-12-18",
@@ -1126,16 +1158,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 8665
-  },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": 20,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 12060
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1199,15 +1221,15 @@
     "genre": "キーボード・マウス",
     "price": 1899
   },
-  "B09Q5KKBP3": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T21:13:25+09:00",
+  "B0FJRCJ1SN": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
     "last_seen": "2026-12-18",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650MOW レギュラー オフホワイト M650 国内正規品 | レギュラーサイズ、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650M",
-    "percent_off": 24,
-    "brand": "Logicool(ロジクール)",
+    "title": "【リニューアル】 エレコム ワイヤレスマウス 静音 充電式 OSMOD Six Bluetooth 無線2.4GHz両対応 2台まで接続 マルチペアリング 6ボタン ブラック M-MY35MBSABK",
+    "percent_off": 25,
+    "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 3500
+    "price": 2990
   },
   "B0BFDQG4T6": {
     "first_seen": "2026-12-13",
@@ -1230,15 +1252,15 @@
       }
     ]
   },
-  "B0BKPNYWSJ": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T21:13:25+09:00",
+  "B0BKPL1VKW": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T21:14:48+09:00",
     "last_seen": "2026-12-18",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LRO ラージ ローズ M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
     "percent_off": 22,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4102
+    "price": 4136
   },
   "B015H5YHEM": {
     "first_seen": "2026-11-30",
@@ -1249,6 +1271,16 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 1900
+  },
+  "B09Q5KL2WS": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T22:14:11+09:00",
+    "last_seen": "2026-12-18",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650LOW ラージ オフホワイト M650 国内正規品 | 手の大きめな方向け、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650L",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 3845
   },
   "B0CJR8Y56J": {
     "first_seen": "2026-07-26",
@@ -1270,15 +1302,36 @@
     "genre": "キーボード・マウス",
     "price": 2690
   },
-  "B0G7RJ4SZY": {
+  "B0G7RLC8BB": {
     "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "first_seen_at": "2026-11-27T01:13:10+09:00",
     "last_seen": "2026-12-18",
-    "title": "REALFORCE GX1Plus キーボード 30g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC13",
+    "title": "REALFORCE GX1Plus キーボード 45g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC11",
     "percent_off": 10,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 31680
+  },
+  "B0D16ZYVPN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T20:13:29+09:00",
+    "last_seen": "2026-12-18",
+    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+    "percent_off": 16,
+    "brand": "山善(YAMAZEN)",
+    "genre": "エアフライヤー",
+    "price": 9230,
+    "past": [
+      {
+        "first_seen": "2026-10-01",
+        "last_seen": "2026-11-12",
+        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      }
+    ]
   },
   "B09HB4B15V": {
     "first_seen": "2026-11-27",
@@ -1290,6 +1343,96 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
+  "B0F7M1JXVV": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T21:14:01+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ホワイトスモーク",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 30600
+  },
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4186
+  },
+  "B0CMQK8CMJ": {
+    "first_seen": "2026-08-05",
+    "first_seen_at": "2026-08-05T21:15:31+09:00",
+    "last_seen": "2026-12-18",
+    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
+    "percent_off": 45,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 4880
+  },
+  "B0H4YXRJ53": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T21:13:50+09:00",
+    "last_seen": "2026-12-18",
+    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
+    "percent_off": 16,
+    "brand": "SANDISK",
+    "genre": "SSD・メモリーカード",
+    "price": 5333
+  },
+  "B0BWF4JPWS": {
+    "first_seen": "2026-10-22",
+    "first_seen_at": "2026-10-22T13:15:00+09:00",
+    "last_seen": "2026-12-18",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music Aqua 【日本正規品】",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 53446
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-18",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": 20,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 12060
+  },
+  "B09Q5KKBP3": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T21:13:25+09:00",
+    "last_seen": "2026-12-18",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650MOW レギュラー オフホワイト M650 国内正規品 | レギュラーサイズ、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650M",
+    "percent_off": 24,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 3500
+  },
+  "B0BKPNYWSJ": {
+    "first_seen": "2026-12-06",
+    "first_seen_at": "2026-12-06T21:13:25+09:00",
+    "last_seen": "2026-12-18",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LRO ラージ ローズ M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4102
+  },
+  "B0G7RJ4SZY": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-18",
+    "title": "REALFORCE GX1Plus キーボード 30g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC13",
+    "percent_off": 10,
+    "brand": "REALFORCE",
+    "genre": "キーボード・マウス",
+    "price": 31680
+  },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T15:15:01+09:00",
@@ -1299,16 +1442,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 8990
-  },
-  "B0FCSGGHLL": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
-    "percent_off": 18,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 32300
   },
   "B0DSPX4RQ5": {
     "first_seen": "2026-12-11",
@@ -1423,16 +1556,6 @@
     "genre": "充電器",
     "price": 2790
   },
-  "B0D8RSX6W2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T00:15:39+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990
-  },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T06:13:27+09:00",
@@ -1453,16 +1576,6 @@
     "genre": "スマートホーム",
     "price": 4222
   },
-  "B0BWF35J1G": {
-    "first_seen": "2026-10-15",
-    "first_seen_at": "2026-10-15T14:15:44+09:00",
-    "last_seen": "2026-12-18",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 53445
-  },
   "B0FL6ZD3WL": {
     "first_seen": "2026-07-29",
     "first_seen_at": "2026-07-29T12:00:00+09:00",
@@ -1472,57 +1585,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 5790
-  },
-  "B0FJRCJ1SN": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-18",
-    "title": "【リニューアル】 エレコム ワイヤレスマウス 静音 充電式 OSMOD Six Bluetooth 無線2.4GHz両対応 2台まで接続 マルチペアリング 6ボタン ブラック M-MY35MBSABK",
-    "percent_off": 25,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2990
-  },
-  "B0BKPL1VKW": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T21:14:48+09:00",
-    "last_seen": "2026-12-18",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 22,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4136
-  },
-  "B0G7RLC8BB": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-18",
-    "title": "REALFORCE GX1Plus キーボード 45g 日本語配列 ブラック ダークグレー 静電容量無接点方式 ラピッドトリガー 8000Hz 最速0.1mm作動 PBT リアルフォース 日本製 かな無し X1PC11",
-    "percent_off": 10,
-    "brand": "REALFORCE",
-    "genre": "キーボード・マウス",
-    "price": 31680
-  },
-  "B0D16ZYVPN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T20:13:29+09:00",
-    "last_seen": "2026-12-18",
-    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-    "percent_off": 16,
-    "brand": "山善(YAMAZEN)",
-    "genre": "エアフライヤー",
-    "price": 9230,
-    "past": [
-      {
-        "first_seen": "2026-10-01",
-        "last_seen": "2026-11-12",
-        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
-      }
-    ]
   },
   "B0CCJFY2V4": {
     "first_seen": "2026-11-04",
@@ -1543,27 +1605,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 5586
-  },
-  "B0C3GTMX5M": {
-    "first_seen": "2026-12-06",
-    "first_seen_at": "2026-12-06T14:13:27+09:00",
-    "last_seen": "2026-12-18",
-    "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
-    "percent_off": 36,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 6370,
-    "past": [
-      {
-        "first_seen": "2026-09-18",
-        "last_seen": "2026-11-21",
-        "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
-        "brand": "UGREEN",
-        "genre": "モバイルバッテリー",
-        "price": 6998,
-        "percent_off": 30
-      }
-    ]
   },
   "B0CX4C1TVK": {
     "first_seen": "2026-07-27",
@@ -2991,16 +3032,6 @@
     "genre": "キーボード・マウス",
     "price": 31680
   },
-  "B0CLGZGXMD": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T14:14:50+09:00",
-    "last_seen": "2026-12-15",
-    "title": "UGREEN Nexode USB-C*2+USB-A*1 65W PD充電器 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
-    "percent_off": 40,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3600
-  },
   "B0BWF463MW": {
     "first_seen": "2026-08-04",
     "first_seen_at": "2026-08-04T12:38:09+09:00",
@@ -3739,16 +3770,6 @@
     "genre": "充電器",
     "price": 8490
   },
-  "B09Q5KL2WS": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T22:14:11+09:00",
-    "last_seen": "2026-12-13",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650LOW ラージ オフホワイト M650 国内正規品 | 手の大きめな方向け、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650L",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 3849
-  },
   "B0CX4FKYCS": {
     "first_seen": "2026-10-10",
     "first_seen_at": "2026-10-10T23:14:49+09:00",
@@ -3890,27 +3911,6 @@
         "genre": "モバイルバッテリー",
         "price": 9990,
         "percent_off": null
-      }
-    ]
-  },
-  "B0GSVP1PFB": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-12",
-    "title": "UGREEN×崩壊：スターレイル【爻光限定モデル】マグネット式モバイルバッテリー 10000mAh Qi2認証 15W MagSafe対応 PB570 | 薄型、ケーブル内蔵、USB-C PD 30W高出力、軽量、小型、携帯便利、パススルー充電対応、 iPhone18 Pro/17/16/15 シリーズ/Air対応",
-    "percent_off": 29,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 6041,
-    "past": [
-      {
-        "first_seen": "2026-10-31",
-        "last_seen": "2026-11-12",
-        "title": "UGREEN×崩壊：スターレイル【爻光限定モデル】マグネット式モバイルバッテリー 10000mAh Qi2認証 15W MagSafe対応 PB570 | 薄型、ケーブル内蔵、USB-C PD 30W高出力、軽量、小型、携帯便利、パススルー充電対応、 iPhone18 Pro/17/16/15 シリーズ/ Air対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 29
       }
     ]
   },
