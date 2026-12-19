@@ -142,6 +142,26 @@
     "genre": "Apple製品",
     "price": 80801
   },
+  "B0FWDDXGJ4": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T03:14:24+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7 + C1X による5G モバイル通信、Face ID、一日中使えるバッテリー - シルバー",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 315300
+  },
+  "B0FX47GT7N": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T03:14:24+09:00",
+    "last_seen": "2026-12-20",
+    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 340099
+  },
   "B0HJB96X85": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T22:13:50+09:00",
@@ -882,6 +902,16 @@
     "genre": "モニター・ディスプレイ",
     "price": 49800
   },
+  "B07B7NXV4R": {
+    "first_seen": "2026-07-30",
+    "first_seen_at": "2026-07-30T12:00:00+09:00",
+    "last_seen": "2026-12-20",
+    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 4222
+  },
   "B0GHP2D9YF": {
     "first_seen": "2026-12-11",
     "first_seen_at": "2026-12-11T22:14:11+09:00",
@@ -978,10 +1008,10 @@
     "first_seen_at": "2026-12-18T21:14:02+09:00",
     "last_seen": "2026-12-20",
     "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 43mm DLC Ti/Black",
-    "percent_off": 18,
+    "percent_off": 19,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 154621
+    "price": 153000
   },
   "B0H8PKFJG4": {
     "first_seen": "2026-11-04",
@@ -1184,6 +1214,27 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 2690
+  },
+  "B0D16ZYVPN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T20:13:29+09:00",
+    "last_seen": "2026-12-20",
+    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+    "percent_off": 16,
+    "brand": "山善(YAMAZEN)",
+    "genre": "エアフライヤー",
+    "price": 9230,
+    "past": [
+      {
+        "first_seen": "2026-10-01",
+        "last_seen": "2026-11-12",
+        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      }
+    ]
   },
   "B0DNLRYJ9X": {
     "first_seen": "2026-12-08",
@@ -1751,16 +1802,6 @@
     "genre": "モニター・ディスプレイ",
     "price": 52800
   },
-  "B07B7NXV4R": {
-    "first_seen": "2026-07-30",
-    "first_seen_at": "2026-07-30T12:00:00+09:00",
-    "last_seen": "2026-12-19",
-    "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4222
-  },
   "B0F9LBSV4V": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T21:14:26+09:00",
@@ -1839,27 +1880,6 @@
         "genre": "エアフライヤー",
         "price": 18000,
         "percent_off": 27
-      }
-    ]
-  },
-  "B0D16ZYVPN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T20:13:29+09:00",
-    "last_seen": "2026-12-19",
-    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-    "percent_off": 16,
-    "brand": "山善(YAMAZEN)",
-    "genre": "エアフライヤー",
-    "price": 9230,
-    "past": [
-      {
-        "first_seen": "2026-10-01",
-        "last_seen": "2026-11-12",
-        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
       }
     ]
   },
