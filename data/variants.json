@@ -3060,12 +3060,12 @@
    },
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-19T03:07:19+09:00",
+   "last_sweep_at": "2026-12-19T11:07:12+09:00",
    "members": {
     "B0GQW7QF6T": {
      "last_seen": "2026-12-19",
-     "pct": 0,
-     "points_pct": 1
+     "pct": 9,
+     "points_pct": 0
     },
     "B0GQW8TCDR": {
      "last_seen": "2026-12-15",
@@ -3204,7 +3204,7 @@
     },
     "B0GRV3B7PH": {
      "last_seen": "2026-12-19",
-     "pct": 1,
+     "pct": 9,
      "points_pct": 0
     },
     "B0GRV4TX94": {
@@ -3279,7 +3279,7 @@
     },
     "B0GXY155HF": {
      "last_seen": "2026-12-19",
-     "pct": 0,
+     "pct": 8,
      "points_pct": 0
     },
     "B0GXY2CTZ8": {
@@ -3290,7 +3290,7 @@
    },
    "no_variations": false,
    "seed": "B0GQW7QF6T",
-   "variation_count": 33
+   "variation_count": 30
   },
   "B0GR526ZC3": {
    "aliases": {
