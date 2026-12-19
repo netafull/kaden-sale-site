@@ -507,6 +507,16 @@
     "genre": "モバイルバッテリー",
     "price": 8990
   },
+  "B0DJXN3N3L": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T23:14:01+09:00",
+    "last_seen": "2026-12-19",
+    "title": "UGREEN 10000mAh Qi2認証 15W Magsafe モバイルバッテリー マグネット式 ワイヤレス充電 iPhone18Pro対応 | 強力な吸着力、PD 20W 急速充電、ワイヤレス充電＋有線充電対応、PSE技術基準適合、iPhone18Pro/17/16シリーズ マグネット対応機種に適用、PB763、黒",
+    "percent_off": 32,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4674
+  },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T00:14:56+09:00",
@@ -527,25 +537,15 @@
     "genre": "モバイルバッテリー",
     "price": 8386
   },
-  "B0CT2JNCT5": {
-    "first_seen": "2026-10-21",
-    "first_seen_at": "2026-10-21T21:15:05+09:00",
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
     "last_seen": "2026-12-19",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー ねり色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": 25,
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 28,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2150
-  },
-  "B0GCZMBX21": {
-    "first_seen": "2026-11-19",
-    "first_seen_at": "2026-11-19T00:14:50+09:00",
-    "last_seen": "2026-12-19",
-    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
-    "percent_off": 25,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2979
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -698,6 +698,27 @@
     "genre": "充電器",
     "price": 3989
   },
+  "B08X1GSFTT": {
+    "first_seen": "2026-12-12",
+    "first_seen_at": "2026-12-12T00:13:17+09:00",
+    "last_seen": "2026-12-19",
+    "title": "Anker Nano II 65W ホワイト - 最大65W出力の急速充電器（USB-C/Type-C×1） | 最大65Wを手のひらサイズに凝縮。ノートPCからスマホまで高速充電できる小型GaN充電器。USB-C 充電器 急速充電器 65W PD GaN MacBook iPhone",
+    "percent_off": 36,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2890,
+    "past": [
+      {
+        "first_seen": "2026-11-19",
+        "last_seen": "2026-11-21",
+        "title": "Anker Nano II 65W | 65W 充電器 USB-C PD【独自技術Anker GaN II採用/PD対応/PSE技術基準適合/折りたたみ式プラグ】MacBook PD対応Windows PC iPad iPhone Galaxy Android",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 3290,
+        "percent_off": 27
+      }
+    ]
+  },
   "B0F99FCSX7": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -839,16 +860,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 12000
-  },
-  "B0FWJ65HX2": {
-    "first_seen": "2026-11-11",
-    "first_seen_at": "2026-11-11T11:15:04+09:00",
-    "last_seen": "2026-12-19",
-    "title": "Anker Zolo Charger (50W, 4 Ports) ホワイト - 最大50W出力(USB-C/Type-C×2 USB-A×2)充電器 | 最大50W・4ポートでスマホやタブレットをまとめて充電。複数の充電器を1台に集約。USB-C/Type-C 充電器 急速充電器 50W PD 充電器 iPhone iPad 4ポート",
-    "percent_off": 17,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2490
   },
   "B0H4YXRJ53": {
     "first_seen": "2026-12-15",
@@ -1308,6 +1319,36 @@
     "genre": "エアフライヤー",
     "price": 13140
   },
+  "B0CT2JNCT5": {
+    "first_seen": "2026-10-21",
+    "first_seen_at": "2026-10-21T21:15:05+09:00",
+    "last_seen": "2026-12-19",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー ねり色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2150
+  },
+  "B0GCZMBX21": {
+    "first_seen": "2026-11-19",
+    "first_seen_at": "2026-11-19T00:14:50+09:00",
+    "last_seen": "2026-12-19",
+    "title": "UGREEN 10000mAh PD20W 薄型モバイルバッテリー（着脱式・内蔵式USB-Cケーブル各1本付属）ブルー PB524 | USB-Cケーブル2本を本体に収納、10000mAh大容量と20WPD急速充電に対応、液晶ディスプレイで残量を一目で確認、iPhon18シリーズに対応、スマホ約2回分の充電が可能",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2979
+  },
+  "B0FWJ65HX2": {
+    "first_seen": "2026-11-11",
+    "first_seen_at": "2026-11-11T11:15:04+09:00",
+    "last_seen": "2026-12-19",
+    "title": "Anker Zolo Charger (50W, 4 Ports) ホワイト - 最大50W出力(USB-C/Type-C×2 USB-A×2)充電器 | 最大50W・4ポートでスマホやタブレットをまとめて充電。複数の充電器を1台に集約。USB-C/Type-C 充電器 急速充電器 50W PD 充電器 iPhone iPad 4ポート",
+    "percent_off": 17,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 2490
+  },
   "B0GJTXZHDX": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -1358,16 +1399,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 4080
-  },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-19",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": 28,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2150
   },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
@@ -1867,27 +1898,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 1090
-  },
-  "B08X1GSFTT": {
-    "first_seen": "2026-12-12",
-    "first_seen_at": "2026-12-12T00:13:17+09:00",
-    "last_seen": "2026-12-18",
-    "title": "Anker Nano II 65W ホワイト - 最大65W出力の急速充電器（USB-C/Type-C×1） | 最大65Wを手のひらサイズに凝縮。ノートPCからスマホまで高速充電できる小型GaN充電器。USB-C 充電器 急速充電器 65W PD GaN MacBook iPhone",
-    "percent_off": 36,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 2890,
-    "past": [
-      {
-        "first_seen": "2026-11-19",
-        "last_seen": "2026-11-21",
-        "title": "Anker Nano II 65W | 65W 充電器 USB-C PD【独自技術Anker GaN II採用/PD対応/PSE技術基準適合/折りたたみ式プラグ】MacBook PD対応Windows PC iPad iPhone Galaxy Android",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 3290,
-        "percent_off": 27
-      }
-    ]
   },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
@@ -4064,16 +4074,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 42491
-  },
-  "B0DJXN3N3L": {
-    "first_seen": "2026-12-09",
-    "first_seen_at": "2026-12-09T23:14:01+09:00",
-    "last_seen": "2026-12-11",
-    "title": "UGREEN 10000mAh Qi2認証 15W Magsafe モバイルバッテリー マグネット式 ワイヤレス充電 iPhone18Pro対応 | 強力な吸着力、PD 20W 急速充電、ワイヤレス充電＋有線充電対応、PSE技術基準適合、iPhone18Pro/17/16シリーズ マグネット対応機種に適用、PB763、黒",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 6880
   },
   "B0FYFDD1WW": {
     "first_seen": "2026-11-14",
