@@ -142,26 +142,6 @@
     "genre": "Apple製品",
     "price": 80801
   },
-  "B0FWDDXGJ4": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T03:14:24+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7 + C1X による5G モバイル通信、Face ID、一日中使えるバッテリー - シルバー",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 315300
-  },
-  "B0FX47GT7N": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T03:14:24+09:00",
-    "last_seen": "2026-12-20",
-    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 340099
-  },
   "B0HJB96X85": {
     "first_seen": "2026-11-26",
     "first_seen_at": "2026-11-26T22:13:50+09:00",
@@ -566,16 +546,6 @@
     "genre": "モバイルバッテリー",
     "price": 8386
   },
-  "B0GMX4WKYG": {
-    "first_seen": "2026-11-23",
-    "first_seen_at": "2026-11-23T16:13:07+09:00",
-    "last_seen": "2026-12-20",
-    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6280
-  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -647,16 +617,6 @@
     "genre": "充電器",
     "price": 6688
   },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-20",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
-  },
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T00:15:15+09:00",
@@ -676,16 +636,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3989
-  },
-  "B0D53VKL36": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-20",
-    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 5480
   },
   "B0DL993DZB": {
     "first_seen": "2026-12-18",
@@ -855,10 +805,10 @@
     "first_seen_at": "2026-11-30T16:14:07+09:00",
     "last_seen": "2026-12-20",
     "title": "Xiaomi Mini LED ゲーミングモニター G Pro 27i 27インチ 1152ゾーン Fast IPS 1msGTG高速応答 180Hz ピーク輝度1000nit 2560x1440 2K FreeSyncティアリング防止 sRGB100% DCI-P399% 高さ調整 VESAマウント対応 DP1.4x2、HDMI2.0x2",
-    "percent_off": 39,
+    "percent_off": 27,
     "brand": "シャオミ(Xiaomi)",
     "genre": "モニター・ディスプレイ",
-    "price": 30300
+    "price": 36306
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
@@ -1265,6 +1215,56 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0FWDDXGJ4": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T03:14:24+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7 + C1X による5G モバイル通信、Face ID、一日中使えるバッテリー - シルバー",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 315300
+  },
+  "B0FX47GT7N": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T03:14:24+09:00",
+    "last_seen": "2026-12-20",
+    "title": "11インチiPad Pro Wi‑Fi + Cellularモデル 1TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 340099
+  },
+  "B0GMX4WKYG": {
+    "first_seen": "2026-11-23",
+    "first_seen_at": "2026-11-23T16:13:07+09:00",
+    "last_seen": "2026-12-20",
+    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6280
+  },
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
+    "last_seen": "2026-12-20",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
+  "B0D53VKL36": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-20",
+    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 5480
   },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
