@@ -202,16 +202,6 @@
     "genre": "Apple製品",
     "price": 123300
   },
-  "B0GRV3B7PH": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T11:13:13+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Apple 13インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 13-inch (M4)|ダウンロード版",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 266139
-  },
   "B0DL6PS74M": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -425,16 +415,6 @@
       }
     ]
   },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
-    "last_seen": "2026-12-20",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 39,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 4186
-  },
   "B0CCJFY2V4": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T00:15:51+09:00",
@@ -444,6 +424,16 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
+  },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-20",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 36,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5586
   },
   "B0C3GTMX5M": {
     "first_seen": "2026-12-06",
@@ -547,6 +537,16 @@
     "genre": "充電器",
     "price": 1400
   },
+  "B0C5CBV6L3": {
+    "first_seen": "2026-10-30",
+    "first_seen_at": "2026-10-30T00:15:48+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Anker Prime Wall Charger (67W, 3 ports, GaN) (ブラック) | 充電器【 PD対応/PSE技術基準適合/折りたたみ式プラグ】iphone 18 / 17 Pro / 17 Pro Max 他 iPhone シリーズ MacBook Windows PC iPad Galaxy Android スマートフォン",
+    "percent_off": 47,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4500
+  },
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
     "first_seen_at": "2026-08-05T21:15:31+09:00",
@@ -556,27 +556,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 4880
-  },
-  "B09SYV3P5B": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T12:12:58+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
-    "percent_off": 44,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990,
-    "past": [
-      {
-        "first_seen": "2026-09-09",
-        "last_seen": "2026-11-21",
-        "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
-        "brand": "Anker",
-        "genre": "充電器",
-        "price": 5900,
-        "percent_off": 34
-      }
-    ]
   },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
@@ -883,36 +862,6 @@
     "genre": "スマートホーム",
     "price": 4222
   },
-  "B0GHP2D9YF": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T22:14:11+09:00",
-    "last_seen": "2026-12-20",
-    "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
-    "percent_off": 16,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 40633,
-    "past": [
-      {
-        "first_seen": "2026-10-03",
-        "last_seen": "2026-10-31",
-        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
-      },
-      {
-        "first_seen": "2026-11-20",
-        "last_seen": "2026-11-20",
-        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 40633,
-        "percent_off": 20
-      }
-    ]
-  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -1217,6 +1166,77 @@
       }
     ]
   },
+  "B0GRV3B7PH": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T11:13:13+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Apple 13インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 13-inch (M4)|ダウンロード版",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 266139
+  },
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
+    "last_seen": "2026-12-20",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4186
+  },
+  "B09SYV3P5B": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T12:12:58+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
+    "percent_off": 44,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990,
+    "past": [
+      {
+        "first_seen": "2026-09-09",
+        "last_seen": "2026-11-21",
+        "title": "Anker 736 Charger (Nano ll 100W) ブラック | (USB急速充電器 ACアダプタ) (ブラック)",
+        "brand": "Anker",
+        "genre": "充電器",
+        "price": 5900,
+        "percent_off": 34
+      }
+    ]
+  },
+  "B0GHP2D9YF": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T22:14:11+09:00",
+    "last_seen": "2026-12-20",
+    "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
+    "percent_off": 16,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 40633,
+    "past": [
+      {
+        "first_seen": "2026-10-03",
+        "last_seen": "2026-10-31",
+        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      },
+      {
+        "first_seen": "2026-11-20",
+        "last_seen": "2026-11-20",
+        "title": "【セット販売】【超小型】SwitchBot ロボット掃除機 K11+ ホワイト＋サイドブラシ（4個セット）",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 40633,
+        "percent_off": 20
+      }
+    ]
+  },
   "B0GQW7QF6T": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T11:13:13+09:00",
@@ -1236,16 +1256,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 25300
-  },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-20",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 36,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5586
   },
   "B0DZ82G6D3": {
     "first_seen": "2026-12-19",
@@ -4097,16 +4107,6 @@
         "percent_off": 30
       }
     ]
-  },
-  "B0C5CBV6L3": {
-    "first_seen": "2026-10-30",
-    "first_seen_at": "2026-10-30T00:15:48+09:00",
-    "last_seen": "2026-12-13",
-    "title": "Anker Prime Wall Charger (67W, 3 ports, GaN) (ブラック) | 充電器【 PD対応/PSE技術基準適合/折りたたみ式プラグ】iphone 18 / 17 Pro / 17 Pro Max 他 iPhone シリーズ MacBook Windows PC iPad Galaxy Android スマートフォン",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 8490
   },
   "B0CX4FKYCS": {
     "first_seen": "2026-10-10",
