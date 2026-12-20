@@ -1003,27 +1003,6 @@
     "genre": "Amazonデバイス",
     "price": 12060
   },
-  "B0C9CS34KJ": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T18:13:09+09:00",
-    "last_seen": "2026-12-20",
-    "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
-    "percent_off": 42,
-    "brand": "サンワサプライ(Sanwa Supply)",
-    "genre": "キーボード・マウス",
-    "price": 1891,
-    "past": [
-      {
-        "first_seen": "2026-09-25",
-        "last_seen": "2026-11-18",
-        "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
-        "brand": "サンワサプライ(Sanwa Supply)",
-        "genre": "キーボード・マウス",
-        "price": 1891,
-        "percent_off": 42
-      }
-    ]
-  },
   "B0FL6ZD3WL": {
     "first_seen": "2026-07-29",
     "first_seen_at": "2026-07-29T12:00:00+09:00",
@@ -1115,16 +1094,6 @@
     "genre": "キーボード・マウス",
     "price": 4136
   },
-  "B015H5YHEM": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T18:13:07+09:00",
-    "last_seen": "2026-12-20",
-    "title": "ロジクール ワイヤレスキーボード K275 ワイヤレス キーボード 無線 薄型 テンキー USB接続 Unifying windows 国内正規品",
-    "percent_off": 21,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 1900
-  },
   "B07DVC25R2": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -1144,16 +1113,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 4373
-  },
-  "B07NDLNBQ2": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T02:13:06+09:00",
-    "last_seen": "2026-12-20",
-    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
   },
   "B0GL26M6Z2": {
     "first_seen": "2026-08-21",
@@ -1185,6 +1144,47 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0C9CS34KJ": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T18:13:09+09:00",
+    "last_seen": "2026-12-20",
+    "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
+    "percent_off": 42,
+    "brand": "サンワサプライ(Sanwa Supply)",
+    "genre": "キーボード・マウス",
+    "price": 1891,
+    "past": [
+      {
+        "first_seen": "2026-09-25",
+        "last_seen": "2026-11-18",
+        "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
+        "brand": "サンワサプライ(Sanwa Supply)",
+        "genre": "キーボード・マウス",
+        "price": 1891,
+        "percent_off": 42
+      }
+    ]
+  },
+  "B015H5YHEM": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T18:13:07+09:00",
+    "last_seen": "2026-12-20",
+    "title": "ロジクール ワイヤレスキーボード K275 ワイヤレス キーボード 無線 薄型 テンキー USB接続 Unifying windows 国内正規品",
+    "percent_off": 21,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 1900
+  },
+  "B07NDLNBQ2": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T02:13:06+09:00",
+    "last_seen": "2026-12-20",
+    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
   },
   "B0GRV3B7PH": {
     "first_seen": "2026-12-19",
