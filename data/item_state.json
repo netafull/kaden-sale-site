@@ -253,26 +253,6 @@
     "genre": "Apple製品",
     "price": 564612
   },
-  "B0DZ82G6D3": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T15:14:19+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6、12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバ ッテリー - ピンク",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 119345
-  },
-  "B0F4WF4DKS": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T15:14:19+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6- ピンク + 2年延長保証 AppleCare+ for iPad(A16)",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 132144
-  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -546,6 +526,16 @@
     "genre": "モバイルバッテリー",
     "price": 8386
   },
+  "B0GMX4WKYG": {
+    "first_seen": "2026-11-23",
+    "first_seen_at": "2026-11-23T16:13:07+09:00",
+    "last_seen": "2026-12-20",
+    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "モバイルバッテリー",
+    "price": 6280
+  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -617,6 +607,16 @@
     "genre": "充電器",
     "price": 6688
   },
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
+    "last_seen": "2026-12-20",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T00:15:15+09:00",
@@ -636,6 +636,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3989
+  },
+  "B0D53VKL36": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-20",
+    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 5480
   },
   "B0DL993DZB": {
     "first_seen": "2026-12-18",
@@ -789,16 +799,6 @@
     "brand": "バッファロー",
     "genre": "SSD・メモリーカード",
     "price": 2180
-  },
-  "B0HF7N8S3H": {
-    "first_seen": "2026-12-10",
-    "first_seen_at": "2026-12-10T22:13:12+09:00",
-    "last_seen": "2026-12-20",
-    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
-    "percent_off": 24,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 12405
   },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
@@ -1216,6 +1216,36 @@
       }
     ]
   },
+  "B0DZ82G6D3": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T15:14:19+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6、12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバ ッテリー - ピンク",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 119345
+  },
+  "B0F4WF4DKS": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T15:14:19+09:00",
+    "last_seen": "2026-12-20",
+    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6- ピンク + 2年延長保証 AppleCare+ for iPad(A16)",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 132144
+  },
+  "B0HF7N8S3H": {
+    "first_seen": "2026-12-10",
+    "first_seen_at": "2026-12-10T22:13:12+09:00",
+    "last_seen": "2026-12-20",
+    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
+    "percent_off": 24,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 12405
+  },
   "B0FWDDXGJ4": {
     "first_seen": "2026-12-20",
     "first_seen_at": "2026-12-20T03:14:24+09:00",
@@ -1235,36 +1265,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 340099
-  },
-  "B0GMX4WKYG": {
-    "first_seen": "2026-11-23",
-    "first_seen_at": "2026-11-23T16:13:07+09:00",
-    "last_seen": "2026-12-20",
-    "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "モバイルバッテリー",
-    "price": 6280
-  },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-20",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
-  },
-  "B0D53VKL36": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-20",
-    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 5480
   },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
