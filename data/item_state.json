@@ -181,16 +181,6 @@
     "genre": "Apple製品",
     "price": 51919
   },
-  "B0FQFWP46C": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T08:14:14+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Apple iPhone 17 512GB (SIMフリー)：ProMotionを採用した6.3インチディスプレイ、A19チップ、グループセルフィーを一段とスマートに撮れるセンターフレームフロントカメラ、向上した耐擦傷性能、一日中使えるバッテリー；ブラック",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 186929
-  },
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
     "first_seen_at": "2026-12-16T10:14:15+09:00",
@@ -1144,6 +1134,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0FQFWP46C": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T08:14:14+09:00",
+    "last_seen": "2026-12-21",
+    "title": "Apple iPhone 17 512GB (SIMフリー)：ProMotionを採用した6.3インチディスプレイ、A19チップ、グループセルフィーを一段とスマートに撮れるセンターフレームフロントカメラ、向上した耐擦傷性能、一日中使えるバッテリー；ブラック",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 186929
   },
   "B0HF7N8S3H": {
     "first_seen": "2026-12-10",
