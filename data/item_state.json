@@ -2,7 +2,7 @@
   "B0FWDQR9JF": {
     "first_seen": "2026-12-21",
     "first_seen_at": "2026-12-21T17:13:59+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ - Nano-texture ガラス、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1 によるWi-Fi 7 + C1X による5G モバイル通信、Face ID - シルバー",
     "percent_off": 24,
     "brand": "Apple(アップル)",
@@ -12,7 +12,7 @@
   "B0FWDFGWTT": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T10:14:14+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air (M4) 用Magic Keyboard - 中国語(注音) - ブラック",
     "percent_off": 22,
     "brand": "Apple(アップル)",
@@ -42,7 +42,7 @@
   "B0FQFQDN6K": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T00:16:25+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple AirPods Pro 3 ワイヤレスイヤホン、アクティブノイズキャンセリング、ライブ翻訳、心拍センサー、補聴機能、Bluetoothヘッドホン、空間オーディオ サウンド、USB-C充電ケース、防塵性能と耐汗耐水性能、「探す」対応、Qi充電",
     "percent_off": null,
     "brand": "Apple(アップル)",
@@ -52,7 +52,7 @@
   "B0GJTW9CL8": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple AirTag（第2世代）：紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応、探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
     "percent_off": 15,
     "brand": "Apple(アップル)",
@@ -62,7 +62,7 @@
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
     "percent_off": 16,
     "brand": "Apple(アップル)",
@@ -80,10 +80,101 @@
       }
     ]
   },
+  "B0HJB1CR9Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
+  "B0HJB1RSC8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
+  "B0HJB41D4Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
+  "B0HJB8FM84": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T00:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-04",
+        "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 35400,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0HJ9TYVYH": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 44mmスターライトアルミニウムケースとサンドスポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40400
+  },
+  "B0HJ9XLDYS": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40400
+  },
+  "B0HJB11K2N": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40400
+  },
+  "B0HJB5B1SW": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル） | 44mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 40400
+  },
   "B0DL6RT3DN": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T20:16:01+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、256GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - ピンク",
     "percent_off": 14,
     "brand": "Apple(アップル)",
@@ -93,7 +184,7 @@
   "B0HJB77S18": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T17:14:16+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple Watch Series 12（GPSモデル） | 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
@@ -103,7 +194,7 @@
   "B0HJBCTPN2": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple Watch Series 12（GPSモデル） | 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L。健康 + フィットネス + 睡眠記録、心拍数、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
@@ -113,7 +204,7 @@
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "iPad(A16と第10世代)用Magic Keyboard Folio - 日本語",
     "percent_off": 8,
     "brand": "Apple(アップル)",
@@ -123,37 +214,37 @@
   "B0GQW5P438": {
     "first_seen": "2026-10-31",
     "first_seen_at": "2026-10-31T07:16:05+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
-    "percent_off": 5,
+    "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 123300
+    "price": 119800
   },
   "B0GQWJCR4K": {
     "first_seen": "2026-09-23",
     "first_seen_at": "2026-09-23T17:14:35+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
-    "percent_off": 5,
+    "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 123300
+    "price": 119800
   },
   "B0GQWSBMQ1": {
     "first_seen": "2026-10-31",
     "first_seen_at": "2026-10-31T14:16:09+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
-    "percent_off": 5,
+    "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 123300
+    "price": 119800
   },
   "B0GQW7QF6T": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T11:13:13+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 13インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
     "percent_off": 9,
     "brand": "Apple(アップル)",
@@ -163,7 +254,7 @@
   "B0GRV3B7PH": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T11:13:13+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 13インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 13-inch (M4)|ダウンロード版",
     "percent_off": 9,
     "brand": "Apple(アップル)",
@@ -173,17 +264,57 @@
   "B0GRTST8MJ": {
     "first_seen": "2026-11-24",
     "first_seen_at": "2026-11-24T10:13:28+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 2026 MacBook Pro 18コアCPU、20コアGPUのM5 Proチップ搭載ノートパソコン：AIのために設計、14.2インチLiquid Retina XDRディスプレイ、24GBユニファイドメモリ、2TBのSSDストレージ - シルバー + 3年延長 AppleCare+ for 14インチMacBook Pro(M5 Pro/M5 Max)|ダウンロード版",
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 564612
   },
+  "B0GQW2J67Z": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T22:15:06+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
+  "B0GQWFB3MV": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
+  "B0GQWWWH1T": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T10:16:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
+  "B0GQWKSTGS": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T01:14:15+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、512GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 171800
+  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 13インチiPad Air (M4) 用Magic Keyboard - 日本語 - ブラック",
     "percent_off": 5,
     "brand": "Apple(アップル)",
@@ -193,7 +324,7 @@
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
     "first_seen_at": "2026-12-16T10:14:15+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple iPhone 17 512GB (SIMフリー)：ProMotionを採用した6.3インチディスプレイ、A19チップ、グループセルフィーを一段とスマートに撮れるセンターフレームフロントカメラ、向上した耐擦傷性能、一日中使えるバッテリー；ラベンダー",
     "percent_off": 5,
     "brand": "Apple(アップル)",
@@ -203,17 +334,89 @@
   "B0GR1NTKL9": {
     "first_seen": "2026-11-24",
     "first_seen_at": "2026-11-24T10:13:28+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 2026 MacBook Pro 18コアCPU、20コアGPUのM5 Proチップ搭載ノートパソコン：AIのために設計、14.2インチLiquid Retina XDRディスプレイ、24GBユニファイドメモリ、2TBのSSDストレージ - シルバー",
     "percent_off": 6,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 516812
   },
+  "B0GQWBTXPR": {
+    "first_seen": "2026-10-26",
+    "first_seen_at": "2026-10-26T22:25:29+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 220092
+  },
+  "B0GQWDVY5Q": {
+    "first_seen": "2026-11-05",
+    "first_seen_at": "2026-11-05T15:16:13+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — パープル",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 220092
+  },
+  "B0GQWKGNFD": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T00:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 220092,
+    "past": [
+      {
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-12-01",
+        "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 218800,
+        "percent_off": 6
+      }
+    ]
+  },
+  "B0GQWRP5BZ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T00:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 220092,
+    "past": [
+      {
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-12-06",
+        "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 218800,
+        "percent_off": 6
+      }
+    ]
+  },
+  "B0GRTLBY1V": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — パープル + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 234893
+  },
   "B0GRTP18HB": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 6,
     "brand": "Apple(アップル)",
@@ -223,7 +426,7 @@
   "B0GRTQ9N6X": {
     "first_seen": "2026-11-11",
     "first_seen_at": "2026-11-11T15:15:38+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 6,
     "brand": "Apple(アップル)",
@@ -233,7 +436,7 @@
   "B0GRTRCX5R": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 6,
     "brand": "Apple(アップル)",
@@ -243,7 +446,7 @@
   "B0GRTPSDTP": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 2026 MacBook Air M5チップ搭載13インチノートブック：AIとApple Intelligence、13.6インチLiquid Retinaディスプレイ、16GBユニファイドメモリ、512GB SSD、12MPセンターフレームカメラ、Touch ID - シルバー + 3年延長 AppleCare+ for 13インチMacBook Air(M5)|ダウンロード版",
     "percent_off": 6,
     "brand": "Apple(アップル)",
@@ -253,7 +456,7 @@
   "B0GRTHM63D": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 5,
     "brand": "Apple(アップル)",
@@ -263,7 +466,7 @@
   "B0GRTX5F2S": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 5,
     "brand": "Apple(アップル)",
@@ -273,7 +476,7 @@
   "B0GRTXC9Q2": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 5,
     "brand": "Apple(アップル)",
@@ -283,7 +486,7 @@
   "B0F6WBD45J": {
     "first_seen": "2026-12-16",
     "first_seen_at": "2026-12-16T21:14:13+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "【Amazon.co.jp限定】 ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 エージング音源セット ブラック ダイナミック カナル型 TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
     "percent_off": 41,
     "brand": "ゼンハイザー(Sennheiser)",
@@ -301,35 +504,35 @@
       }
     ]
   },
+  "B0DLGJCTPK": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T21:13:11+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
+    "percent_off": 36,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 11490
+  },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T15:15:01+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Soundcore Q30i ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
     "percent_off": 10,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 8990
   },
-  "B0FL2H6GJ5": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T21:14:23+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ミッドナイトバイオレット",
-    "percent_off": 18,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 32300
-  },
   "B0FL2HYBGJ": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
-    "percent_off": 18,
+    "percent_off": 23,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
-    "price": 48450,
+    "price": 45900,
     "past": [
       {
         "first_seen": "2026-09-23",
@@ -342,10 +545,20 @@
       }
     ]
   },
+  "B0FCSGGHLL": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 30600
+  },
   "B0BVKR35GS": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T19:14:04+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Nano Power Bank (12W, Built-In Lightning Connector) パープル | モバイルバッテリー 5K 5000mAh 小型 軽量 コンパクト lightning【MFi認証済/PowerIQ搭載/ライトニング端子一体型】 iPhone 14 シリーズ",
     "percent_off": null,
     "brand": "Anker",
@@ -366,18 +579,18 @@
   "B0CCJDKZZ8": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T21:13:13+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) グリーン | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0DNLRYJ9X": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ピンク | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+  "B0CCJFF6ZB": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T02:14:07+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) グレイッシュブルー | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
@@ -386,7 +599,7 @@
   "B0F6NC41DZ": {
     "first_seen": "2026-08-06",
     "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
     "percent_off": 36,
     "brand": "UGREEN",
@@ -396,7 +609,7 @@
   "B0C3GTMX5M": {
     "first_seen": "2026-12-06",
     "first_seen_at": "2026-12-06T14:13:27+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN 100W モバイルバッテリー 20000mAh 大容量 3ポート USB-C×2Type-A×1 iPhone 18 Pro/Duo対応 | 急速充電対応 PD・PPS 2.0 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone 18 Duo/17/16/15シリーズなど/スマホ/ノートPC/出張/防災/旅行対応 PB720【VGP2024受賞】",
     "percent_off": 36,
     "brand": "UGREEN",
@@ -417,7 +630,7 @@
   "B0CX4C1TVK": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ブラック 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
     "percent_off": null,
     "brand": "Anker",
@@ -427,7 +640,7 @@
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T23:14:01+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN 10000mAh Qi2認証 15W Magsafe モバイルバッテリー マグネット式 ワイヤレス充電 iPhone18Pro対応 | 強力な吸着力、PD 20W 急速充電、ワイヤレス充電＋有線充電対応、PSE技術基準適合、iPhone18Pro/17/16シリーズ マグネット対応機種に適用、PB763、黒",
     "percent_off": 32,
     "brand": "UGREEN",
@@ -437,7 +650,7 @@
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
     "first_seen_at": "2026-08-29T03:42:48+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN 145W モバイルバッテリー 20000mAh USB-Cケーブル内蔵 2C1A 多ポート | 3台同時充電可能 残量表示ディスプレイ搭載急速充電対応 パススルー/低電流モード PSE技術基準適合 MacBook/iPhone17シリーズなど/スマホ/ノートPC/出張/防災/旅行に対応 PB551",
     "percent_off": 30,
     "brand": "UGREEN",
@@ -447,7 +660,7 @@
   "B0CQY7SRTY": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T23:13:36+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
     "percent_off": null,
     "brand": "Anker",
@@ -468,7 +681,7 @@
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T16:13:07+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "CIO 半固体 モバイルバッテリー 35W USB-C×2 USB-A×1 10000mAh SMARTCOBY Pro SLIM SS (ブラック) | 薄型軽量,MacBook対応, WindowsノートPC対応, iPhone対応, 機内持ち込み, パススルー充電対応",
     "percent_off": null,
     "brand": "CIO",
@@ -478,7 +691,7 @@
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
     "percent_off": 47,
     "brand": "Belkin",
@@ -488,37 +701,37 @@
   "B0CMQK8CMJ": {
     "first_seen": "2026-08-05",
     "first_seen_at": "2026-08-05T21:15:31+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
     "percent_off": 45,
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 4880
   },
-  "B0D53WHQD6": {
-    "first_seen": "2026-09-01",
-    "first_seen_at": "2026-09-01T22:14:34+09:00",
-    "last_seen": "2026-12-21",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ホワイト) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
-  },
   "B0D53Z4WX3": {
     "first_seen": "2026-10-25",
     "first_seen_at": "2026-10-25T22:14:38+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "CIO NovaPort TRIOⅡ 65W 3C PD急速充電器 USB-C×3 3台同時充電 軽量 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
     "percent_off": null,
     "brand": "CIO",
     "genre": "充電器",
     "price": 6688
   },
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
     "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
     "percent_off": 39,
     "brand": "Anker",
@@ -528,7 +741,7 @@
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T00:15:15+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker PowerPort III Nano 20W ブラック | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
     "percent_off": 39,
     "brand": "Anker",
@@ -538,7 +751,7 @@
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
     "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
     "percent_off": 39,
     "brand": "Anker",
@@ -548,7 +761,7 @@
   "B0D53VKL36": {
     "first_seen": "2026-07-29",
     "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
     "percent_off": null,
     "brand": "CIO",
@@ -558,7 +771,7 @@
   "B0DL993DZB": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T07:13:30+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
     "percent_off": 34,
     "brand": "UGREEN",
@@ -579,18 +792,18 @@
   "B091BGMKYS": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN Nexode 65W 急速 充電器 最大65W出力 USB-C *2とUSB-A*1 PD3.0/PPS 5A/QC3.0 | 折り畳み式 GaNII iPhone18 Pro/Pro Max/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術[2022レッド・ドット・デザイン賞]",
     "percent_off": 32,
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 2979
   },
-  "B0D8S1G53W": {
+  "B0D8RSX6W2": {
     "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T22:14:58+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Anker MagGo Wireless Charger (Stand) ホワイト | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
+    "first_seen_at": "2026-11-20T00:15:39+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
     "percent_off": null,
     "brand": "Anker",
     "genre": "充電器",
@@ -599,7 +812,7 @@
   "B0G64NF1FQ": {
     "first_seen": "2026-09-16",
     "first_seen_at": "2026-09-16T01:14:30+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN Air 急速充電器 45W Type-C 薄型設計 当社比67%小型化超薄モデル PD3.0/PPS/QC4/SCP対応 折り畳み式 | USB-C 新生代GaNInfinity™チップ＋UGREEN独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
     "percent_off": 30,
     "brand": "UGREEN",
@@ -609,7 +822,7 @@
   "B06ZXXQGZ8": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T00:16:25+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker PowerPort 2 Elite (USB充電器 24W 2ポート) | 【PSE認証済/PowerIQ搭載/折りたたみ式プラグ搭載】iPhone&Android各種対応",
     "percent_off": 28,
     "brand": "Anker",
@@ -619,7 +832,7 @@
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
     "percent_off": 25,
     "brand": "UGREEN",
@@ -629,7 +842,7 @@
   "B0DBL3TMRH": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T13:12:56+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker Charger (25W) ブルー | USB-C 急速充電器 【USB PD 対応/PSE技術基準適合/PPS規格対応】Galaxy S24 / iPhone 16 / iPad 各種 その他機器対応",
     "percent_off": 23,
     "brand": "Anker",
@@ -639,7 +852,7 @@
   "B0DMN885ZF": {
     "first_seen": "2026-12-21",
     "first_seen_at": "2026-12-21T23:13:00+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "UGREEN 45W USB-C 急速充電器 Type-C PD GaNⅡ充電器 PSE適合タイプc充電器 PD/PPS/SCP/QC3.0 | MacBook PD対応 iphone17/15/14/13/12 iPad Galaxy Android スマートフォン ノートPC 各機種対応",
     "percent_off": null,
     "brand": "UGREEN",
@@ -660,7 +873,7 @@
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Anker MagGo Wireless Charging Station (Foldable 3-in-1) ブラック ワイヤレス充電器 折りたたみ | ワイヤレス充電器/旅行/持ち運び 充電器/magsafe充電器/apple watch 充電器 / Qi2 15W / magsafe対応/Airpods充電/iPhone 18 / 17 / 16 / 15シリーズ",
     "percent_off": null,
     "brand": "Anker",
@@ -670,7 +883,7 @@
   "B09378JC6B": {
     "first_seen": "2026-12-21",
     "first_seen_at": "2026-12-21T13:13:22+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "【Amazon.co.jp限定】 バッファロー microSD 128GB 100MB/s U1 V10 A1 RMSD-128U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
     "percent_off": 25,
     "brand": "バッファロー",
@@ -680,7 +893,7 @@
   "B0HF7N8S3H": {
     "first_seen": "2026-12-10",
     "first_seen_at": "2026-12-10T22:13:12+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 64GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE064G (× 5)",
     "percent_off": 24,
     "brand": "KIOXIA",
@@ -690,17 +903,17 @@
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:14:07+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "Xiaomi Mini LED ゲーミングモニター G Pro 27i 27インチ 1152ゾーン Fast IPS 1msGTG高速応答 180Hz ピーク輝度1000nit 2560x1440 2K FreeSyncティアリング防止 sRGB100% DCI-P399% 高さ調整 VESAマウント対応 DP1.4x2、HDMI2.0x2",
-    "percent_off": 27,
+    "percent_off": 39,
     "brand": "シャオミ(Xiaomi)",
     "genre": "モニター・ディスプレイ",
-    "price": 36306
+    "price": 30404
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
     "percent_off": 30,
     "brand": "LG",
@@ -721,7 +934,7 @@
   "B0F2DW782K": {
     "first_seen": "2026-12-15",
     "first_seen_at": "2026-12-15T00:13:52+09:00",
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "title": "【Amazon.co.jp限定】Dell SE2225HM-A 21.5インチ モニター | 5年保証/FHD/VA,非光沢/HDMI1.4x1,VGAx1/傾き調整",
     "percent_off": 21,
     "brand": "Dell",
@@ -739,6 +952,412 @@
       }
     ]
   },
+  "B0F7X3VJ99": {
+    "first_seen": "2026-08-02",
+    "first_seen_at": "2026-08-02T11:33:18+09:00",
+    "last_seen": "2026-12-22",
+    "title": "IODATA GigaCrysta ゲーミングモニター 27型 WQHD 200Hz MiniLED (HDMI/DP) EX-GDQ271JLAQ | 量子ドット, HDR1000, 0.9ms, 無輝点保証",
+    "percent_off": 17,
+    "brand": "アイオーデータ",
+    "genre": "モニター・ディスプレイ",
+    "price": 49800
+  },
+  "B0FPF1HGT8": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Dell S2725DC 27インチ モニター | 無輝点3年保証/QHD/IPS,非光沢/USB-Cx1,HDMIx1,DP1.4x1/sRGB 99%/縦横回転,高さ調整/1ms,144Hz/AMD FreeSync/内蔵スピーカー",
+    "percent_off": 14,
+    "brand": "Dell",
+    "genre": "モニター・ディスプレイ",
+    "price": 29980
+  },
+  "B09KCGK8NK": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T00:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "SwitchBot LED テープライト Alexa RGB - 調光調色 マルチカラー 1600万色 ledテープ ライト 5m 音楽連動 切断可能 | 【Works with Alexa 認定】スイッチボットWi-Fi & Bluetooth 音声対応 間接照明 切断可能 Google Home IFTTT イフト Siri SmartThingsに対応 ハロウィン クリスマス パーティー 飾り",
+    "percent_off": 14,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 2980,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "SwitchBot LED テープライト Alexa RGB - 調光調色 マルチカラー 1600万色 ledテープ ライト 5m 音楽連動 切断可能 | 【Works with Alexa 認定】スイッチボットWi-Fi & Bluetooth 音声対応 間接照明 切断可能 Google Home IFTTT イフト Siri SmartThingsに対応 ハロウィン クリスマス パーティー 飾り",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
+  },
+  "B0DQ7MJ8P3": {
+    "first_seen": "2026-08-22",
+    "first_seen_at": "2026-08-22T00:50:58+09:00",
+    "last_seen": "2026-12-22",
+    "title": "HUAWEI WATCH D2 ウェアラブル血圧計LCA-B10:ブラック",
+    "percent_off": 31,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 41591
+  },
+  "B0GJSCGFTP": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T14:15:16+09:00",
+    "last_seen": "2026-12-22",
+    "title": "HUAWEI Band 11 Pro GPS搭載 スマートウォッチ 薄型軽量 睡眠管理 大画面 心拍数 ロングバッテリー LINE通知 ブラック | iPhone対応 android対応 8.99mm/18g薄型軽量ボディ 2000nits高輝度 1.62インチ画面 24時間睡眠管理 ランニングモード 健康/情緒モニタリング ランニング 防水",
+    "percent_off": 25,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 8950
+  },
+  "B0G529YNFK": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
+    "percent_off": null,
+    "brand": "Amazfit",
+    "genre": "スマートウォッチ",
+    "price": 28900,
+    "past": [
+      {
+        "first_seen": "2026-09-05",
+        "last_seen": "2026-11-04",
+        "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
+      }
+    ]
+  },
+  "B0BWF35J1G": {
+    "first_seen": "2026-10-15",
+    "first_seen_at": "2026-10-15T14:15:44+09:00",
+    "last_seen": "2026-12-22",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 51082
+  },
+  "B0HF4QH3DH": {
+    "first_seen": "2026-12-18",
+    "first_seen_at": "2026-12-18T21:14:02+09:00",
+    "last_seen": "2026-12-22",
+    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 43mm DLC Ti/Black",
+    "percent_off": 10,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 170100
+  },
+  "B0HF4BLG1Y": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T09:14:26+09:00",
+    "last_seen": "2026-12-22",
+    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 154618
+  },
+  "B0HHD7GHG3": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T21:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "GARMIN(ガーミン) vivoactive 6 French Gray フィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 43159
+  },
+  "B0H8PKFJG4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-22",
+    "title": "RayNeo GT AR/XRグラス 201インチ 120Hz Native 3DoF Dolby Vision対応 68g | 201インチ大画面と120Hzの滑らかな映像。Native 3DoF、Dolby Vision、1200nitsに対応した次世代AR/XRグラス。",
+    "percent_off": 24,
+    "brand": "RayNeo",
+    "genre": "XR・ARグラス",
+    "price": 40097
+  },
+  "B0H8PRL8F2": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-22",
+    "title": "RayNeo GT Max AR/XRグラス 267インチ 59° FOV Native 3DoF、B&Oサウンド | Dolby Vision対応ビデオディスプレイグラス、1200nits、120Hz、デュアルチップ、3D、iPhone 17/16/15、Android、Mac/PC、Switch 1/2、PS5、Steam Deck、M（IPD 64～67mm）",
+    "percent_off": 15,
+    "brand": "RayNeo",
+    "genre": "XR・ARグラス",
+    "price": 57782
+  },
+  "B0HKS1C2MZ": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-22",
+    "title": "RayNeo GT MAX ARグラス 267インチ大画面・59°広視野角・ネイティブ3DoF対応 | Dolby Vision対応・B&Oサウンド搭載。3D映像、Vision 4000＋Zone 360に対応。iPhone、Android、iPad、Mac/PC、Nintendo Switch、PS5で楽しめる。",
+    "percent_off": 15,
+    "brand": "RayNeo",
+    "genre": "XR・ARグラス",
+    "price": 57782
+  },
+  "B0GSHC4PWG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-22",
+    "title": "【New】Amazon Fire TV Stick 4K | 4Kの高画質ストリーミング | 新しいFire TVリモコン付属 | ストリーミングメディアプレイヤー",
+    "percent_off": 38,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 6980
+  },
+  "B0C9CS34KJ": {
+    "first_seen": "2026-12-04",
+    "first_seen_at": "2026-12-04T18:13:09+09:00",
+    "last_seen": "2026-12-22",
+    "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
+    "percent_off": 42,
+    "brand": "サンワサプライ(Sanwa Supply)",
+    "genre": "キーボード・マウス",
+    "price": 1891,
+    "past": [
+      {
+        "first_seen": "2026-09-25",
+        "last_seen": "2026-11-18",
+        "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
+        "brand": "サンワサプライ(Sanwa Supply)",
+        "genre": "キーボード・マウス",
+        "price": 1891,
+        "percent_off": 42
+      }
+    ]
+  },
+  "B0FL6ZD3WL": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "エレコム ワイヤレスキーボード Precisionist プレシジョニスト Bluetooth 無線2.4GHz マルチペアリング4台 充電式 薄型パンタグラフ式 フルサイズ ブラック TK-PN10FMPABK",
+    "percent_off": 42,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 5210
+  },
+  "B0FL77NZXM": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "エレコム ワイヤレスキーボード Precisionist プレシジョニスト Bluetooth 無線2.4GHz マルチペアリング4台 充電式 薄型パンタグラフ式 ミニサイズ ブラック TK-PN1075MPABK",
+    "percent_off": 40,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 4760
+  },
+  "B07PJW2X2F": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "エレコム ワイヤレスキーボード メンブレン 薄型 フルキーボード テンキー ブラック TK-FDM110TXBK",
+    "percent_off": 37,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1700
+  },
+  "B0F1FD99K8": {
+    "first_seen": "2026-09-25",
+    "first_seen_at": "2026-09-25T22:14:49+09:00",
+    "last_seen": "2026-12-22",
+    "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
+    "percent_off": 35,
+    "brand": "Razer(レイザー)",
+    "genre": "キーボード・マウス",
+    "price": 17409
+  },
+  "B0FJRCJ1SN": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "【リニューアル】 エレコム ワイヤレスマウス 静音 充電式 OSMOD Six Bluetooth 無線2.4GHz両対応 2台まで接続 マルチペアリング 6ボタン ブラック M-MY35MBSABK",
+    "percent_off": 33,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2690
+  },
+  "B0GL26M6Z2": {
+    "first_seen": "2026-08-21",
+    "first_seen_at": "2026-08-21T12:19:55+09:00",
+    "last_seen": "2026-12-22",
+    "title": "エレコム ワイヤレスキーボード 静音 フルサイズ テンキー付 無線2.4GHz Windows macOS ChromeOS メンブレン式 ブラック TK-QT11FDMABK",
+    "percent_off": 24,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2420
+  },
+  "B0BFDQG4T6": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-22",
+    "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
+    "percent_off": 23,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 927,
+    "past": [
+      {
+        "first_seen": "2026-11-10",
+        "last_seen": "2026-11-11",
+        "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 42
+      }
+    ]
+  },
+  "B0BKPL1VKW": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T21:14:48+09:00",
+    "last_seen": "2026-12-22",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4136
+  },
+  "B00FJ0GDLQ": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T01:13:04+09:00",
+    "last_seen": "2026-12-22",
+    "title": "エレコム USB キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード 1000万回高耐久 PlayStation4 対応 ブラック TK-FDM063TBK",
+    "percent_off": 22,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2090,
+    "past": [
+      {
+        "first_seen": "2026-09-26",
+        "last_seen": "2026-11-21",
+        "title": "エレコム USB キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード 1000万回高耐久 PlayStation4 対応 ブラック TK-FDM063TBK",
+        "brand": "エレコム(ELECOM)",
+        "genre": "キーボード・マウス",
+        "price": 2090,
+        "percent_off": 22
+      }
+    ]
+  },
+  "B015H5YHEM": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T18:13:07+09:00",
+    "last_seen": "2026-12-22",
+    "title": "ロジクール ワイヤレスキーボード K275 ワイヤレス キーボード 無線 薄型 テンキー USB接続 Unifying windows 国内正規品",
+    "percent_off": 21,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 1900
+  },
+  "B07DVC25R2": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ブラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
+    "percent_off": 18,
+    "brand": "Logicool G(ロジクール G)",
+    "genre": "キーボード・マウス",
+    "price": 4700
+  },
+  "B09Q643NPM": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T21:13:11+09:00",
+    "last_seen": "2026-12-22",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650LRO ラージ ローズ M650 国内正規品 | 手の大きめな方向け、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650L",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 3845
+  },
+  "B0CJR8Y56J": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4373
+  },
+  "B07NDLNBQ2": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T02:13:06+09:00",
+    "last_seen": "2026-12-22",
+    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
+  },
+  "B0H33R2TL2": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T02:13:30+09:00",
+    "last_seen": "2026-12-22",
+    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JBLNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ブルー",
+    "percent_off": 27,
+    "brand": "NINJA",
+    "genre": "エアフライヤー",
+    "price": 18000,
+    "past": [
+      {
+        "first_seen": "2026-11-15",
+        "last_seen": "2026-11-17",
+        "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JBLNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ブルー",
+        "brand": "NINJA",
+        "genre": "エアフライヤー",
+        "price": 18000,
+        "percent_off": 27
+      }
+    ]
+  },
+  "B0FL2H6GJ5": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T21:14:23+09:00",
+    "last_seen": "2026-12-21",
+    "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ミッドナイトバイオレット",
+    "percent_off": 18,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 32300
+  },
+  "B0DNLRYJ9X": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-21",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ピンク | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990
+  },
+  "B0D53WHQD6": {
+    "first_seen": "2026-09-01",
+    "first_seen_at": "2026-09-01T22:14:34+09:00",
+    "last_seen": "2026-12-21",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ホワイト) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6589
+  },
+  "B0D8S1G53W": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T22:14:58+09:00",
+    "last_seen": "2026-12-21",
+    "title": "Anker MagGo Wireless Charger (Stand) ホワイト | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990
+  },
   "B0FLC2Y42B": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T00:13:17+09:00",
@@ -748,16 +1367,6 @@
     "brand": "アイオーデータ",
     "genre": "モニター・ディスプレイ",
     "price": 16180
-  },
-  "B0F7X3VJ99": {
-    "first_seen": "2026-08-02",
-    "first_seen_at": "2026-08-02T11:33:18+09:00",
-    "last_seen": "2026-12-21",
-    "title": "IODATA GigaCrysta ゲーミングモニター 27型 WQHD 200Hz MiniLED (HDMI/DP) EX-GDQ271JLAQ | 量子ドット, HDR1000, 0.9ms, 無輝点保証",
-    "percent_off": 17,
-    "brand": "アイオーデータ",
-    "genre": "モニター・ディスプレイ",
-    "price": 49800
   },
   "B0GHP2D9YF": {
     "first_seen": "2026-12-11",
@@ -789,209 +1398,6 @@
       }
     ]
   },
-  "B0DQ7MJ8P3": {
-    "first_seen": "2026-08-22",
-    "first_seen_at": "2026-08-22T00:50:58+09:00",
-    "last_seen": "2026-12-21",
-    "title": "HUAWEI WATCH D2 ウェアラブル血圧計LCA-B10:ブラック",
-    "percent_off": 21,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 47329
-  },
-  "B0G529YNFK": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
-    "percent_off": null,
-    "brand": "Amazfit",
-    "genre": "スマートウォッチ",
-    "price": 28900,
-    "past": [
-      {
-        "first_seen": "2026-09-05",
-        "last_seen": "2026-11-04",
-        "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
-  },
-  "B0BWF35J1G": {
-    "first_seen": "2026-10-15",
-    "first_seen_at": "2026-10-15T14:15:44+09:00",
-    "last_seen": "2026-12-21",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 53445
-  },
-  "B0HF4QH3DH": {
-    "first_seen": "2026-12-18",
-    "first_seen_at": "2026-12-18T21:14:02+09:00",
-    "last_seen": "2026-12-21",
-    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 43mm DLC Ti/Black",
-    "percent_off": 10,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 170100
-  },
-  "B0HF4BLG1Y": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T09:14:26+09:00",
-    "last_seen": "2026-12-21",
-    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 154618
-  },
-  "B0HHD7GHG3": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T21:14:05+09:00",
-    "last_seen": "2026-12-21",
-    "title": "GARMIN(ガーミン) vivoactive 6 French Gray フィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 43159
-  },
-  "B0H8PKFJG4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-21",
-    "title": "RayNeo GT AR/XRグラス 201インチ 120Hz Native 3DoF Dolby Vision対応 68g | 201インチ大画面と120Hzの滑らかな映像。Native 3DoF、Dolby Vision、1200nitsに対応した次世代AR/XRグラス。",
-    "percent_off": 24,
-    "brand": "RayNeo",
-    "genre": "XR・ARグラス",
-    "price": 40097
-  },
-  "B0H8PRL8F2": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-21",
-    "title": "RayNeo GT Max AR/XRグラス 267インチ 59° FOV Native 3DoF、B&Oサウンド | Dolby Vision対応ビデオディスプレイグラス、1200nits、120Hz、デュアルチップ、3D、iPhone 17/16/15、Android、Mac/PC、Switch 1/2、PS5、Steam Deck、M（IPD 64～67mm）",
-    "percent_off": 15,
-    "brand": "RayNeo",
-    "genre": "XR・ARグラス",
-    "price": 57782
-  },
-  "B0HKS1C2MZ": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-21",
-    "title": "RayNeo GT MAX ARグラス 267インチ大画面・59°広視野角・ネイティブ3DoF対応 | Dolby Vision対応・B&Oサウンド搭載。3D映像、Vision 4000＋Zone 360に対応。iPhone、Android、iPad、Mac/PC、Nintendo Switch、PS5で楽しめる。",
-    "percent_off": 15,
-    "brand": "RayNeo",
-    "genre": "XR・ARグラス",
-    "price": 57782
-  },
-  "B0GSHC4PWG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-21",
-    "title": "【New】Amazon Fire TV Stick 4K | 4Kの高画質ストリーミング | 新しいFire TVリモコン付属 | ストリーミングメディアプレイヤー",
-    "percent_off": 24,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 8665
-  },
-  "B0C9CS34KJ": {
-    "first_seen": "2026-12-04",
-    "first_seen_at": "2026-12-04T18:13:09+09:00",
-    "last_seen": "2026-12-21",
-    "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
-    "percent_off": 42,
-    "brand": "サンワサプライ(Sanwa Supply)",
-    "genre": "キーボード・マウス",
-    "price": 1891,
-    "past": [
-      {
-        "first_seen": "2026-09-25",
-        "last_seen": "2026-11-18",
-        "title": "サンワサプライ(Sanwa Supply) ワイヤレスキーボード SKB-WL39BK",
-        "brand": "サンワサプライ(Sanwa Supply)",
-        "genre": "キーボード・マウス",
-        "price": 1891,
-        "percent_off": 42
-      }
-    ]
-  },
-  "B0FL6ZD3WL": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "エレコム ワイヤレスキーボード Precisionist プレシジョニスト Bluetooth 無線2.4GHz マルチペアリング4台 充電式 薄型パンタグラフ式 フルサイズ ブラック TK-PN10FMPABK",
-    "percent_off": 36,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 5790
-  },
-  "B0F1FD99K8": {
-    "first_seen": "2026-09-25",
-    "first_seen_at": "2026-09-25T22:14:49+09:00",
-    "last_seen": "2026-12-21",
-    "title": "ラピッドトリガー 搭載 Razer レイザー Huntsman V3 Pro Mini JP (White Edition) ラピッドトリガーと調整可能なアクチュエーション搭載のアナログ ゲーミングキーボード アナログオプティカルスイッチ 調整可能なアクチュエーション 押下圧 40G 日本語配列 ハンツマン ブイスリー プロ ミニ ジェイピー ホワイト エディション【日本正規代理店保証品】",
-    "percent_off": 35,
-    "brand": "Razer(レイザー)",
-    "genre": "キーボード・マウス",
-    "price": 17409
-  },
-  "B0FL77NZXM": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "エレコム ワイヤレスキーボード Precisionist プレシジョニスト Bluetooth 無線2.4GHz マルチペアリング4台 充電式 薄型パンタグラフ式 ミニサイズ ブラック TK-PN1075MPABK",
-    "percent_off": 34,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 5290
-  },
-  "B07PJW2X2F": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "エレコム ワイヤレスキーボード メンブレン 薄型 フルキーボード テンキー ブラック TK-FDM110TXBK",
-    "percent_off": 29,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1899
-  },
-  "B0FJRCJ1SN": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "【リニューアル】 エレコム ワイヤレスマウス 静音 充電式 OSMOD Six Bluetooth 無線2.4GHz両対応 2台まで接続 マルチペアリング 6ボタン ブラック M-MY35MBSABK",
-    "percent_off": 25,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2990
-  },
-  "B0BFDQG4T6": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-21",
-    "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
-    "percent_off": 23,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 927,
-    "past": [
-      {
-        "first_seen": "2026-11-10",
-        "last_seen": "2026-11-11",
-        "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 42
-      }
-    ]
-  },
   "B0BKPLSSBZ": {
     "first_seen": "2026-12-13",
     "first_seen_at": "2026-12-13T23:13:46+09:00",
@@ -1010,108 +1416,6 @@
         "genre": "キーボード・マウス",
         "price": 4364,
         "percent_off": 17
-      }
-    ]
-  },
-  "B00FJ0GDLQ": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T01:13:04+09:00",
-    "last_seen": "2026-12-21",
-    "title": "エレコム USB キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード 1000万回高耐久 PlayStation4 対応 ブラック TK-FDM063TBK",
-    "percent_off": 22,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2090,
-    "past": [
-      {
-        "first_seen": "2026-09-26",
-        "last_seen": "2026-11-21",
-        "title": "エレコム USB キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード 1000万回高耐久 PlayStation4 対応 ブラック TK-FDM063TBK",
-        "brand": "エレコム(ELECOM)",
-        "genre": "キーボード・マウス",
-        "price": 2090,
-        "percent_off": 22
-      }
-    ]
-  },
-  "B015H5YHEM": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T18:13:07+09:00",
-    "last_seen": "2026-12-21",
-    "title": "ロジクール ワイヤレスキーボード K275 ワイヤレス キーボード 無線 薄型 テンキー USB接続 Unifying windows 国内正規品",
-    "percent_off": 21,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 1900
-  },
-  "B07DVC25R2": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ブラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
-    "percent_off": 18,
-    "brand": "Logicool G(ロジクール G)",
-    "genre": "キーボード・マウス",
-    "price": 4700
-  },
-  "B09Q643NPM": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T21:13:11+09:00",
-    "last_seen": "2026-12-21",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650LRO ラージ ローズ M650 国内正規品 | 手の大きめな方向け、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650L",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 3845
-  },
-  "B0CJR8Y56J": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4373
-  },
-  "B07NDLNBQ2": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T02:13:06+09:00",
-    "last_seen": "2026-12-21",
-    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
-  },
-  "B0GL26M6Z2": {
-    "first_seen": "2026-08-21",
-    "first_seen_at": "2026-08-21T12:19:55+09:00",
-    "last_seen": "2026-12-21",
-    "title": "エレコム ワイヤレスキーボード 静音 フルサイズ テンキー付 無線2.4GHz Windows macOS ChromeOS メンブレン式 ブラック TK-QT11FDMABK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2690
-  },
-  "B0H33R2TL2": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T02:13:30+09:00",
-    "last_seen": "2026-12-21",
-    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JBLNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ブルー",
-    "percent_off": 27,
-    "brand": "NINJA",
-    "genre": "エアフライヤー",
-    "price": 18000,
-    "past": [
-      {
-        "first_seen": "2026-11-15",
-        "last_seen": "2026-11-17",
-        "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JBLNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ブルー",
-        "brand": "NINJA",
-        "genre": "エアフライヤー",
-        "price": 18000,
-        "percent_off": 27
       }
     ]
   },
@@ -1287,16 +1591,6 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
-  },
   "B0GF26RSYQ": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -1316,16 +1610,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 4222
-  },
-  "B0BKPL1VKW": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T21:14:48+09:00",
-    "last_seen": "2026-12-21",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 22,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4136
   },
   "B07D3GRQC8": {
     "first_seen": "2026-08-07",
@@ -1347,26 +1631,6 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
-  "B0FCSGGHLL": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
-    "percent_off": 18,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 32300
-  },
-  "B0DLGJCTPK": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T21:13:11+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
-    "percent_off": null,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 17990
-  },
   "B0GGYV99SR": {
     "first_seen": "2026-12-05",
     "first_seen_at": "2026-12-05T08:14:41+09:00",
@@ -1386,26 +1650,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 1840
-  },
-  "B0D8RSX6W2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T00:15:39+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990
-  },
-  "B0GJSCGFTP": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T14:15:16+09:00",
-    "last_seen": "2026-12-21",
-    "title": "HUAWEI Band 11 Pro GPS搭載 スマートウォッチ 薄型軽量 睡眠管理 大画面 心拍数 ロングバッテリー LINE通知 ブラック | iPhone対応 android対応 8.99mm/18g薄型軽量ボディ 2000nits高輝度 1.62インチ画面 24時間睡眠管理 ランニングモード 健康/情緒モニタリング ランニング 防水",
-    "percent_off": 25,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 8950
   },
   "B0GQZVG4MD": {
     "first_seen": "2026-11-10",
@@ -3800,16 +4044,6 @@
       }
     ]
   },
-  "B0CCJFF6ZB": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T02:14:07+09:00",
-    "last_seen": "2026-12-15",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) グレイッシュブルー | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990
-  },
   "B0DFYCSRB2": {
     "first_seen": "2026-11-11",
     "first_seen_at": "2026-11-11T00:14:56+09:00",
@@ -4589,36 +4823,6 @@
     "genre": "Apple製品",
     "price": 28000
   },
-  "B0HJB41D4Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 38600
-  },
-  "B0HJ9XLDYS": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43600
-  },
-  "B0HJB11K2N": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43600
-  },
   "B0HM6V6KBK": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T01:14:13+09:00",
@@ -4679,16 +4883,6 @@
     "genre": "Apple製品",
     "price": 52001
   },
-  "B0HJB1CR9Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 38600
-  },
   "B0GMWY26HF": {
     "first_seen": "2026-11-29",
     "first_seen_at": "2026-11-29T23:14:05+09:00",
@@ -4708,16 +4902,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 5490
-  },
-  "B0HJB1RSC8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-11",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 38600
   },
   "B0HJB9GLPB": {
     "first_seen": "2026-11-20",
@@ -5493,7 +5677,8 @@
     "percent_off": 24,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 18000
+    "price": 18000,
+    "archived": true
   },
   "B0FQG1QPLW": {
     "first_seen": "2026-11-27",
@@ -5503,7 +5688,8 @@
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 145900
+    "price": 145900,
+    "archived": true
   },
   "B0FQFLWSWZ": {
     "first_seen": "2026-11-27",
@@ -5513,7 +5699,8 @@
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 145900
+    "price": 145900,
+    "archived": true
   },
   "B0FQGTZLWX": {
     "first_seen": "2026-11-27",
@@ -5523,7 +5710,8 @@
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 145900
+    "price": 145900,
+    "archived": true
   },
   "B0CL7Z6M4J": {
     "first_seen": "2026-11-27",
@@ -5533,7 +5721,8 @@
     "percent_off": 20,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 11800
+    "price": 11800,
+    "archived": true
   },
   "B0HM77ZRG2": {
     "first_seen": "2026-12-02",
@@ -5543,7 +5732,8 @@
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 42540
+    "price": 42540,
+    "archived": true
   },
   "B0HJB28XVR": {
     "first_seen": "2026-11-27",
@@ -5553,7 +5743,8 @@
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 61000
+    "price": 61000,
+    "archived": true
   },
   "B0HJB2SJHN": {
     "first_seen": "2026-11-20",
@@ -5563,7 +5754,8 @@
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 61000
+    "price": 61000,
+    "archived": true
   },
   "B0HJBL7HVL": {
     "first_seen": "2026-11-20",
@@ -5573,7 +5765,8 @@
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 61000
+    "price": 61000,
+    "archived": true
   },
   "B0CHX1R896": {
     "first_seen": "2026-12-05",
@@ -5583,7 +5776,8 @@
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 2830
+    "price": 2830,
+    "archived": true
   },
   "B0GR1T11D6": {
     "first_seen": "2026-10-31",
@@ -5593,7 +5787,8 @@
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 194800
+    "price": 194800,
+    "archived": true
   },
   "B0GR1VMZRD": {
     "first_seen": "2026-11-20",
@@ -5614,7 +5809,8 @@
         "price": null,
         "percent_off": null
       }
-    ]
+    ],
+    "archived": true
   },
   "B0HJB2M493": {
     "first_seen": "2026-11-20",
@@ -5624,7 +5820,8 @@
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 70000
+    "price": 70000,
+    "archived": true
   },
   "B0FQGC56BV": {
     "first_seen": "2026-11-30",
@@ -5634,7 +5831,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 314900
+    "price": 314900,
+    "archived": true
   },
   "B0GR1QRHVC": {
     "first_seen": "2026-11-27",
@@ -5644,7 +5842,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 248800
+    "price": 248800,
+    "archived": true
   },
   "B0GR1QWF2V": {
     "first_seen": "2026-11-27",
@@ -5654,7 +5853,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 248800
+    "price": 248800,
+    "archived": true
   },
   "B0GR1RYD3C": {
     "first_seen": "2026-11-27",
@@ -5664,7 +5864,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 248800
+    "price": 248800,
+    "archived": true
   },
   "B0GR1TB3TP": {
     "first_seen": "2026-11-27",
@@ -5674,7 +5875,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 248800
+    "price": 248800,
+    "archived": true
   },
   "B0GR1LGT2H": {
     "first_seen": "2026-11-27",
@@ -5684,7 +5886,8 @@
     "percent_off": 10,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 284800
+    "price": 284800,
+    "archived": true
   },
   "B0GR1LSZ8D": {
     "first_seen": "2026-11-27",
@@ -5694,7 +5897,8 @@
     "percent_off": 10,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 284800
+    "price": 284800,
+    "archived": true
   },
   "B0GR1PWX8D": {
     "first_seen": "2026-11-27",
@@ -5704,7 +5908,8 @@
     "percent_off": 10,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 284800
+    "price": 284800,
+    "archived": true
   },
   "B0HM6NM8VK": {
     "first_seen": "2026-12-05",
@@ -5714,7 +5919,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 84200
+    "price": 84200,
+    "archived": true
   },
   "B0HM6XJTKJ": {
     "first_seen": "2026-12-05",
@@ -5724,7 +5930,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 86200
+    "price": 86200,
+    "archived": true
   },
   "B0HM743C8M": {
     "first_seen": "2026-12-05",
@@ -5734,7 +5941,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 84200
+    "price": 84200,
+    "archived": true
   },
   "B0HM75Y34P": {
     "first_seen": "2026-12-05",
@@ -5744,7 +5952,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 86200
+    "price": 86200,
+    "archived": true
   },
   "B0DL6WXF1G": {
     "first_seen": "2026-11-27",
@@ -5754,37 +5963,8 @@
     "percent_off": 9,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 9480
-  },
-  "B0GQW2J67Z": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T22:15:06+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 133800
-  },
-  "B0GQWFB3MV": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 133800
-  },
-  "B0GQWWWH1T": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T10:16:05+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 133800
+    "price": 9480,
+    "archived": true
   },
   "B0HM6ZLSD1": {
     "first_seen": "2026-11-11",
@@ -5794,7 +5974,8 @@
     "percent_off": 9,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 26500
+    "price": 26500,
+    "archived": true
   },
   "B0FQGJ2YKW": {
     "first_seen": "2026-12-01",
@@ -5804,7 +5985,8 @@
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 228900
+    "price": 228900,
+    "archived": true
   },
   "B0FQFWHLMP": {
     "first_seen": "2026-11-30",
@@ -5814,7 +5996,8 @@
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 261900
+    "price": 261900,
+    "archived": true
   },
   "B0FQGCMJMJ": {
     "first_seen": "2026-11-30",
@@ -5824,17 +6007,8 @@
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 261900
-  },
-  "B0GQWKSTGS": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T01:14:15+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、512GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 168800
+    "price": 261900,
+    "archived": true
   },
   "B0GQWPPYD8": {
     "first_seen": "2026-11-27",
@@ -5844,37 +6018,8 @@
     "percent_off": 7,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 168800
-  },
-  "B0GQWBTXPR": {
-    "first_seen": "2026-10-26",
-    "first_seen_at": "2026-10-26T22:25:29+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 218800
-  },
-  "B0GQWDVY5Q": {
-    "first_seen": "2026-11-05",
-    "first_seen_at": "2026-11-05T15:16:13+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — パープル",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 218800
-  },
-  "B0GRTLBY1V": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — パープル + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 231380
+    "price": 168800,
+    "archived": true
   },
   "B0GRTM57Z9": {
     "first_seen": "2026-11-27",
@@ -5884,7 +6029,8 @@
     "percent_off": 6,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 231380
+    "price": 231380,
+    "archived": true
   },
   "B0HJ9VNBZ8": {
     "first_seen": "2026-11-27",
@@ -5894,7 +6040,8 @@
     "percent_off": 5,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 22600
+    "price": 22600,
+    "archived": true
   },
   "B0DRVB48LJ": {
     "first_seen": "2026-11-27",
@@ -5904,7 +6051,8 @@
     "percent_off": 33,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 9990
+    "price": 9990,
+    "archived": true
   },
   "B07QJ6RZN6": {
     "first_seen": "2026-12-07",
@@ -5925,7 +6073,8 @@
         "price": null,
         "percent_off": 18
       }
-    ]
+    ],
+    "archived": true
   },
   "B0FNRS5WB2": {
     "first_seen": "2026-11-04",
@@ -5935,7 +6084,8 @@
     "percent_off": 25,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 4490
+    "price": 4490,
+    "archived": true
   },
   "B0D4Z8NPH7": {
     "first_seen": "2026-11-04",
@@ -5945,7 +6095,8 @@
     "percent_off": 25,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 4490
+    "price": 4490,
+    "archived": true
   },
   "B0FRSCXWSV": {
     "first_seen": "2026-11-27",
@@ -5955,7 +6106,8 @@
     "percent_off": 24,
     "brand": "シャオミ(Xiaomi)",
     "genre": "ワイヤレスイヤホン",
-    "price": 2780
+    "price": 2780,
+    "archived": true
   },
   "B0FPQN7DBD": {
     "first_seen": "2026-11-28",
@@ -5976,7 +6128,8 @@
         "price": null,
         "percent_off": 25
       }
-    ]
+    ],
+    "archived": true
   },
   "B0GK1QFGF6": {
     "first_seen": "2026-11-29",
@@ -5986,7 +6139,8 @@
     "percent_off": 20,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 21490
+    "price": 21490,
+    "archived": true
   },
   "B0F4VK5HY6": {
     "first_seen": "2026-11-28",
@@ -5996,7 +6150,8 @@
     "percent_off": 56,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 2276
+    "price": 2276,
+    "archived": true
   },
   "B0CTLQRSFX": {
     "first_seen": "2026-11-27",
@@ -6006,7 +6161,8 @@
     "percent_off": 43,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 793
+    "price": 793,
+    "archived": true
   },
   "B0HBPC9W18": {
     "first_seen": "2026-12-01",
@@ -6027,7 +6183,8 @@
         "price": null,
         "percent_off": 17
       }
-    ]
+    ],
+    "archived": true
   },
   "B0GPDBS299": {
     "first_seen": "2026-11-27",
@@ -6037,7 +6194,8 @@
     "percent_off": 21,
     "brand": "エレコム(ELECOM)",
     "genre": "モバイルバッテリー",
-    "price": 4940
+    "price": 4940,
+    "archived": true
   },
   "B0CQX67KTW": {
     "first_seen": "2026-11-27",
@@ -6047,7 +6205,8 @@
     "percent_off": 20,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 2790
+    "price": 2790,
+    "archived": true
   },
   "B0DRFQNPDQ": {
     "first_seen": "2026-11-27",
@@ -6057,7 +6216,8 @@
     "percent_off": 20,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 3990
+    "price": 3990,
+    "archived": true
   },
   "B0H389Q5ZB": {
     "first_seen": "2026-11-28",
@@ -6067,7 +6227,8 @@
     "percent_off": 18,
     "brand": "エレコム(ELECOM)",
     "genre": "モバイルバッテリー",
-    "price": 2136
+    "price": 2136,
+    "archived": true
   },
   "B0H1BYKWRV": {
     "first_seen": "2026-11-27",
@@ -6077,7 +6238,8 @@
     "percent_off": 18,
     "brand": "エレコム(ELECOM)",
     "genre": "モバイルバッテリー",
-    "price": 2465
+    "price": 2465,
+    "archived": true
   },
   "B0F4VL7XFR": {
     "first_seen": "2026-11-28",
@@ -6087,7 +6249,8 @@
     "percent_off": 18,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 2317
+    "price": 2317,
+    "archived": true
   },
   "B0DRP2QYCY": {
     "first_seen": "2026-11-27",
@@ -6097,7 +6260,8 @@
     "percent_off": 18,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 4041
+    "price": 4041,
+    "archived": true
   },
   "B0GR9HWYZ8": {
     "first_seen": "2026-11-27",
@@ -6107,7 +6271,8 @@
     "percent_off": 15,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 14440
+    "price": 14440,
+    "archived": true
   },
   "B0GTLRMFJZ": {
     "first_seen": "2026-11-27",
@@ -6117,7 +6282,8 @@
     "percent_off": 15,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 10990
+    "price": 10990,
+    "archived": true
   },
   "B0FTZ4M256": {
     "first_seen": "2026-11-28",
@@ -6127,7 +6293,8 @@
     "percent_off": 14,
     "brand": "CIO",
     "genre": "モバイルバッテリー",
-    "price": 5980
+    "price": 5980,
+    "archived": true
   },
   "B09N9F6WSX": {
     "first_seen": "2026-11-27",
@@ -6148,7 +6315,8 @@
         "price": null,
         "percent_off": 29
       }
-    ]
+    ],
+    "archived": true
   },
   "B0FK4L4ZRV": {
     "first_seen": "2026-11-27",
@@ -6158,7 +6326,8 @@
     "percent_off": 34,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 10585
+    "price": 10585,
+    "archived": true
   },
   "B096RZ98SR": {
     "first_seen": "2026-11-17",
@@ -6168,7 +6337,8 @@
     "percent_off": 33,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 1190
+    "price": 1190,
+    "archived": true
   },
   "B08W1VZRY7": {
     "first_seen": "2026-11-02",
@@ -6178,7 +6348,8 @@
     "percent_off": 33,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 1990
+    "price": 1990,
+    "archived": true
   },
   "B0DBKTPD26": {
     "first_seen": "2026-11-04",
@@ -6188,7 +6359,8 @@
     "percent_off": 32,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 1490
+    "price": 1490,
+    "archived": true
   },
   "B08NVDHCD8": {
     "first_seen": "2026-10-21",
@@ -6198,7 +6370,8 @@
     "percent_off": 32,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 1690
+    "price": 1690,
+    "archived": true
   },
   "B0H6JNDVKT": {
     "first_seen": "2026-11-27",
@@ -6208,7 +6381,8 @@
     "percent_off": 25,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 2990
+    "price": 2990,
+    "archived": true
   },
   "B07YBD23TQ": {
     "first_seen": "2026-11-27",
@@ -6218,7 +6392,8 @@
     "percent_off": 24,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 990
+    "price": 990,
+    "archived": true
   },
   "B0FBM6X15S": {
     "first_seen": "2026-11-28",
@@ -6239,7 +6414,8 @@
         "price": null,
         "percent_off": 17
       }
-    ]
+    ],
+    "archived": true
   },
   "B0F43M6SBB": {
     "first_seen": "2026-11-04",
@@ -6249,7 +6425,8 @@
     "percent_off": 21,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
-    "price": 2762
+    "price": 2762,
+    "archived": true
   },
   "B083HW2R2B": {
     "first_seen": "2026-10-31",
@@ -6259,7 +6436,8 @@
     "percent_off": 21,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 1970
+    "price": 1970,
+    "archived": true
   },
   "B0FWJK8GV9": {
     "first_seen": "2026-11-27",
@@ -6280,7 +6458,8 @@
         "price": null,
         "percent_off": 17
       }
-    ]
+    ],
+    "archived": true
   },
   "B0HH8J8Y6F": {
     "first_seen": "2026-11-27",
@@ -6290,7 +6469,8 @@
     "percent_off": 20,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
-    "price": 1583
+    "price": 1583,
+    "archived": true
   },
   "B0F43NCQ25": {
     "first_seen": "2026-11-27",
@@ -6300,7 +6480,8 @@
     "percent_off": 19,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
-    "price": 4445
+    "price": 4445,
+    "archived": true
   },
   "B0H329XGNF": {
     "first_seen": "2026-11-27",
@@ -6310,7 +6491,8 @@
     "percent_off": 17,
     "brand": "CIO",
     "genre": "充電器",
-    "price": 4980
+    "price": 4980,
+    "archived": true
   },
   "B0CZN9XSDM": {
     "first_seen": "2026-11-27",
@@ -6320,7 +6502,8 @@
     "percent_off": 16,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
-    "price": 723
+    "price": 723,
+    "archived": true
   },
   "B0FB2F95HY": {
     "first_seen": "2026-11-27",
@@ -6330,7 +6513,8 @@
     "percent_off": 16,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
-    "price": 1673
+    "price": 1673,
+    "archived": true
   },
   "B0CWN59C9H": {
     "first_seen": "2026-11-04",
@@ -6340,7 +6524,8 @@
     "percent_off": 15,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 1850
+    "price": 1850,
+    "archived": true
   },
   "B08P45YTTL": {
     "first_seen": "2026-11-04",
@@ -6350,7 +6535,8 @@
     "percent_off": 31,
     "brand": "SANDISK",
     "genre": "SSD・メモリーカード",
-    "price": 50280
+    "price": 50280,
+    "archived": true
   },
   "B0CH2X5LBX": {
     "first_seen": "2026-11-27",
@@ -6360,7 +6546,8 @@
     "percent_off": 21,
     "brand": "SANDISK",
     "genre": "SSD・メモリーカード",
-    "price": 3867
+    "price": 3867,
+    "archived": true
   },
   "B0F9WJLW45": {
     "first_seen": "2026-11-04",
@@ -6370,7 +6557,8 @@
     "percent_off": 21,
     "brand": "ASUS",
     "genre": "モニター・ディスプレイ",
-    "price": 13480
+    "price": 13480,
+    "archived": true
   },
   "B0H4LGQM6H": {
     "first_seen": "2026-11-28",
@@ -6380,7 +6568,8 @@
     "percent_off": 15,
     "brand": "Hisense",
     "genre": "モニター・ディスプレイ",
-    "price": 149600
+    "price": 149600,
+    "archived": true
   },
   "B0CPXPKXHS": {
     "first_seen": "2026-11-27",
@@ -6390,7 +6579,8 @@
     "percent_off": 15,
     "brand": "アイオーデータ",
     "genre": "モニター・ディスプレイ",
-    "price": 11030
+    "price": 11030,
+    "archived": true
   },
   "B0CPXQQLL2": {
     "first_seen": "2026-11-27",
@@ -6400,7 +6590,8 @@
     "percent_off": 15,
     "brand": "アイオーデータ",
     "genre": "モニター・ディスプレイ",
-    "price": 12580
+    "price": 12580,
+    "archived": true
   },
   "B09Z68BVSK": {
     "first_seen": "2026-11-27",
@@ -6410,7 +6601,8 @@
     "percent_off": 35,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 4537
+    "price": 4537,
+    "archived": true
   },
   "B0FB3LPDBQ": {
     "first_seen": "2026-11-27",
@@ -6420,7 +6612,8 @@
     "percent_off": 31,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 6580
+    "price": 6580,
+    "archived": true
   },
   "B0CL4R54X4": {
     "first_seen": "2026-11-04",
@@ -6430,7 +6623,8 @@
     "percent_off": 30,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 13860
+    "price": 13860,
+    "archived": true
   },
   "B0DHCY37HY": {
     "first_seen": "2026-11-30",
@@ -6451,7 +6645,8 @@
         "price": null,
         "percent_off": 26
       }
-    ]
+    ],
+    "archived": true
   },
   "B0DSPXKDP8": {
     "first_seen": "2026-11-27",
@@ -6461,7 +6656,8 @@
     "percent_off": 28,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 4471
+    "price": 4471,
+    "archived": true
   },
   "B0DT4CC313": {
     "first_seen": "2026-11-27",
@@ -6471,7 +6667,8 @@
     "percent_off": 27,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 6592
+    "price": 6592,
+    "archived": true
   },
   "B0BM8VS13P": {
     "first_seen": "2026-11-04",
@@ -6481,7 +6678,8 @@
     "percent_off": 20,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 7980
+    "price": 7980,
+    "archived": true
   },
   "B09KCF5Z79": {
     "first_seen": "2026-11-27",
@@ -6491,7 +6689,8 @@
     "percent_off": 20,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 3024
+    "price": 3024,
+    "archived": true
   },
   "B0F9YY4RSF": {
     "first_seen": "2026-11-28",
@@ -6501,7 +6700,8 @@
     "percent_off": 20,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 4784
+    "price": 4784,
+    "archived": true
   },
   "B0G4WJC4RW": {
     "first_seen": "2026-11-28",
@@ -6511,7 +6711,8 @@
     "percent_off": 16,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 4590
+    "price": 4590,
+    "archived": true
   },
   "B0DT6X8963": {
     "first_seen": "2026-11-27",
@@ -6521,7 +6722,8 @@
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 3210
+    "price": 3210,
+    "archived": true
   },
   "B0CR3Y76ZH": {
     "first_seen": "2026-11-27",
@@ -6531,7 +6733,8 @@
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 6783
+    "price": 6783,
+    "archived": true
   },
   "B0HLD2C5JC": {
     "first_seen": "2026-11-24",
@@ -6541,7 +6744,8 @@
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 16983
+    "price": 16983,
+    "archived": true
   },
   "B0FNWGZNP6": {
     "first_seen": "2026-12-03",
@@ -6551,7 +6755,8 @@
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 9333
+    "price": 9333,
+    "archived": true
   },
   "B0CJB8RYWK": {
     "first_seen": "2026-12-04",
@@ -6561,7 +6766,8 @@
     "percent_off": 29,
     "brand": "Fitbit",
     "genre": "スマートウォッチ",
-    "price": 16800
+    "price": 16800,
+    "archived": true
   },
   "B0HPSZYZ46": {
     "first_seen": "2026-11-28",
@@ -6571,7 +6777,8 @@
     "percent_off": 22,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 30430
+    "price": 30430,
+    "archived": true
   },
   "B0H5KDLK7M": {
     "first_seen": "2026-11-27",
@@ -6581,7 +6788,8 @@
     "percent_off": 19,
     "brand": "シャオミ(Xiaomi)",
     "genre": "スマートウォッチ",
-    "price": 6480
+    "price": 6480,
+    "archived": true
   },
   "B0HJH291KS": {
     "first_seen": "2026-11-27",
@@ -6591,7 +6799,8 @@
     "percent_off": 15,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 16830
+    "price": 16830,
+    "archived": true
   },
   "B0D876RN9C": {
     "first_seen": "2026-11-27",
@@ -6601,7 +6810,8 @@
     "percent_off": 30,
     "brand": "XREAL",
     "genre": "XR・ARグラス",
-    "price": 25190
+    "price": 25190,
+    "archived": true
   },
   "B0FFT61X6F": {
     "first_seen": "2026-11-04",
@@ -6611,7 +6821,8 @@
     "percent_off": 26,
     "brand": "VITURE",
     "genre": "XR・ARグラス",
-    "price": 47880
+    "price": 47880,
+    "archived": true
   },
   "B0H2DYK149": {
     "first_seen": "2026-11-27",
@@ -6621,7 +6832,8 @@
     "percent_off": 20,
     "brand": "Rokid",
     "genre": "XR・ARグラス",
-    "price": 87900
+    "price": 87900,
+    "archived": true
   },
   "B0DRVPMT4T": {
     "first_seen": "2026-11-09",
@@ -6631,7 +6843,8 @@
     "percent_off": 20,
     "brand": "VITURE",
     "genre": "XR・ARグラス",
-    "price": 47980
+    "price": 47980,
+    "archived": true
   },
   "B0GCZMGP1T": {
     "first_seen": "2026-11-04",
@@ -6641,7 +6854,8 @@
     "percent_off": 18,
     "brand": "VITURE",
     "genre": "XR・ARグラス",
-    "price": 73880
+    "price": 73880,
+    "archived": true
   },
   "B0GLYFHF71": {
     "first_seen": "2026-11-27",
@@ -6651,7 +6865,8 @@
     "percent_off": 15,
     "brand": "XREAL",
     "genre": "XR・ARグラス",
-    "price": 57780
+    "price": 57780,
+    "archived": true
   },
   "B0FHQ9DZZJ": {
     "first_seen": "2026-11-27",
@@ -6661,7 +6876,8 @@
     "percent_off": 15,
     "brand": "XREAL",
     "genre": "XR・ARグラス",
-    "price": 71980
+    "price": 71980,
+    "archived": true
   },
   "B0H5HS653V": {
     "first_seen": "2026-11-27",
@@ -6671,7 +6887,8 @@
     "percent_off": 15,
     "brand": "XREAL",
     "genre": "XR・ARグラス",
-    "price": 37380
+    "price": 37380,
+    "archived": true
   },
   "B0H4KF6WPW": {
     "first_seen": "2026-11-27",
@@ -6681,7 +6898,8 @@
     "percent_off": 16,
     "brand": "inmo",
     "genre": "XR・ARグラス",
-    "price": 83900
+    "price": 83900,
+    "archived": true
   },
   "B0G3YCRJKX": {
     "first_seen": "2026-11-27",
@@ -6702,7 +6920,8 @@
         "price": null,
         "percent_off": 50
       }
-    ]
+    ],
+    "archived": true
   },
   "B0DKLDS8T7": {
     "first_seen": "2026-11-27",
@@ -6712,7 +6931,8 @@
     "percent_off": 58,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 8980
+    "price": 8980,
+    "archived": true
   },
   "B0G2TQZMY1": {
     "first_seen": "2026-11-27",
@@ -6733,7 +6953,8 @@
         "price": null,
         "percent_off": 46
       }
-    ]
+    ],
+    "archived": true
   },
   "B0DYC1LM11": {
     "first_seen": "2026-11-28",
@@ -6743,7 +6964,8 @@
     "percent_off": 40,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 23980
+    "price": 23980,
+    "archived": true
   },
   "B0C7K814LB": {
     "first_seen": "2026-11-28",
@@ -6764,7 +6986,8 @@
         "price": null,
         "percent_off": 30
       }
-    ]
+    ],
+    "archived": true
   },
   "B0C2S4K41G": {
     "first_seen": "2026-11-27",
@@ -6774,7 +6997,8 @@
     "percent_off": 35,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 7480
+    "price": 7480,
+    "archived": true
   },
   "B0C7Y1N38H": {
     "first_seen": "2026-11-27",
@@ -6784,7 +7008,8 @@
     "percent_off": 33,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 31980
+    "price": 31980,
+    "archived": true
   },
   "B0C7K48P8G": {
     "first_seen": "2026-11-29",
@@ -6805,7 +7030,8 @@
         "price": null,
         "percent_off": 30
       }
-    ]
+    ],
+    "archived": true
   },
   "B0CX8MT2M2": {
     "first_seen": "2026-11-04",
@@ -6815,7 +7041,8 @@
     "percent_off": 29,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 27980
+    "price": 27980,
+    "archived": true
   },
   "B09B8SZLLG": {
     "first_seen": "2026-11-27",
@@ -6825,7 +7052,8 @@
     "percent_off": 27,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 5480
+    "price": 5480,
+    "archived": true
   },
   "B0GFY8RKJL": {
     "first_seen": "2026-11-27",
@@ -6835,7 +7063,8 @@
     "percent_off": 25,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 26980
+    "price": 26980,
+    "archived": true
   },
   "B0GMKC5ZST": {
     "first_seen": "2026-11-27",
@@ -6845,7 +7074,8 @@
     "percent_off": 25,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 13480
+    "price": 13480,
+    "archived": true
   },
   "B0DXMYB4XN": {
     "first_seen": "2026-11-27",
@@ -6855,7 +7085,8 @@
     "percent_off": 25,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 29980
+    "price": 29980,
+    "archived": true
   },
   "B0FBSC6CPR": {
     "first_seen": "2026-11-27",
@@ -6865,7 +7096,8 @@
     "percent_off": 22,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 56980
+    "price": 56980,
+    "archived": true
   },
   "B0FC1PBJRB": {
     "first_seen": "2026-11-27",
@@ -6875,7 +7107,8 @@
     "percent_off": 22,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 69980
+    "price": 69980,
+    "archived": true
   },
   "B0FC217W9L": {
     "first_seen": "2026-11-27",
@@ -6885,7 +7118,8 @@
     "percent_off": 21,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 84980
+    "price": 84980,
+    "archived": true
   },
   "B0FC25LQGT": {
     "first_seen": "2026-11-27",
@@ -6895,7 +7129,8 @@
     "percent_off": 19,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 93980
+    "price": 93980,
+    "archived": true
   },
   "B0956X785M": {
     "first_seen": "2026-11-27",
@@ -6916,7 +7151,8 @@
         "price": null,
         "percent_off": 30
       }
-    ]
+    ],
+    "archived": true
   },
   "B0BC135WFD": {
     "first_seen": "2026-11-27",
@@ -6937,7 +7173,8 @@
         "price": null,
         "percent_off": 30
       }
-    ]
+    ],
+    "archived": true
   },
   "B0D21S5SPG": {
     "first_seen": "2026-11-28",
@@ -6958,7 +7195,8 @@
         "price": null,
         "percent_off": 17
       }
-    ]
+    ],
+    "archived": true
   },
   "B0D9Y1J4NH": {
     "first_seen": "2026-09-26",
@@ -6968,7 +7206,8 @@
     "percent_off": 29,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4980
+    "price": 4980,
+    "archived": true
   },
   "B088P8QYWN": {
     "first_seen": "2026-11-04",
@@ -6978,7 +7217,8 @@
     "percent_off": 27,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 990
+    "price": 990,
+    "archived": true
   },
   "B0D9Y1SNQT": {
     "first_seen": "2026-11-27",
@@ -6999,7 +7239,8 @@
         "price": null,
         "percent_off": 21
       }
-    ]
+    ],
+    "archived": true
   },
   "B0BKP2XWY5": {
     "first_seen": "2026-11-27",
@@ -7020,7 +7261,8 @@
         "price": null,
         "percent_off": 26
       }
-    ]
+    ],
+    "archived": true
   },
   "B0D9VVL9DY": {
     "first_seen": "2026-10-06",
@@ -7030,7 +7272,8 @@
     "percent_off": 26,
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
-    "price": 18980
+    "price": 18980,
+    "archived": true
   },
   "B08GP2H88M": {
     "first_seen": "2026-11-30",
@@ -7051,7 +7294,8 @@
         "price": null,
         "percent_off": 21
       }
-    ]
+    ],
+    "archived": true
   },
   "B0D9VVJ967": {
     "first_seen": "2026-11-29",
@@ -7061,7 +7305,8 @@
     "percent_off": 23,
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
-    "price": 10980
+    "price": 10980,
+    "archived": true
   },
   "B0FGCDSH1J": {
     "first_seen": "2026-11-27",
@@ -7082,7 +7327,8 @@
         "price": null,
         "percent_off": 19
       }
-    ]
+    ],
+    "archived": true
   },
   "B0FDQL8KNL": {
     "first_seen": "2026-11-27",
@@ -7092,7 +7338,8 @@
     "percent_off": 21,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 1980
+    "price": 1980,
+    "archived": true
   },
   "B0BWDSC5ZB": {
     "first_seen": "2026-11-27",
@@ -7102,7 +7349,8 @@
     "percent_off": 21,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 12300
+    "price": 12300,
+    "archived": true
   },
   "B0C3QXBTJP": {
     "first_seen": "2026-11-27",
@@ -7112,7 +7360,8 @@
     "percent_off": 21,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 2120
+    "price": 2120,
+    "archived": true
   },
   "B08LMK3L5C": {
     "first_seen": "2026-11-27",
@@ -7133,7 +7382,8 @@
         "price": null,
         "percent_off": null
       }
-    ]
+    ],
+    "archived": true
   },
   "B0DCJZH3QH": {
     "first_seen": "2026-11-27",
@@ -7154,7 +7404,8 @@
         "price": null,
         "percent_off": 19
       }
-    ]
+    ],
+    "archived": true
   },
   "B016QCPNUW": {
     "first_seen": "2026-12-06",
@@ -7164,7 +7415,8 @@
     "percent_off": 18,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 2540
+    "price": 2540,
+    "archived": true
   },
   "B0FDQKRJJ3": {
     "first_seen": "2026-11-27",
@@ -7174,7 +7426,8 @@
     "percent_off": 18,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 2880
+    "price": 2880,
+    "archived": true
   },
   "B07PFGDZD7": {
     "first_seen": "2026-11-27",
@@ -7184,7 +7437,8 @@
     "percent_off": 17,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 2079
+    "price": 2079,
+    "archived": true
   },
   "B0CFKL2GHQ": {
     "first_seen": "2026-11-27",
@@ -7194,7 +7448,8 @@
     "percent_off": 16,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 3090
+    "price": 3090,
+    "archived": true
   },
   "B07JB6Q58L": {
     "first_seen": "2026-11-27",
@@ -7204,7 +7459,8 @@
     "percent_off": 16,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 1140
+    "price": 1140,
+    "archived": true
   },
   "B0DJLRYYSS": {
     "first_seen": "2026-11-27",
@@ -7214,7 +7470,8 @@
     "percent_off": 16,
     "brand": "バッファロー",
     "genre": "キーボード・マウス",
-    "price": 1250
+    "price": 1250,
+    "archived": true
   },
   "B0FNR6SLDV": {
     "first_seen": "2026-11-27",
@@ -7224,7 +7481,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 33847
+    "price": 33847,
+    "archived": true
   },
   "B0B3QHNY7F": {
     "first_seen": "2026-11-27",
@@ -7234,7 +7492,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 22627
+    "price": 22627,
+    "archived": true
   },
   "B0DH8B3MB4": {
     "first_seen": "2026-11-27",
@@ -7244,7 +7503,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 32538
+    "price": 32538,
+    "archived": true
   },
   "B0GJ97GNFT": {
     "first_seen": "2026-12-02",
@@ -7254,7 +7514,8 @@
     "percent_off": 16,
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
-    "price": 12454
+    "price": 12454,
+    "archived": true
   },
   "B0DNJQMDSK": {
     "first_seen": "2026-11-27",
@@ -7264,7 +7525,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 11968
+    "price": 11968,
+    "archived": true
   },
   "B0B3R84VG4": {
     "first_seen": "2026-11-27",
@@ -7274,7 +7536,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 20757
+    "price": 20757,
+    "archived": true
   },
   "B0B3QG8B45": {
     "first_seen": "2026-11-27",
@@ -7284,7 +7547,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 20009
+    "price": 20009,
+    "archived": true
   },
   "B0BFHCZ1RK": {
     "first_seen": "2026-11-27",
@@ -7294,7 +7558,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 20009
+    "price": 20009,
+    "archived": true
   },
   "B0BFHDJT78": {
     "first_seen": "2026-11-27",
@@ -7304,7 +7569,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 21879
+    "price": 21879,
+    "archived": true
   },
   "B0HCNM9HTB": {
     "first_seen": "2026-11-27",
@@ -7314,7 +7580,8 @@
     "percent_off": 15,
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
-    "price": 25000
+    "price": 25000,
+    "archived": true
   },
   "B0FR8LPP2K": {
     "first_seen": "2026-11-27",
@@ -7324,7 +7591,8 @@
     "percent_off": 15,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 16900
+    "price": 16900,
+    "archived": true
   },
   "B09J46WG5D": {
     "first_seen": "2026-11-27",
@@ -7334,7 +7602,8 @@
     "percent_off": 15,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 1270
+    "price": 1270,
+    "archived": true
   },
   "B0GLM7WKVH": {
     "first_seen": "2026-11-28",
@@ -7344,7 +7613,8 @@
     "percent_off": 15,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 22880
+    "price": 22880,
+    "archived": true
   },
   "B08GS6NK9R": {
     "first_seen": "2026-11-27",
@@ -7354,7 +7624,8 @@
     "percent_off": 15,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 3050
+    "price": 3050,
+    "archived": true
   },
   "B07NDM4CQZ": {
     "first_seen": "2026-10-08",
@@ -7364,7 +7635,8 @@
     "percent_off": 15,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 1600
+    "price": 1600,
+    "archived": true
   },
   "B0DJLR71PB": {
     "first_seen": "2026-11-27",
@@ -7374,7 +7646,8 @@
     "percent_off": 15,
     "brand": "バッファロー",
     "genre": "キーボード・マウス",
-    "price": 1850
+    "price": 1850,
+    "archived": true
   },
   "B0HJCLWQJN": {
     "first_seen": "2026-11-27",
@@ -7384,7 +7657,8 @@
     "percent_off": 15,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 9330
+    "price": 9330,
+    "archived": true
   },
   "B0C3VYP1PG": {
     "first_seen": "2026-11-27",
@@ -7405,7 +7679,8 @@
         "price": null,
         "percent_off": 15
       }
-    ]
+    ],
+    "archived": true
   },
   "B0CTBN5D74": {
     "first_seen": "2026-11-27",
@@ -7415,7 +7690,8 @@
     "percent_off": 14,
     "brand": "Cosori",
     "genre": "エアフライヤー",
-    "price": 17270
+    "price": 17270,
+    "archived": true
   },
   "B0HJ9VPLKQ": {
     "first_seen": "2026-11-21",
@@ -7425,7 +7701,8 @@
     "percent_off": 15,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 61000
+    "price": 61000,
+    "archived": true
   },
   "B0HJB2W3J6": {
     "first_seen": "2026-11-20",
@@ -7435,7 +7712,8 @@
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 70000
+    "price": 70000,
+    "archived": true
   },
   "B0HM6TPWTL": {
     "first_seen": "2026-12-05",
@@ -7445,7 +7723,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 84200
+    "price": 84200,
+    "archived": true
   },
   "B0HM73Z2SM": {
     "first_seen": "2026-12-05",
@@ -7455,7 +7734,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 86200
+    "price": 86200,
+    "archived": true
   },
   "B0FQG2LRDX": {
     "first_seen": "2026-11-30",
@@ -7465,7 +7745,8 @@
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 261900
+    "price": 261900,
+    "archived": true
   },
   "B0GQWKVZJX": {
     "first_seen": "2026-11-20",
@@ -7475,7 +7756,8 @@
     "percent_off": 7,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 168800
+    "price": 168800,
+    "archived": true
   },
   "B0FNRMBR4X": {
     "first_seen": "2026-11-27",
@@ -7496,7 +7778,8 @@
         "price": null,
         "percent_off": 17
       }
-    ]
+    ],
+    "archived": true
   },
   "B0FLPGJSKC": {
     "first_seen": "2026-12-07",
@@ -7506,7 +7789,8 @@
     "percent_off": 40,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 2626
+    "price": 2626,
+    "archived": true
   },
   "B0F8HWH7L2": {
     "first_seen": "2026-12-03",
@@ -7516,7 +7800,8 @@
     "percent_off": 30,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 1775
+    "price": 1775,
+    "archived": true
   },
   "B0CD1NVW7R": {
     "first_seen": "2026-09-15",
@@ -7526,7 +7811,8 @@
     "percent_off": 39,
     "brand": "UGREEN",
     "genre": "充電器",
-    "price": 4633
+    "price": 4633,
+    "archived": true
   },
   "B0FKMXL7BS": {
     "first_seen": "2026-11-30",
@@ -7536,7 +7822,8 @@
     "percent_off": 29,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 2440
+    "price": 2440,
+    "archived": true
   },
   "B0D8Q93VMG": {
     "first_seen": "2026-11-28",
@@ -7557,7 +7844,8 @@
         "price": null,
         "percent_off": 39
       }
-    ]
+    ],
+    "archived": true
   },
   "B0B3QT1PRN": {
     "first_seen": "2026-11-27",
@@ -7567,27 +7855,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 22627
-  },
-  "B0HJB5B1SW": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch SE 3（GPSモデル） | 44mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 40400
-  },
-  "B0HJ9TYVYH": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple Watch SE 3（GPSモデル） | 44mmスターライトアルミニウムケースとサンドスポーツバンド - S/M。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 40400
+    "price": 22627,
+    "archived": true
   },
   "B0HM6NJGTH": {
     "first_seen": "2026-12-02",
@@ -7597,7 +7866,8 @@
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 47540
+    "price": 47540,
+    "archived": true
   },
   "B0HM6TQHZ3": {
     "first_seen": "2026-12-02",
@@ -7607,7 +7877,8 @@
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 49240
+    "price": 49240,
+    "archived": true
   },
   "B0DRV8HD2D": {
     "first_seen": "2026-11-27",
@@ -7617,7 +7888,8 @@
     "percent_off": 33,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 9990
+    "price": 9990,
+    "archived": true
   },
   "B0FRSN8MK5": {
     "first_seen": "2026-12-02",
@@ -7627,7 +7899,8 @@
     "percent_off": 24,
     "brand": "シャオミ(Xiaomi)",
     "genre": "ワイヤレスイヤホン",
-    "price": 2780
+    "price": 2780,
+    "archived": true
   },
   "B0GK6ZV27B": {
     "first_seen": "2026-12-07",
@@ -7637,7 +7910,8 @@
     "percent_off": 20,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 21490
+    "price": 21490,
+    "archived": true
   },
   "B0CBKS4THP": {
     "first_seen": "2026-11-27",
@@ -7647,7 +7921,8 @@
     "percent_off": 17,
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
-    "price": 22000
+    "price": 22000,
+    "archived": true
   },
   "B0F8HX8172": {
     "first_seen": "2026-12-07",
@@ -7657,7 +7932,8 @@
     "percent_off": 30,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 3493
+    "price": 3493,
+    "archived": true
   },
   "B0FH28B9S8": {
     "first_seen": "2026-11-30",
@@ -7667,17 +7943,8 @@
     "percent_off": 39,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 9852
-  },
-  "B0FPF1HGT8": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Dell S2725DC 27インチ モニター | 無輝点3年保証/QHD/IPS,非光沢/USB-Cx1,HDMIx1,DP1.4x1/sRGB 99%/縦横回転,高さ調整/1ms,144Hz/AMD FreeSync/内蔵スピーカー",
-    "percent_off": 20,
-    "brand": "Dell",
-    "genre": "モニター・ディスプレイ",
-    "price": 27980
+    "price": 9852,
+    "archived": true
   },
   "B0CR3WTRD4": {
     "first_seen": "2026-11-27",
@@ -7687,7 +7954,8 @@
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 3383
+    "price": 3383,
+    "archived": true
   },
   "B0DYBMNDNR": {
     "first_seen": "2026-12-04",
@@ -7697,7 +7965,8 @@
     "percent_off": 25,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 29980
+    "price": 29980,
+    "archived": true
   },
   "B0BKPDQB24": {
     "first_seen": "2026-11-29",
@@ -7718,7 +7987,8 @@
         "price": null,
         "percent_off": 26
       }
-    ]
+    ],
+    "archived": true
   },
   "B0927ZLPZ9": {
     "first_seen": "2026-12-01",
@@ -7739,7 +8009,8 @@
         "price": null,
         "percent_off": 18
       }
-    ]
+    ],
+    "archived": true
   },
   "B0FJRGXPY6": {
     "first_seen": "2026-12-07",
@@ -7749,7 +8020,8 @@
     "percent_off": 21,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 2366
+    "price": 2366,
+    "archived": true
   },
   "B0CJT7S6D6": {
     "first_seen": "2026-11-30",
@@ -7759,7 +8031,8 @@
     "percent_off": 16,
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
-    "price": 5030
+    "price": 5030,
+    "archived": true
   },
   "B0DGJ6BK8C": {
     "first_seen": "2026-11-30",
@@ -7769,7 +8042,8 @@
     "percent_off": 16,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 121900
+    "price": 121900,
+    "archived": true
   },
   "B0HJ9V2FK4": {
     "first_seen": "2026-11-21",
@@ -7779,7 +8053,8 @@
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 70000
+    "price": 70000,
+    "archived": true
   },
   "B0HM7418KK": {
     "first_seen": "2026-12-05",
@@ -7789,7 +8064,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 86200
+    "price": 86200,
+    "archived": true
   },
   "B0BHW435R7": {
     "first_seen": "2026-12-06",
@@ -7810,7 +8086,8 @@
         "price": null,
         "percent_off": 26
       }
-    ]
+    ],
+    "archived": true
   },
   "B0GW8FDRJ2": {
     "first_seen": "2026-12-06",
@@ -7820,7 +8097,8 @@
     "percent_off": 24,
     "brand": "エレコム(ELECOM)",
     "genre": "モバイルバッテリー",
-    "price": 3257
+    "price": 3257,
+    "archived": true
   },
   "B0FHK6F5G1": {
     "first_seen": "2026-11-27",
@@ -7830,7 +8108,8 @@
     "percent_off": 16,
     "brand": "エレコム(ELECOM)",
     "genre": "モバイルバッテリー",
-    "price": 2168
+    "price": 2168,
+    "archived": true
   },
   "B0HM6V6K5Y": {
     "first_seen": "2026-12-05",
@@ -7840,7 +8119,8 @@
     "percent_off": 11,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 84200
+    "price": 84200,
+    "archived": true
   },
   "B0FQFQDMQG": {
     "first_seen": "2026-11-30",
@@ -7850,7 +8130,8 @@
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 228900
+    "price": 228900,
+    "archived": true
   },
   "B0D3TDJ8QW": {
     "first_seen": "2026-12-07",
@@ -7860,7 +8141,8 @@
     "percent_off": 29,
     "brand": "JBL",
     "genre": "ワイヤレスイヤホン",
-    "price": 9990
+    "price": 9990,
+    "archived": true
   },
   "B0BN5ZG2T8": {
     "first_seen": "2026-11-27",
@@ -7881,7 +8163,8 @@
         "price": null,
         "percent_off": 15
       }
-    ]
+    ],
+    "archived": true
   },
   "B0GGX35X72": {
     "first_seen": "2026-12-06",
@@ -7902,7 +8185,8 @@
         "price": null,
         "percent_off": 15
       }
-    ]
+    ],
+    "archived": true
   },
   "B0B3RD6YD1": {
     "first_seen": "2026-11-27",
@@ -7912,7 +8196,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 21879
+    "price": 21879,
+    "archived": true
   },
   "B0FQFPZW9G": {
     "first_seen": "2026-11-27",
@@ -7922,7 +8207,8 @@
     "percent_off": 23,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 172900
+    "price": 172900,
+    "archived": true
   },
   "B0FQGJ91GZ": {
     "first_seen": "2026-12-07",
@@ -7943,7 +8229,8 @@
         "price": null,
         "percent_off": 10
       }
-    ]
+    ],
+    "archived": true
   },
   "B0FRZ3NZS9": {
     "first_seen": "2026-12-07",
@@ -7964,7 +8251,8 @@
         "price": null,
         "percent_off": 10
       }
-    ]
+    ],
+    "archived": true
   },
   "B0DW3TKWWN": {
     "first_seen": "2026-11-27",
@@ -7974,7 +8262,8 @@
     "percent_off": 62,
     "brand": "Belkin",
     "genre": "モバイルバッテリー",
-    "price": 2276
+    "price": 2276,
+    "archived": true
   },
   "B0D9QP375K": {
     "first_seen": "2026-12-07",
@@ -7995,7 +8284,8 @@
         "price": null,
         "percent_off": 31
       }
-    ]
+    ],
+    "archived": true
   },
   "B0F43RNTYH": {
     "first_seen": "2026-11-27",
@@ -8005,7 +8295,8 @@
     "percent_off": 19,
     "brand": "エレコム(ELECOM)",
     "genre": "充電器",
-    "price": 4445
+    "price": 4445,
+    "archived": true
   },
   "B0FBH9TGNL": {
     "first_seen": "2026-11-27",
@@ -8015,7 +8306,8 @@
     "percent_off": 29,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 29980
+    "price": 29980,
+    "archived": true
   },
   "B0DNJTKMQR": {
     "first_seen": "2026-11-27",
@@ -8025,7 +8317,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 11968
+    "price": 11968,
+    "archived": true
   },
   "B0GLMC86WG": {
     "first_seen": "2026-11-29",
@@ -8035,7 +8328,8 @@
     "percent_off": 15,
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
-    "price": 22880
+    "price": 22880,
+    "archived": true
   },
   "B0DT6S7NZ8": {
     "first_seen": "2026-11-27",
@@ -8045,7 +8339,8 @@
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 1680
+    "price": 1680,
+    "archived": true
   },
   "B0DH88QC5B": {
     "first_seen": "2026-11-27",
@@ -8055,7 +8350,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 32538
+    "price": 32538,
+    "archived": true
   },
   "B0H3281V2P": {
     "first_seen": "2026-11-27",
@@ -8065,7 +8361,8 @@
     "percent_off": 17,
     "brand": "CIO",
     "genre": "充電器",
-    "price": 4980
+    "price": 4980,
+    "archived": true
   },
   "B0CTMSH4BK": {
     "first_seen": "2026-11-27",
@@ -8075,7 +8372,8 @@
     "percent_off": 48,
     "brand": "Amazon",
     "genre": "Amazonデバイス",
-    "price": 20980
+    "price": 20980,
+    "archived": true
   },
   "B0DL783NXK": {
     "first_seen": "2026-12-03",
@@ -8096,7 +8394,8 @@
         "price": null,
         "percent_off": 7
       }
-    ]
+    ],
+    "archived": true
   },
   "B0H6JV3LCP": {
     "first_seen": "2026-11-27",
@@ -8106,7 +8405,8 @@
     "percent_off": 25,
     "brand": "Anker",
     "genre": "充電器",
-    "price": 2990
+    "price": 2990,
+    "archived": true
   },
   "B0GRTLCXX3": {
     "first_seen": "2026-11-27",
@@ -8116,7 +8416,8 @@
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 222680
+    "price": 222680,
+    "archived": true
   },
   "B0GR1PZQ8G": {
     "first_seen": "2026-11-27",
@@ -8137,7 +8438,8 @@
         "price": null,
         "percent_off": null
       }
-    ]
+    ],
+    "archived": true
   },
   "B0DGHQ71DD": {
     "first_seen": "2026-11-30",
@@ -8147,7 +8449,8 @@
     "percent_off": 16,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 121900
+    "price": 121900,
+    "archived": true
   },
   "B0HJBBZBQQ": {
     "first_seen": "2026-11-20",
@@ -8157,7 +8460,8 @@
     "percent_off": 13,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 70000
+    "price": 70000,
+    "archived": true
   },
   "B0B3Q4XJST": {
     "first_seen": "2026-11-29",
@@ -8167,7 +8471,8 @@
     "percent_off": 15,
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
-    "price": 20009
+    "price": 20009,
+    "archived": true
   },
   "B09B2RLPLV": {
     "first_seen": "2026-11-27",
@@ -8475,17 +8780,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 5508,
-    "archived": true
-  },
-  "B0GQWRP5BZ": {
-    "first_seen": "2026-10-26",
-    "first_seen_at": "2026-10-26T22:25:29+09:00",
-    "last_seen": "2026-12-06",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 218800,
     "archived": true
   },
   "B0GRTVBJW4": {
@@ -9302,17 +9596,6 @@
     "price": 86200,
     "archived": true
   },
-  "B0HJB8FM84": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T01:13:10+09:00",
-    "last_seen": "2026-12-04",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400,
-    "archived": true
-  },
   "B0DHCYY77H": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T21:13:13+09:00",
@@ -10026,17 +10309,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 5940,
-    "archived": true
-  },
-  "B0GQWKGNFD": {
-    "first_seen": "2026-10-26",
-    "first_seen_at": "2026-10-26T22:25:29+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 218800,
     "archived": true
   },
   "B0GRTNVP78": {
@@ -12288,14 +12560,6 @@
     "last_seen": "2026-11-12",
     "title": "【Amazon.co.jp限定】Logicool G PRO SUPERLIGHT ワイヤレス ゲーミングマウス G-PPD-004WLSE-BKd | 軽量 Type-C 充電 POWERPLAY 対応 ゲーミング マウス 充電式 無線 ブラック 壁紙ダウンロード付き 国内正規品",
     "percent_off": 20,
-    "archived": true
-  },
-  "B09KCGK8NK": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T09:15:07+09:00",
-    "last_seen": "2026-11-12",
-    "title": "SwitchBot LED テープライト Alexa RGB - 調光調色 マルチカラー 1600万色 ledテープ ライト 5m 音楽連動 切断可能 | 【Works with Alexa 認定】スイッチボットWi-Fi & Bluetooth 音声対応 間接照明 切断可能 Google Home IFTTT イフト Siri SmartThingsに対応 ハロウィン クリスマス パーティー 飾り",
-    "percent_off": 14,
     "archived": true
   },
   "B0G2TXCWFH": {
