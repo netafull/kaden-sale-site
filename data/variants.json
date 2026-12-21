@@ -690,8 +690,8 @@
     },
     "B0DL6PS74M": {
      "last_seen": "2026-12-21",
-     "pct": 8,
-     "points_pct": 0
+     "pct": 0,
+     "points_pct": 1
     },
     "B0DL6RT3DN": {
      "last_seen": "2026-12-21",
@@ -2749,7 +2749,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-21T05:37:48+09:00",
+   "last_sweep_at": "2026-12-21T12:07:13+09:00",
    "members": {
     "B0GQW2939K": {
      "last_seen": "2026-12-09",
@@ -3024,7 +3024,7 @@
    },
    "no_variations": false,
    "seed": "B0GQW5P438",
-   "variation_count": 36
+   "variation_count": 33
   },
   "B0GQZ3GLB6": {
    "aliases": {
@@ -3342,8 +3342,8 @@
     },
     "B0GRTVCQQX": {
      "last_seen": "2026-12-21",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0GRTVRZWP": {
      "last_seen": "2026-12-21",
@@ -3369,7 +3369,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-12-21T05:37:48+09:00",
+   "last_sweep_at": "2026-12-21T12:07:13+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-12-17",
@@ -4790,7 +4790,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone Duo (256 GB) - スターホワイト | 7.",
-   "last_sweep_at": "2026-12-21T05:37:48+09:00",
+   "last_sweep_at": "2026-12-21T12:07:13+09:00",
    "members": {
     "B0HJ9S8FF9": {
      "last_seen": "2026-12-21",
