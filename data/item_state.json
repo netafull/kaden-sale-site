@@ -994,15 +994,15 @@
     "genre": "充電器",
     "price": 14990
   },
-  "B09379M37J": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T22:13:02+09:00",
+  "B09378JC6B": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T13:13:22+09:00",
     "last_seen": "2026-12-22",
-    "title": "【Amazon.co.jp限定】 バッファロー microSD 32GB 100MB/s U1 V10 A1 RMSD-032U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
-    "percent_off": 24,
+    "title": "【Amazon.co.jp限定】 バッファロー microSD 128GB 100MB/s U1 V10 A1 RMSD-128U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
+    "percent_off": 25,
     "brand": "バッファロー",
     "genre": "SSD・メモリーカード",
-    "price": 2180
+    "price": 3380
   },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
@@ -1012,7 +1012,7 @@
     "percent_off": 39,
     "brand": "シャオミ(Xiaomi)",
     "genre": "モニター・ディスプレイ",
-    "price": 30579
+    "price": 30693
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
@@ -1483,6 +1483,16 @@
       }
     ]
   },
+  "B09379M37J": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T22:13:02+09:00",
+    "last_seen": "2026-12-22",
+    "title": "【Amazon.co.jp限定】 バッファロー microSD 32GB 100MB/s U1 V10 A1 RMSD-032U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
+    "percent_off": 24,
+    "brand": "バッファロー",
+    "genre": "SSD・メモリーカード",
+    "price": 2180
+  },
   "B0CCJFF6ZB": {
     "first_seen": "2026-12-15",
     "first_seen_at": "2026-12-15T02:14:07+09:00",
@@ -1575,16 +1585,6 @@
         "percent_off": 22
       }
     ]
-  },
-  "B09378JC6B": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T13:13:22+09:00",
-    "last_seen": "2026-12-22",
-    "title": "【Amazon.co.jp限定】 バッファロー microSD 128GB 100MB/s U1 V10 A1 RMSD-128U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
-    "percent_off": 25,
-    "brand": "バッファロー",
-    "genre": "SSD・メモリーカード",
-    "price": 3380
   },
   "B0HF7N8S3H": {
     "first_seen": "2026-12-10",
