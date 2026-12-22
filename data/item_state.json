@@ -1018,6 +1018,16 @@
     "genre": "充電器",
     "price": 3989
   },
+  "B096S2CTHS": {
+    "first_seen": "2026-10-20",
+    "first_seen_at": "2026-10-20T00:15:15+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Anker PowerPort III Nano 20W ブラック | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
+    "percent_off": 39,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1090
+  },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
     "first_seen_at": "2026-09-07T21:14:48+09:00",
@@ -1240,6 +1250,27 @@
     "genre": "スマートウォッチ",
     "price": 8950
   },
+  "B0G529YNFK": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
+    "percent_off": null,
+    "brand": "Amazfit",
+    "genre": "スマートウォッチ",
+    "price": 28900,
+    "past": [
+      {
+        "first_seen": "2026-09-05",
+        "last_seen": "2026-11-04",
+        "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
+      }
+    ]
+  },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
     "first_seen_at": "2026-10-15T14:15:44+09:00",
@@ -1319,6 +1350,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 6980
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": 27,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 10980
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1554,27 +1595,6 @@
     "genre": "スマートウォッチ",
     "price": 21490
   },
-  "B0G529YNFK": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
-    "percent_off": null,
-    "brand": "Amazfit",
-    "genre": "スマートウォッチ",
-    "price": 28900,
-    "past": [
-      {
-        "first_seen": "2026-09-05",
-        "last_seen": "2026-11-04",
-        "title": "Amazfit Active Max 48mm スマートウォッチ ハイブリッドトレーニング HYROX ヤマレコ ヤマップ 3000nit高輝度 GPS 5衛星 オフラインマップ AIによる音声操作と睡眠/運動管理 心拍 睡眠 健康管理 170+スポーツモード ナビゲーション ルートインポート5ATM防水 Max 25日間バッテリー持続 丸型",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
-  },
   "B0GQWFB3MV": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -1685,16 +1705,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": 27,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 10980
   },
   "B0DNLRYJ9X": {
     "first_seen": "2026-12-08",
@@ -2189,16 +2199,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
-  },
-  "B096S2CTHS": {
-    "first_seen": "2026-10-20",
-    "first_seen_at": "2026-10-20T00:15:15+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Anker PowerPort III Nano 20W ブラック | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
-    "percent_off": 39,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1090
   },
   "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
