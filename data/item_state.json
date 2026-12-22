@@ -1039,6 +1039,16 @@
     "genre": "充電器",
     "price": 4880
   },
+  "B0D53Z4WX3": {
+    "first_seen": "2026-10-25",
+    "first_seen_at": "2026-10-25T22:14:38+09:00",
+    "last_seen": "2026-12-22",
+    "title": "CIO NovaPort TRIOⅡ 65W 3C PD急速充電器 USB-C×3 3台同時充電 軽量 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 6688
+  },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
     "first_seen_at": "2026-07-28T12:00:00+09:00",
@@ -1088,6 +1098,16 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 5600
+  },
+  "B0D53VKL36": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-22",
+    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 5480
   },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
@@ -1400,10 +1420,10 @@
     "first_seen_at": "2026-12-21T21:14:05+09:00",
     "last_seen": "2026-12-22",
     "title": "GARMIN(ガーミン) vivoactive 6 French Gray フィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 18,
+    "percent_off": 19,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 43159
+    "price": 42768
   },
   "B0GQZVG4MD": {
     "first_seen": "2026-11-10",
@@ -1699,26 +1719,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0D53Z4WX3": {
-    "first_seen": "2026-10-25",
-    "first_seen_at": "2026-10-25T22:14:38+09:00",
-    "last_seen": "2026-12-22",
-    "title": "CIO NovaPort TRIOⅡ 65W 3C PD急速充電器 USB-C×3 3台同時充電 軽量 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6688
-  },
-  "B0D53VKL36": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-22",
-    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 5480
   },
   "B09379M37J": {
     "first_seen": "2026-12-19",
