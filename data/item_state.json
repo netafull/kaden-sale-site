@@ -111,16 +111,6 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0HJB41D4Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400
-  },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -191,16 +181,6 @@
         "percent_off": 15
       }
     ]
-  },
-  "B0HM6QGJY8": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 44800
   },
   "B0HM6X4Q9B": {
     "first_seen": "2026-12-02",
@@ -335,27 +315,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 49800
-  },
-  "B0HM77ZRG2": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T06:14:05+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43800,
-    "past": [
-      {
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-07",
-        "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 42540,
-        "percent_off": 15
-      }
-    ]
   },
   "B0HM6591T6": {
     "first_seen": "2026-12-02",
@@ -1160,6 +1119,16 @@
     "genre": "充電器",
     "price": 2979
   },
+  "B0D8RSX6W2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T00:15:39+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990
+  },
   "B0G64NF1FQ": {
     "first_seen": "2026-09-16",
     "first_seen_at": "2026-09-16T01:14:30+09:00",
@@ -1709,15 +1678,46 @@
       }
     ]
   },
-  "B0D8RSX6W2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T00:15:39+09:00",
+  "B0HJB41D4Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
     "last_seen": "2026-12-22",
-    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990
+    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
+  "B0HM6QGJY8": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 44800
+  },
+  "B0HM77ZRG2": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T06:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 43800,
+    "past": [
+      {
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-07",
+        "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 42540,
+        "percent_off": 15
+      }
+    ]
   },
   "B09KCGK8NK": {
     "first_seen": "2026-12-22",
