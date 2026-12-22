@@ -417,16 +417,6 @@
     "genre": "Apple製品",
     "price": 119800
   },
-  "B0GQWSBMQ1": {
-    "first_seen": "2026-10-31",
-    "first_seen_at": "2026-10-31T14:16:09+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、128GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 119800
-  },
   "B0GQW7QF6T": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T11:13:13+09:00",
@@ -507,16 +497,6 @@
     "genre": "Apple製品",
     "price": 134601
   },
-  "B0GRTRCX5R": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 134601
-  },
   "B0GQWKSTGS": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T01:14:15+09:00",
@@ -526,16 +506,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 171800
-  },
-  "B0GRTHM63D": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 151601
   },
   "B0GRTX5F2S": {
     "first_seen": "2026-11-27",
@@ -947,6 +917,27 @@
     "genre": "モバイルバッテリー",
     "price": 18480
   },
+  "B0DRFQNPDQ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T03:13:59+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+    "percent_off": 16,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 3990,
+        "percent_off": 20
+      }
+    ]
+  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -1017,16 +1008,6 @@
     "genre": "充電器",
     "price": 2790
   },
-  "B09JK9F927": {
-    "first_seen": "2026-11-07",
-    "first_seen_at": "2026-11-07T07:15:07+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker PowerPort III 3-Port 65W Pod ホワイト - 最大65W出力の充電器 / USB-C×2 USB-A×1 | 65W USB-C/Type-C 急速充電器 ノートPCとスマホを3台同時充電。USB-C/Type-C 2ポートとUSB-A1ポート搭載。Anker GaN II採用。MacBook Pro MacBook Air iPad iPhone対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 5490
-  },
   "B0D8RSX6W2": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T00:15:39+09:00",
@@ -1057,16 +1038,6 @@
     "genre": "充電器",
     "price": 1690
   },
-  "B0GXZGG5TJ": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T21:14:23+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker Nano Universal Charger (4-in-1, 100W, Display) ダークグレー- トラベルアダプタ一体型充電器 | 自宅やオフィスで普段使いしている充電器を、そのまま海外へ。3種類のプラグを内蔵し、世界200以上の国と地域で使用可能。最大100Wの高出力でノートPCなど最大4台を同時充電。電圧検知ディスプレイ搭載。USB-C×3、USB-A×1",
-    "percent_off": 20,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 9590
-  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -1076,27 +1047,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 14990
-  },
-  "B0FH28F7SJ": {
-    "first_seen": "2026-12-23",
-    "first_seen_at": "2026-12-23T00:13:22+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 15533,
-    "past": [
-      {
-        "first_seen": "2026-11-29",
-        "last_seen": "2026-11-29",
-        "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 14680,
-        "percent_off": 18
-      }
-    ]
   },
   "B09378JC6B": {
     "first_seen": "2026-12-21",
@@ -1230,16 +1180,6 @@
     "genre": "スマートウォッチ",
     "price": 8950
   },
-  "B0GX8DRYCX": {
-    "first_seen": "2026-09-03",
-    "first_seen_at": "2026-09-03T12:14:47+09:00",
-    "last_seen": "2026-12-23",
-    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
-    "percent_off": 21,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 21490
-  },
   "B0G529YNFK": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T21:13:19+09:00",
@@ -1299,7 +1239,7 @@
     "percent_off": 18,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 43159
+    "price": 43200
   },
   "B0H8PKFJG4": {
     "first_seen": "2026-11-04",
@@ -1341,16 +1281,6 @@
     "genre": "Amazonデバイス",
     "price": 6980
   },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": 27,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 10980
-  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -1371,6 +1301,16 @@
         "percent_off": 42
       }
     ]
+  },
+  "B0FL6ZD3WL": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-23",
+    "title": "エレコム ワイヤレスキーボード Precisionist プレシジョニスト Bluetooth 無線2.4GHz マルチペアリング4台 充電式 薄型パンタグラフ式 フルサイズ ブラック TK-PN10FMPABK",
+    "percent_off": 42,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 5210
   },
   "B0FL77NZXM": {
     "first_seen": "2026-07-29",
@@ -1401,6 +1341,16 @@
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
     "price": 17409
+  },
+  "B0FJRCJ1SN": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-23",
+    "title": "【リニューアル】 エレコム ワイヤレスマウス 静音 充電式 OSMOD Six Bluetooth 無線2.4GHz両対応 2台まで接続 マルチペアリング 6ボタン ブラック M-MY35MBSABK",
+    "percent_off": 33,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 2690
   },
   "B0BFDQG4T6": {
     "first_seen": "2026-12-13",
@@ -1513,6 +1463,118 @@
         "percent_off": 27
       }
     ]
+  },
+  "B0D16ZYVPN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T20:13:29+09:00",
+    "last_seen": "2026-12-23",
+    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+    "percent_off": 18,
+    "brand": "山善(YAMAZEN)",
+    "genre": "エアフライヤー",
+    "price": 8980,
+    "past": [
+      {
+        "first_seen": "2026-10-01",
+        "last_seen": "2026-11-12",
+        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      }
+    ]
+  },
+  "B0GQWSBMQ1": {
+    "first_seen": "2026-10-31",
+    "first_seen_at": "2026-10-31T14:16:09+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、128GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 119800
+  },
+  "B0GRTRCX5R": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 134601
+  },
+  "B0GRTHM63D": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 151601
+  },
+  "B09JK9F927": {
+    "first_seen": "2026-11-07",
+    "first_seen_at": "2026-11-07T07:15:07+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Anker PowerPort III 3-Port 65W Pod ホワイト - 最大65W出力の充電器 / USB-C×2 USB-A×1 | 65W USB-C/Type-C 急速充電器 ノートPCとスマホを3台同時充電。USB-C/Type-C 2ポートとUSB-A1ポート搭載。Anker GaN II採用。MacBook Pro MacBook Air iPad iPhone対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 5490
+  },
+  "B0GXZGG5TJ": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T21:14:23+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Anker Nano Universal Charger (4-in-1, 100W, Display) ダークグレー- トラベルアダプタ一体型充電器 | 自宅やオフィスで普段使いしている充電器を、そのまま海外へ。3種類のプラグを内蔵し、世界200以上の国と地域で使用可能。最大100Wの高出力でノートPCなど最大4台を同時充電。電圧検知ディスプレイ搭載。USB-C×3、USB-A×1",
+    "percent_off": 20,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 9590
+  },
+  "B0FH28F7SJ": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T00:13:22+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 15533,
+    "past": [
+      {
+        "first_seen": "2026-11-29",
+        "last_seen": "2026-11-29",
+        "title": "Belkin Qi2 25W ワイヤレス充電器 MagSafe対応 3in1充電スタンド iPhone 18・Apple Watch対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電対応 冷却ファン搭載、iPhone18/17〜12、Apple Watch・AirPods対応、充電器&ケ一ブ儿付属 2年保証 チャコールブラック",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 14680,
+        "percent_off": 18
+      }
+    ]
+  },
+  "B0GX8DRYCX": {
+    "first_seen": "2026-09-03",
+    "first_seen_at": "2026-09-03T12:14:47+09:00",
+    "last_seen": "2026-12-23",
+    "title": "HUAWEI WATCH FIT 5 スマートウォッチ 薄型軽量 大画面 GPS内蔵 10日間ロングバッテリー 通知 健康管理 心拍数 睡眠 ブラック | iPhone対応 android対応 1.82インチ画面 2500nits高輝度 ワークアウト 転倒検知 情緒測定 生理周期管理 64GBストレージ 録音機能 ランニング 防水",
+    "percent_off": 21,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 21490
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": 27,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 10980
   },
   "B0DNLRYJ9X": {
     "first_seen": "2026-12-08",
@@ -1834,26 +1896,6 @@
       }
     ]
   },
-  "B0FL6ZD3WL": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-22",
-    "title": "エレコム ワイヤレスキーボード Precisionist プレシジョニスト Bluetooth 無線2.4GHz マルチペアリング4台 充電式 薄型パンタグラフ式 フルサイズ ブラック TK-PN10FMPABK",
-    "percent_off": 42,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 5210
-  },
-  "B0FJRCJ1SN": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-22",
-    "title": "【リニューアル】 エレコム ワイヤレスマウス 静音 充電式 OSMOD Six Bluetooth 無線2.4GHz両対応 2台まで接続 マルチペアリング 6ボタン ブラック M-MY35MBSABK",
-    "percent_off": 33,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 2690
-  },
   "B0H33PTLSH": {
     "first_seen": "2026-11-14",
     "first_seen_at": "2026-11-14T21:14:56+09:00",
@@ -2016,27 +2058,6 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0DRFQNPDQ": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T03:13:59+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-    "percent_off": 16,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T16:14:07+09:00",
@@ -2056,27 +2077,6 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13980
-  },
-  "B0D16ZYVPN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T20:13:29+09:00",
-    "last_seen": "2026-12-22",
-    "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-    "percent_off": 18,
-    "brand": "山善(YAMAZEN)",
-    "genre": "エアフライヤー",
-    "price": 8980,
-    "past": [
-      {
-        "first_seen": "2026-10-01",
-        "last_seen": "2026-11-12",
-        "title": "[山善] ノンフライヤー 4.5L 大容量 電気フライヤー ノンオイル エアフライヤー 3~5人用 家庭用 卓上 揚げ物 惣菜 タイマー 温度調節 レシピブック付き ブラック YAH-AC120(B)",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
-      }
-    ]
   },
   "B0F6WBD45J": {
     "first_seen": "2026-12-16",
