@@ -1,14 +1,4 @@
 {
-  "B0FWDQR9JF": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T17:13:59+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ - Nano-texture ガラス、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1 によるWi-Fi 7 + C1X による5G モバイル通信、Face ID - シルバー",
-    "percent_off": 24,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 279443
-  },
   "B0FWDFGWTT": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T10:14:14+09:00",
@@ -49,6 +39,27 @@
     "genre": "Apple製品",
     "price": 42800
   },
+  "B0DL76T2FJ": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T09:13:39+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+    "percent_off": 19,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 264921,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-05",
+        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 5
+      }
+    ]
+  },
   "B0GJTW9CL8": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -87,27 +98,6 @@
         "genre": "Apple製品",
         "price": 35400,
         "percent_off": 15
-      }
-    ]
-  },
-  "B0DL76T2FJ": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-    "percent_off": 16,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 273146,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-05",
-        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 5
       }
     ]
   },
@@ -617,6 +607,26 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 51919
+  },
+  "B0DZ82G6D3": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T15:14:19+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6、12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバ ッテリー - ピンク",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 120395
+  },
+  "B0F4WF4DKS": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T15:14:19+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6- ピンク + 2年延長保証 AppleCare+ for iPad(A16)",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 133194
   },
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
@@ -1720,6 +1730,16 @@
       }
     ]
   },
+  "B0FWDQR9JF": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T17:13:59+09:00",
+    "last_seen": "2026-12-22",
+    "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ - Nano-texture ガラス、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1 によるWi-Fi 7 + C1X による5G モバイル通信、Face ID - シルバー",
+    "percent_off": 24,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 279443
+  },
   "B09379M37J": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T22:13:02+09:00",
@@ -2577,26 +2597,6 @@
         "percent_off": 34
       }
     ]
-  },
-  "B0DZ82G6D3": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T15:14:19+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6、12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバ ッテリー - ピンク",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 119345
-  },
-  "B0F4WF4DKS": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T15:14:19+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6- ピンク + 2年延長保証 AppleCare+ for iPad(A16)",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 132144
   },
   "B0FWDDXGJ4": {
     "first_seen": "2026-12-20",
