@@ -512,7 +512,7 @@
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
     "last_seen": "2026-12-22",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
     "percent_off": 7,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -1404,16 +1404,6 @@
     "genre": "スマートウォッチ",
     "price": 154618
   },
-  "B0HHD7GHG3": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T21:14:05+09:00",
-    "last_seen": "2026-12-22",
-    "title": "GARMIN(ガーミン) vivoactive 6 French Gray フィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 43159
-  },
   "B0GQZVG4MD": {
     "first_seen": "2026-11-10",
     "first_seen_at": "2026-11-10T15:15:03+09:00",
@@ -1708,6 +1698,16 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0HHD7GHG3": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T21:14:05+09:00",
+    "last_seen": "2026-12-22",
+    "title": "GARMIN(ガーミン) vivoactive 6 French Gray フィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 43159
   },
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
