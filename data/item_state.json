@@ -405,16 +405,6 @@
     "genre": "Apple製品",
     "price": 119800
   },
-  "B0GQWSBMQ1": {
-    "first_seen": "2026-10-31",
-    "first_seen_at": "2026-10-31T14:16:09+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、128GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 119800
-  },
   "B0DL6PS74M": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -513,16 +503,6 @@
     "first_seen_at": "2026-11-11T15:15:38+09:00",
     "last_seen": "2026-12-24",
     "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 134601
-  },
-  "B0GRTRCX5R": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
     "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -773,11 +753,11 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
-  "B0CCJDKZZ8": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T21:13:13+09:00",
+  "B0CCJFY2V4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
     "last_seen": "2026-12-24",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) グリーン | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
@@ -863,6 +843,27 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 6280
+  },
+  "B0DRFQNPDQ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T03:13:59+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+    "percent_off": 16,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 3990,
+        "percent_off": 20
+      }
+    ]
   },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
@@ -984,6 +985,16 @@
         "percent_off": 22
       }
     ]
+  },
+  "B0D8RSX6W2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T00:15:39+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4990
   },
   "B0FYFDD1WW": {
     "first_seen": "2026-11-14",
@@ -1431,6 +1442,36 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13980
+  },
+  "B0GQWSBMQ1": {
+    "first_seen": "2026-10-31",
+    "first_seen_at": "2026-10-31T14:16:09+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、128GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 119800
+  },
+  "B0GRTRCX5R": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 134601
+  },
+  "B0CCJDKZZ8": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T21:13:13+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) グリーン | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990
   },
   "B0GQWFB3MV": {
     "first_seen": "2026-10-17",
@@ -1890,37 +1931,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 45900
   },
-  "B0CCJFY2V4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990
-  },
-  "B0DRFQNPDQ": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T03:13:59+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-    "percent_off": 16,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
   "B0B2QSZRCV": {
     "first_seen": "2026-09-22",
     "first_seen_at": "2026-09-22T22:14:54+09:00",
@@ -2001,16 +2011,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 4372
-  },
-  "B0D8RSX6W2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T00:15:39+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker MagGo Wireless Charger (Stand) ブラック | Qi2対応 マグネット式 ワイヤレス充電ステーション/ワイヤレス出力 MagSafe対応 iPhone 18 / 18 / 17 / 16",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4990
   },
   "B0D47LXJBG": {
     "first_seen": "2026-11-30",
