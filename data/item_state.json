@@ -940,37 +940,6 @@
     "genre": "モバイルバッテリー",
     "price": 6280
   },
-  "B0DRFQNPDQ": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T03:13:59+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-    "percent_off": 16,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
-  "B098SQSRRV": {
-    "first_seen": "2026-07-31",
-    "first_seen_at": "2026-07-31T12:00:00+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
-    "percent_off": 47,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1400
-  },
   "B0D53Z4WX3": {
     "first_seen": "2026-10-25",
     "first_seen_at": "2026-10-25T22:14:38+09:00",
@@ -1162,25 +1131,15 @@
     "genre": "充電器",
     "price": 2180
   },
-  "B09378JC6B": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T13:13:22+09:00",
+  "B09379M37J": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T22:13:02+09:00",
     "last_seen": "2026-12-23",
-    "title": "【Amazon.co.jp限定】 バッファロー microSD 128GB 100MB/s U1 V10 A1 RMSD-128U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
-    "percent_off": 25,
+    "title": "【Amazon.co.jp限定】 バッファロー microSD 32GB 100MB/s U1 V10 A1 RMSD-032U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
+    "percent_off": 24,
     "brand": "バッファロー",
     "genre": "SSD・メモリーカード",
-    "price": 3380
-  },
-  "B0H4YXRJ53": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T21:13:50+09:00",
-    "last_seen": "2026-12-23",
-    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
-    "percent_off": 16,
-    "brand": "SANDISK",
-    "genre": "SSD・メモリーカード",
-    "price": 5333
+    "price": 2180
   },
   "B0FMY19G96": {
     "first_seen": "2026-11-28",
@@ -1334,6 +1293,16 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 43200
+  },
+  "B0GQZVG4MD": {
+    "first_seen": "2026-11-10",
+    "first_seen_at": "2026-11-10T15:15:03+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 66819
   },
   "B0H8PKFJG4": {
     "first_seen": "2026-11-04",
@@ -1537,16 +1506,6 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
-  "B07NDLNBQ2": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T02:13:06+09:00",
-    "last_seen": "2026-12-23",
-    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
-  },
   "B088P8QYWN": {
     "first_seen": "2026-12-22",
     "first_seen_at": "2026-12-22T01:13:55+09:00",
@@ -1567,6 +1526,16 @@
         "percent_off": 27
       }
     ]
+  },
+  "B07NDLNBQ2": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T02:13:06+09:00",
+    "last_seen": "2026-12-23",
+    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
   },
   "B0H33R2TL2": {
     "first_seen": "2026-12-02",
@@ -1609,6 +1578,57 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0DRFQNPDQ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T03:13:59+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+    "percent_off": 16,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 3990,
+        "percent_off": 20
+      }
+    ]
+  },
+  "B098SQSRRV": {
+    "first_seen": "2026-07-31",
+    "first_seen_at": "2026-07-31T12:00:00+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Belkin USB充電器 40W iPhone17,16～12 デュアルUSB-C(20W x 2) PD3.0 急速充電対応 ホワイト WCB006dqWHJP",
+    "percent_off": 47,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1400
+  },
+  "B09378JC6B": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T13:13:22+09:00",
+    "last_seen": "2026-12-23",
+    "title": "【Amazon.co.jp限定】 バッファロー microSD 128GB 100MB/s U1 V10 A1 RMSD-128U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
+    "percent_off": 25,
+    "brand": "バッファロー",
+    "genre": "SSD・メモリーカード",
+    "price": 3380
+  },
+  "B0H4YXRJ53": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T21:13:50+09:00",
+    "last_seen": "2026-12-23",
+    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
+    "percent_off": 16,
+    "brand": "SANDISK",
+    "genre": "SSD・メモリーカード",
+    "price": 5333
   },
   "B0FWDFGWTT": {
     "first_seen": "2026-12-17",
@@ -2211,16 +2231,6 @@
     "genre": "スマートウォッチ",
     "price": 170164
   },
-  "B0GQZVG4MD": {
-    "first_seen": "2026-11-10",
-    "first_seen_at": "2026-11-10T15:15:03+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
-    "percent_off": 25,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 66819
-  },
   "B0BKPHMVPL": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T21:14:55+09:00",
@@ -2354,16 +2364,6 @@
         "percent_off": 14
       }
     ]
-  },
-  "B09379M37J": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T22:13:02+09:00",
-    "last_seen": "2026-12-22",
-    "title": "【Amazon.co.jp限定】 バッファロー microSD 32GB 100MB/s U1 V10 A1 RMSD-032U11HA/N | 100MB/s UHS-1 U1 microSDHC【 Nintendo Switch 対応 】V10 A1 IPX7 Full HD",
-    "percent_off": 24,
-    "brand": "バッファロー",
-    "genre": "SSD・メモリーカード",
-    "price": 2180
   },
   "B0HJB96X85": {
     "first_seen": "2026-11-26",
