@@ -387,16 +387,6 @@
     "genre": "Apple製品",
     "price": 80801
   },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0FRZ3NZS9": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:14:00+09:00",
@@ -426,6 +416,16 @@
         "percent_off": 10
       }
     ]
+  },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
   },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
@@ -1373,16 +1373,6 @@
     "genre": "スマートウォッチ",
     "price": 43200
   },
-  "B0FLYF8DDH": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T14:13:19+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
-    "percent_off": 25,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 59400
-  },
   "B0H8PKFJG4": {
     "first_seen": "2026-11-04",
     "first_seen_at": "2026-11-04T00:15:51+09:00",
@@ -1656,6 +1646,16 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13980
+  },
+  "B0FLYF8DDH": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T14:13:19+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 59400
   },
   "B0GQWRP5BZ": {
     "first_seen": "2026-12-22",
