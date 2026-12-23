@@ -682,7 +682,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2024 iMac 8 コア CPU、8 コア GPU の M4 チ",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0DL6MTB5K": {
      "last_seen": "2026-12-23",
@@ -696,8 +696,8 @@
     },
     "B0DL6PS74M": {
      "last_seen": "2026-12-23",
-     "pct": 0,
-     "points_pct": 1
+     "pct": 8,
+     "points_pct": 0
     },
     "B0DL6RT3DN": {
      "last_seen": "2026-12-23",
@@ -711,7 +711,7 @@
     },
     "B0DL76T2FJ": {
      "last_seen": "2026-12-23",
-     "pct": 18,
+     "pct": 16,
      "points_pct": 0
     },
     "B0DL78NHX7": {
@@ -1037,8 +1037,8 @@
     },
     "B0F4WF98RQ": {
      "last_seen": "2026-12-23",
-     "pct": 3,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0F4WHB7NB": {
      "last_seen": "2026-12-23",
@@ -1431,8 +1431,8 @@
     },
     "B0FQGJ91GZ": {
      "last_seen": "2026-12-23",
-     "pct": 10,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0FQGP2P41": {
      "last_seen": "2026-12-23",
@@ -1446,8 +1446,8 @@
     },
     "B0FRZ3NZS9": {
      "last_seen": "2026-12-23",
-     "pct": 10,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0FRZ3YWF3": {
      "last_seen": "2026-12-23",
@@ -2182,7 +2182,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツループ - （46mm）ケース用 ",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0FQFJY7M5": {
      "last_seen": "2026-12-23",
@@ -2540,7 +2540,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバ",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0FWDC2FKB": {
      "last_seen": "2026-12-18",
@@ -2574,8 +2574,8 @@
     },
     "B0FWDQR9JF": {
      "last_seen": "2026-12-23",
-     "pct": 0,
-     "points_pct": 1
+     "pct": 24,
+     "points_pct": 0
     },
     "B0FWDZRZK1": {
      "last_seen": "2026-12-23",
@@ -2585,7 +2585,7 @@
     "B0FWF7S68P": {
      "last_seen": "2026-12-23",
      "pct": 0,
-     "points_pct": 0
+     "points_pct": 1
     },
     "B0FX3ZQKNY": {
      "last_seen": "2026-12-23",
@@ -2619,7 +2619,7 @@
     },
     "B0FX46L5BG": {
      "last_seen": "2026-12-23",
-     "pct": 2,
+     "pct": 1,
      "points_pct": 0
     },
     "B0FX46NSHB": {
@@ -2644,12 +2644,12 @@
     },
     "B0GXXN9T6D": {
      "last_seen": "2026-12-23",
-     "pct": 1,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXPQZD7": {
      "last_seen": "2026-12-23",
-     "pct": 0,
+     "pct": 22,
      "points_pct": 0
     },
     "B0GXXTV8JQ": {
@@ -2830,7 +2830,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0GQW2939K": {
      "last_seen": "2026-12-09",
@@ -2859,7 +2859,7 @@
     },
     "B0GQWFB3MV": {
      "last_seen": "2026-12-23",
-     "pct": 0,
+     "pct": 7,
      "points_pct": 1
     },
     "B0GQWJCR4K": {
@@ -2924,7 +2924,7 @@
     },
     "B0GRTHM63D": {
      "last_seen": "2026-12-23",
-     "pct": 1,
+     "pct": 7,
      "points_pct": 0
     },
     "B0GRTHXQBV": {
@@ -3064,7 +3064,7 @@
     },
     "B0GXXW7D17": {
      "last_seen": "2026-12-23",
-     "pct": 0,
+     "pct": 6,
      "points_pct": 0
     },
     "B0GXXYM3ZX": {
@@ -3103,8 +3103,8 @@
    "members": {
     "B0GQW7QF6T": {
      "last_seen": "2026-12-23",
-     "pct": 9,
-     "points_pct": 0
+     "pct": 0,
+     "points_pct": 1
     },
     "B0GQW8TCDR": {
      "last_seen": "2026-12-15",
@@ -3243,7 +3243,7 @@
     },
     "B0GRV3B7PH": {
      "last_seen": "2026-12-23",
-     "pct": 9,
+     "pct": 1,
      "points_pct": 0
     },
     "B0GRV4TX94": {
@@ -3318,7 +3318,7 @@
     },
     "B0GXY155HF": {
      "last_seen": "2026-12-23",
-     "pct": 8,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXY2CTZ8": {
@@ -3344,7 +3344,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載15インチノートブッ",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0GR1JD976": {
      "last_seen": "2026-12-23",
@@ -3435,7 +3435,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-12-17",
@@ -4550,7 +4550,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro (256 GB) - シルバー",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0HJ9TVNN6": {
      "last_seen": "2026-12-23",
@@ -4726,7 +4726,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone Duo (256 GB) - スターホワイト | 7.",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0HJ9S8FF9": {
      "last_seen": "2026-12-23",
@@ -4772,7 +4772,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "ワイヤレス充電ケース付きApple AirPods 5ワイヤレスイヤーバッド",
-   "last_sweep_at": "2026-12-23T03:07:21+09:00",
+   "last_sweep_at": "2026-12-23T10:07:17+09:00",
    "members": {
     "B0HJ9VNBZ8": {
      "last_seen": "2026-12-23",

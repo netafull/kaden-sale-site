@@ -1,4 +1,14 @@
 {
+  "B0FWDQR9JF": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T17:13:59+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 11インチiPad Pro(M5):Nano-texture ガラス、1TB、Wi-Fi 7 + C1X による5G - シルバー | Ultra Retina XDR ディスプレイ、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1 によるWi-Fi 7 + C1X による5G モバイル通信、Face ID",
+    "percent_off": 24,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 279443
+  },
   "B0FWDFGWTT": {
     "first_seen": "2026-12-17",
     "first_seen_at": "2026-12-17T10:14:14+09:00",
@@ -39,27 +49,6 @@
     "genre": "Apple製品",
     "price": 42800
   },
-  "B0DL76T2FJ": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-    "percent_off": 18,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 268191,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-05",
-        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 5
-      }
-    ]
-  },
   "B0GJTW9CL8": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -98,6 +87,27 @@
         "genre": "Apple製品",
         "price": 35400,
         "percent_off": 15
+      }
+    ]
+  },
+  "B0DL76T2FJ": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T09:13:39+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+    "percent_off": 16,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 274752,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-05",
+        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 5
       }
     ]
   },
@@ -159,7 +169,7 @@
     "percent_off": 14,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 248109
+    "price": 247785
   },
   "B0HM6LHBSL": {
     "first_seen": "2026-12-22",
@@ -367,36 +377,6 @@
     "genre": "Apple製品",
     "price": 48800
   },
-  "B0FQGJ91GZ": {
-    "first_seen": "2026-12-23",
-    "first_seen_at": "2026-12-23T02:14:00+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 69495,
-    "past": [
-      {
-        "first_seen": "2026-09-24",
-        "last_seen": "2026-11-11",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 10
-      },
-      {
-        "first_seen": "2026-12-07",
-        "last_seen": "2026-12-07",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 69495,
-        "percent_off": 10
-      }
-    ]
-  },
   "B0HJB77S18": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T17:14:16+09:00",
@@ -416,36 +396,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 89800
-  },
-  "B0FRZ3NZS9": {
-    "first_seen": "2026-12-23",
-    "first_seen_at": "2026-12-23T02:14:00+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 82295,
-    "past": [
-      {
-        "first_seen": "2026-10-27",
-        "last_seen": "2026-11-11",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 10
-      },
-      {
-        "first_seen": "2026-12-07",
-        "last_seen": "2026-12-07",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 82295,
-        "percent_off": 10
-      }
-    ]
   },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
@@ -477,25 +427,26 @@
     "genre": "Apple製品",
     "price": 119800
   },
-  "B0GQW7QF6T": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T11:13:13+09:00",
+  "B0DL6PS74M": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T09:13:39+09:00",
     "last_seen": "2026-12-23",
-    "title": "Apple 13インチiPad Air(M4):Liquid Retinaディスプレイ、1TB、Wi-Fi 7 - スターライト | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 9,
+    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
+    "percent_off": 8,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 247339
-  },
-  "B0GRV3B7PH": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T11:13:13+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 13インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 13-inch (M4)|ダウンロード版",
-    "percent_off": 9,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 266139
+    "price": 299473,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-16",
+        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 243654,
+        "percent_off": 25
+      }
+    ]
   },
   "B0GRTST8MJ": {
     "first_seen": "2026-11-24",
@@ -512,6 +463,16 @@
     "first_seen_at": "2026-10-17T22:15:06+09:00",
     "last_seen": "2026-12-23",
     "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - スターライト | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
+  "B0GQWFB3MV": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
     "percent_off": 7,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -546,6 +507,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 171800
+  },
+  "B0GRTHM63D": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 151601
   },
   "B0GRTX5F2S": {
     "first_seen": "2026-11-27",
@@ -1018,16 +989,6 @@
     "genre": "充電器",
     "price": 3989
   },
-  "B07WWY33BK": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T22:13:11+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Anker PowerPort III Nano 20W ホワイト | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
-    "percent_off": 39,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 1090
-  },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
     "first_seen_at": "2026-09-07T21:14:48+09:00",
@@ -1037,6 +998,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3989
+  },
+  "B0CZKS697C": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-23",
+    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
+    "percent_off": null,
+    "brand": "CIO MATE",
+    "genre": "充電器",
+    "price": 1980
   },
   "B0GGYV99SR": {
     "first_seen": "2026-12-05",
@@ -1617,6 +1588,96 @@
       }
     ]
   },
+  "B0FQGJ91GZ": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T02:14:00+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 69495,
+    "past": [
+      {
+        "first_seen": "2026-09-24",
+        "last_seen": "2026-11-11",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 10
+      },
+      {
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 69495,
+        "percent_off": 10
+      }
+    ]
+  },
+  "B0FRZ3NZS9": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T02:14:00+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 82295,
+    "past": [
+      {
+        "first_seen": "2026-10-27",
+        "last_seen": "2026-11-11",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 10
+      },
+      {
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 82295,
+        "percent_off": 10
+      }
+    ]
+  },
+  "B0GQW7QF6T": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T11:13:13+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 13インチiPad Air(M4):Liquid Retinaディスプレイ、1TB、Wi-Fi 7 - スターライト | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 247339
+  },
+  "B0GRV3B7PH": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T11:13:13+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Apple 13インチiPad Air（M4）：Liquid Retinaディスプレイ、1TB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スターライト + 2年延長 AppleCare+ for iPad Air 13-inch (M4)|ダウンロード版",
+    "percent_off": 9,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 266139
+  },
+  "B07WWY33BK": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T22:13:11+09:00",
+    "last_seen": "2026-12-23",
+    "title": "Anker PowerPort III Nano 20W ホワイト | (PD 充電器 20W USB-C 超小型急速充電器)【PSE技術基準適合/PowerIQ 3.0 (Gen2)搭載】 iPhone 15 / 14 / 13 iPad Air (第5世代) Android その他 各種機器対応",
+    "percent_off": 39,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 1090
+  },
   "B096S2CTHS": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T00:15:15+09:00",
@@ -1677,16 +1738,6 @@
     "genre": "スマートウォッチ",
     "price": 21490
   },
-  "B0GQWFB3MV": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 136800
-  },
   "B0GQWWWH1T": {
     "first_seen": "2026-10-13",
     "first_seen_at": "2026-10-13T10:16:05+09:00",
@@ -1736,16 +1787,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 134601
-  },
-  "B0GRTHM63D": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-23",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 151601
   },
   "B09JK9F927": {
     "first_seen": "2026-11-07",
@@ -2272,16 +2313,6 @@
       }
     ]
   },
-  "B0FWDQR9JF": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T17:13:59+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ - Nano-texture ガラス、1TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1 によるWi-Fi 7 + C1X による5G モバイル通信、Face ID - シルバー",
-    "percent_off": 24,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 279443
-  },
   "B09379M37J": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T22:13:02+09:00",
@@ -2596,27 +2627,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 25300
-  },
-  "B0DL6PS74M": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 299473,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-16",
-        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - グリーン",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 243654,
-        "percent_off": 25
-      }
-    ]
   },
   "B0FQFWP46C": {
     "first_seen": "2026-12-21",
@@ -4344,16 +4354,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 45100
-  },
-  "B0CZKS697C": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-16",
-    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
-    "percent_off": 8,
-    "brand": "CIO MATE",
-    "genre": "充電器",
-    "price": 1825
   },
   "B0F99GKMZH": {
     "first_seen": "2026-12-11",
