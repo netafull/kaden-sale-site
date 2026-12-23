@@ -952,6 +952,16 @@
    "seed": "B0DZ7YJC17",
    "variation_count": 13
   },
+  "B0DZFP2X4Y": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "Apple Watch磁気充電ケーブル(1 m)",
+   "last_sweep_at": "2026-12-24T06:07:22+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B0DZFP2X4Y",
+   "variation_count": null
+  },
   "B0F4XF5YSC": {
    "aliases": {
     "B0DZ7VR1V5": "2026-12-04"
@@ -977,7 +987,7 @@
     },
     "B0DZ82G6D3": {
      "last_seen": "2026-12-24",
-     "pct": 5,
+     "pct": 0,
      "points_pct": 1
     },
     "B0DZ82QWKP": {
@@ -1037,7 +1047,7 @@
     },
     "B0F4WF4DKS": {
      "last_seen": "2026-12-24",
-     "pct": 6,
+     "pct": 1,
      "points_pct": 0
     },
     "B0F4WF98RQ": {
@@ -1112,7 +1122,7 @@
     },
     "B0GXXNYV6R": {
      "last_seen": "2026-12-24",
-     "pct": 4,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXP2GGB": {
@@ -4041,6 +4051,16 @@
    "members": {},
    "no_variations": true,
    "seed": "B0HGGTS7VZ",
+   "variation_count": null
+  },
+  "B0HJB5CPZJ": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "Apple Watch磁気高速充電 - USB-Cケーブル(1 m)",
+   "last_sweep_at": "2026-12-24T06:07:22+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B0HJB5CPZJ",
    "variation_count": null
   },
   "B0HJBYHPRM": {
