@@ -39,16 +39,6 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0GJTXZHDX": {
-    "first_seen": "2026-08-07",
-    "first_seen_at": "2026-08-07T09:18:51+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple AirTag 4個入り(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 15639
-  },
   "B0HJB8FM84": {
     "first_seen": "2026-12-22",
     "first_seen_at": "2026-12-22T00:14:05+09:00",
@@ -518,6 +508,27 @@
     "genre": "Apple製品",
     "price": 171800
   },
+  "B0GQWKVZJX": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T05:13:47+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、512GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 171800,
+    "past": [
+      {
+        "first_seen": "2026-11-20",
+        "last_seen": "2026-12-07",
+        "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、512GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 168800,
+        "percent_off": 7
+      }
+    ]
+  },
   "B0GQWPPYD8": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T22:13:40+09:00",
@@ -823,16 +834,6 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0F6MFJNM1": {
-    "first_seen": "2026-12-12",
-    "first_seen_at": "2026-12-12T21:13:47+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Anker Nano Power Bank (5000mAh, MagGo, Slim) ゴールド Qi2認証 薄型 8.6mm | モバイルバッテリー Qi2認証 ワイヤレス充電 最大出力15W MagSafe対応 マグネット式ワイヤレス充電対応 コンパクト スリ 軽量 薄型 8.6mm 小型 iPhone 18 / 17 / 16 / 15シリーズ / Air 対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 7990
-  },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T23:14:01+09:00",
@@ -1116,27 +1117,6 @@
     "brand": "SANDISK",
     "genre": "SSD・メモリーカード",
     "price": 5333
-  },
-  "B0FMY19G96": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-24",
-    "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-    "percent_off": 30,
-    "brand": "LG",
-    "genre": "モニター・ディスプレイ",
-    "price": 76000,
-    "past": [
-      {
-        "first_seen": "2026-08-29",
-        "last_seen": "2026-11-09",
-        "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 34
-      }
-    ]
   },
   "B0F2DW782K": {
     "first_seen": "2026-12-15",
@@ -1432,6 +1412,27 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
+  "B088P8QYWN": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T01:13:55+09:00",
+    "last_seen": "2026-12-24",
+    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1150,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+        "brand": "エレコム(ELECOM)",
+        "genre": "キーボード・マウス",
+        "price": 990,
+        "percent_off": 27
+      }
+    ]
+  },
   "B07NDLNBQ2": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T02:13:06+09:00",
@@ -1472,6 +1473,47 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13980
+  },
+  "B0GJTXZHDX": {
+    "first_seen": "2026-08-07",
+    "first_seen_at": "2026-08-07T09:18:51+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple AirTag 4個入り(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 15639
+  },
+  "B0F6MFJNM1": {
+    "first_seen": "2026-12-12",
+    "first_seen_at": "2026-12-12T21:13:47+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Anker Nano Power Bank (5000mAh, MagGo, Slim) ゴールド Qi2認証 薄型 8.6mm | モバイルバッテリー Qi2認証 ワイヤレス充電 最大出力15W MagSafe対応 マグネット式ワイヤレス充電対応 コンパクト スリ 軽量 薄型 8.6mm 小型 iPhone 18 / 17 / 16 / 15シリーズ / Air 対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 7990
+  },
+  "B0FMY19G96": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
+    "last_seen": "2026-12-24",
+    "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
+    "percent_off": 30,
+    "brand": "LG",
+    "genre": "モニター・ディスプレイ",
+    "price": 76000,
+    "past": [
+      {
+        "first_seen": "2026-08-29",
+        "last_seen": "2026-11-09",
+        "title": "LG 有機EL ゲーミング モニター 27GX700A-B 26.5インチ/WQHD@280Hz/タンデムOLED/0.03ms/HDR TB500 | FF14推奨/最大輝度1500nit/DCI-P3 99.5%/VRR/AMD FreeSync Premium NVIDIA G-SYNC/アンチグレア/ハードウェアキャリブレーション/多機能スタンド/VGP2026 特別賞 金賞受賞",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 34
+      }
+    ]
   },
   "B0GQWSBMQ1": {
     "first_seen": "2026-10-31",
@@ -2051,27 +2093,6 @@
     "brand": "シャオミ(Xiaomi)",
     "genre": "モニター・ディスプレイ",
     "price": 30060
-  },
-  "B088P8QYWN": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T01:13:55+09:00",
-    "last_seen": "2026-12-23",
-    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1150,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-        "brand": "エレコム(ELECOM)",
-        "genre": "キーボード・マウス",
-        "price": 990,
-        "percent_off": 27
-      }
-    ]
   },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
@@ -8221,17 +8242,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 261900,
-    "archived": true
-  },
-  "B0GQWKVZJX": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T18:15:52+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、512GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 168800,
     "archived": true
   },
   "B0FNRMBR4X": {
