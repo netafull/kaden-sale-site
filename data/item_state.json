@@ -39,6 +39,37 @@
     "genre": "Apple製品",
     "price": 35400
   },
+  "B0GJTXZHDX": {
+    "first_seen": "2026-08-07",
+    "first_seen_at": "2026-08-07T09:18:51+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple AirTag 4個入り(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 15639
+  },
+  "B0HJB8FM84": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T00:14:05+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-04",
+        "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 35400,
+        "percent_off": 15
+      }
+    ]
+  },
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -69,27 +100,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 35400
-  },
-  "B0HJB8FM84": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T00:14:05+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-04",
-        "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 35400,
-        "percent_off": 15
-      }
-    ]
   },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
@@ -395,16 +405,6 @@
     "genre": "Apple製品",
     "price": 119800
   },
-  "B0GQWJCR4K": {
-    "first_seen": "2026-09-23",
-    "first_seen_at": "2026-09-23T17:14:35+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、128GB、Wi-Fi 7 - スペースグレイ | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 119800
-  },
   "B0DL6PS74M": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -488,6 +488,16 @@
     "genre": "Apple製品",
     "price": 136800
   },
+  "B0GQWJCR4K": {
+    "first_seen": "2026-09-23",
+    "first_seen_at": "2026-09-23T17:14:35+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、128GB、Wi-Fi 7 - スペースグレイ | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 121010
+  },
   "B0GRTP18HB": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -558,6 +568,26 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 51919
+  },
+  "B0DZ82G6D3": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T15:14:19+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6 - ピンク | 12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバッテリー",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 120925
+  },
+  "B0F4WF4DKS": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T15:14:19+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6- ピンク + 2年延長保証 AppleCare+ for iPad(A16)",
+    "percent_off": 6,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 133724
   },
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
@@ -2462,26 +2492,6 @@
       }
     ]
   },
-  "B0DZ82G6D3": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T15:14:19+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6 - ピンク | 12MP フロント/12MP バックカメラ、Touch ID、一日中使えるバッテリー",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 120395
-  },
-  "B0F4WF4DKS": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T15:14:19+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple 11 インチ iPad (A16): 11 インチモデル、Liquid Retina ディスプレイ、512GB、Wi-Fi 6- ピンク + 2年延長保証 AppleCare+ for iPad(A16)",
-    "percent_off": 6,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 133194
-  },
   "B0DSPVDYQ9": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T21:14:26+09:00",
@@ -2863,16 +2873,6 @@
         "percent_off": 28
       }
     ]
-  },
-  "B0GJTXZHDX": {
-    "first_seen": "2026-08-07",
-    "first_seen_at": "2026-08-07T09:18:51+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Apple AirTag 4個入り（第2世代）：紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 、探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 15639
   },
   "B0DPX84MBM": {
     "first_seen": "2026-11-10",
