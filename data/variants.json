@@ -768,7 +768,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "iPad(A16と第10世代)用Magic Keyboard Folio - 日",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0BJN7ZJF6": {
      "last_seen": "2026-12-23",
@@ -784,7 +784,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Pro（M5）用Magic Keyboard -",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0D3J6Y26W": {
      "last_seen": "2026-12-23",
@@ -875,7 +875,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air (M4) 用Magic Keyboard",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0DZ7YJC17": {
      "last_seen": "2026-12-23",
@@ -958,7 +958,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11 インチ iPad (A16): 11 インチモデル、Liqui",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0DZ7VLVTB": {
      "last_seen": "2026-12-23",
@@ -992,8 +992,8 @@
     },
     "B0DZ895SXY": {
      "last_seen": "2026-12-23",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0DZ8BQ2PB": {
      "last_seen": "2026-12-23",
@@ -1005,6 +1005,11 @@
      "pct": 0,
      "points_pct": 1
     },
+    "B0DZ8CG53B": {
+     "last_seen": "2026-12-23",
+     "pct": 0,
+     "points_pct": 1
+    },
     "B0DZ8FXFPG": {
      "last_seen": "2026-12-23",
      "pct": 0,
@@ -1012,8 +1017,8 @@
     },
     "B0DZ8HV6RT": {
      "last_seen": "2026-12-23",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0DZ8J8TR2": {
      "last_seen": "2026-12-23",
@@ -1021,7 +1026,7 @@
      "points_pct": 1
     },
     "B0F4W9KJFY": {
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-23",
      "pct": 2,
      "points_pct": 0
     },
@@ -1037,8 +1042,8 @@
     },
     "B0F4WF98RQ": {
      "last_seen": "2026-12-23",
-     "pct": null,
-     "points_pct": null
+     "pct": 3,
+     "points_pct": 0
     },
     "B0F4WHB7NB": {
      "last_seen": "2026-12-23",
@@ -1065,12 +1070,22 @@
      "pct": 2,
      "points_pct": 0
     },
+    "B0F4WV8TNK": {
+     "last_seen": "2026-12-23",
+     "pct": 2,
+     "points_pct": 0
+    },
     "B0F4WW84LP": {
      "last_seen": "2026-12-23",
      "pct": 2,
      "points_pct": 0
     },
     "B0F4WWM9DN": {
+     "last_seen": "2026-12-23",
+     "pct": 2,
+     "points_pct": 0
+    },
+    "B0F4X55957": {
      "last_seen": "2026-12-23",
      "pct": 2,
      "points_pct": 0
@@ -1105,13 +1120,18 @@
      "pct": 0,
      "points_pct": 0
     },
+    "B0GXXPR4KN": {
+     "last_seen": "2026-12-23",
+     "pct": 0,
+     "points_pct": 0
+    },
     "B0GXXPVZM2": {
      "last_seen": "2026-12-23",
      "pct": 0,
      "points_pct": 0
     },
     "B0GXXQQ29Q": {
-     "last_seen": "2026-12-22",
+     "last_seen": "2026-12-23",
      "pct": 0,
      "points_pct": 0
     },
@@ -1121,6 +1141,11 @@
      "points_pct": 0
     },
     "B0GXXSW7NM": {
+     "last_seen": "2026-12-23",
+     "pct": 0,
+     "points_pct": 0
+    },
+    "B0GXXTR1PG": {
      "last_seen": "2026-12-23",
      "pct": 0,
      "points_pct": 0
@@ -1138,13 +1163,13 @@
    },
    "no_variations": false,
    "seed": "B0DZ7WF87P",
-   "variation_count": 33
+   "variation_count": 37
   },
   "B0F5GPBW6S": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Pencil (USB-C): ピクセルレベルの精度。傾きを感知する",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0CL7Z6M4J": {
      "last_seen": "2026-12-23",
@@ -1195,7 +1220,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Magic Trackpad (USB-C) - ホワイト(Multi-Touc",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0DL6WXF1G": {
      "last_seen": "2026-12-23",
@@ -1354,7 +1379,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：P",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0FQFJN864": {
      "last_seen": "2026-12-23",
@@ -1412,7 +1437,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Series 11(GPSモデル)- 42mmローズゴー",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0FQFJ1XJN": {
      "last_seen": "2026-12-23",
@@ -1431,8 +1456,8 @@
     },
     "B0FQGJ91GZ": {
      "last_seen": "2026-12-23",
-     "pct": null,
-     "points_pct": null
+     "pct": 10,
+     "points_pct": 1
     },
     "B0FQGP2P41": {
      "last_seen": "2026-12-23",
@@ -1446,8 +1471,8 @@
     },
     "B0FRZ3NZS9": {
      "last_seen": "2026-12-23",
-     "pct": null,
-     "points_pct": null
+     "pct": 10,
+     "points_pct": 0
     },
     "B0FRZ3YWF3": {
      "last_seen": "2026-12-23",
@@ -1463,7 +1488,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0HJ9ZMG17": {
      "last_seen": "2026-12-23",
@@ -1519,7 +1544,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPSモデル）",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0FQFQ5BGS": {
      "last_seen": "2026-12-23",
@@ -1660,7 +1685,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - モダンバックル - （42mm）ケース用 ",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0FQFJFZ44": {
      "last_seen": "2026-12-23",
@@ -1694,8 +1719,8 @@
     },
     "B0FQGWJXBK": {
      "last_seen": "2026-12-23",
-     "pct": 0,
-     "points_pct": 1
+     "pct": 27,
+     "points_pct": 0
     },
     "B0FQGY7V77": {
      "last_seen": "2026-12-23",
@@ -1776,7 +1801,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツバンド - （40mm）ケース用 ",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0FQFM1QKM": {
      "last_seen": "2026-12-23",
@@ -2076,7 +2101,7 @@
    },
    "no_variations": false,
    "seed": "B0FQFM1QKM",
-   "variation_count": 58
+   "variation_count": 57
   },
   "B0FQJ766JD": {
    "aliases": {
@@ -2086,7 +2111,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone Air 512GB (SIMフリー)",
-   "last_sweep_at": "2026-12-23T08:07:13+09:00",
+   "last_sweep_at": "2026-12-23T15:07:13+09:00",
    "members": {
     "B0FQFLWSWZ": {
      "last_seen": "2026-12-23",
