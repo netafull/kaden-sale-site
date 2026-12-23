@@ -39,27 +39,6 @@
     "genre": "Apple製品",
     "price": 35400
   },
-  "B0HJB8FM84": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T00:14:05+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-04",
-        "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 35400,
-        "percent_off": 15
-      }
-    ]
-  },
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -90,6 +69,27 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 35400
+  },
+  "B0HJB8FM84": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T00:14:05+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-04",
+        "title": "Apple Watch SE 3（GPSモデル） | 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 35400,
+        "percent_off": 15
+      }
+    ]
   },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
@@ -498,16 +498,6 @@
     "genre": "Apple製品",
     "price": 134601
   },
-  "B0GRTQ9N6X": {
-    "first_seen": "2026-11-11",
-    "first_seen_at": "2026-11-11T15:15:38+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 134601
-  },
   "B0GQWKSTGS": {
     "first_seen": "2026-11-21",
     "first_seen_at": "2026-11-21T01:14:15+09:00",
@@ -538,6 +528,16 @@
         "percent_off": 7
       }
     ]
+  },
+  "B0GRTQ9N6X": {
+    "first_seen": "2026-11-11",
+    "first_seen_at": "2026-11-11T15:15:38+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、128GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 135811
   },
   "B0GRTX5F2S": {
     "first_seen": "2026-11-27",
