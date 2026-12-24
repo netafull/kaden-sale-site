@@ -20,6 +20,16 @@
    "seed": "B07PPMRRPW",
    "variation_count": null
   },
+  "B07XL5SKT1": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "Apple Watch Magnetic Charger to USB-A Ca",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B07XL5SKT1",
+   "variation_count": null
+  },
   "B086GYPJQN": {
    "aliases": {},
    "genre": "Apple製品",
@@ -682,7 +692,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2024 iMac 8 コア CPU、8 コア GPU の M4 チ",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0DL6MTB5K": {
      "last_seen": "2026-12-25",
@@ -2217,7 +2227,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツループ - （46mm）ケース用 ",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0FQFJY7M5": {
      "last_seen": "2026-12-25",
@@ -2575,7 +2585,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバ",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0FWDC2FKB": {
      "last_seen": "2026-12-18",
@@ -2850,7 +2860,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0GQW2J67Z": {
      "last_seen": "2026-12-25",
@@ -2874,7 +2884,7 @@
     },
     "B0GQWFB3MV": {
      "last_seen": "2026-12-25",
-     "pct": 0,
+     "pct": 7,
      "points_pct": 1
     },
     "B0GQWJCR4K": {
@@ -2909,7 +2919,7 @@
     },
     "B0GQWSBMQ1": {
      "last_seen": "2026-12-25",
-     "pct": 0,
+     "pct": 8,
      "points_pct": 1
     },
     "B0GQWWWH1T": {
@@ -2934,7 +2944,7 @@
     },
     "B0GRTHM63D": {
      "last_seen": "2026-12-25",
-     "pct": 1,
+     "pct": 7,
      "points_pct": 0
     },
     "B0GRTHXQBV": {
@@ -2979,7 +2989,7 @@
     },
     "B0GRTRCX5R": {
      "last_seen": "2026-12-25",
-     "pct": 1,
+     "pct": 8,
      "points_pct": 0
     },
     "B0GRTS4RWC": {
@@ -3069,12 +3079,12 @@
     },
     "B0GXXV4XKN": {
      "last_seen": "2026-12-25",
-     "pct": 0,
+     "pct": 7,
      "points_pct": 0
     },
     "B0GXXW7D17": {
      "last_seen": "2026-12-25",
-     "pct": 0,
+     "pct": 6,
      "points_pct": 0
     },
     "B0GXXYM3ZX": {
@@ -3364,7 +3374,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載15インチノートブッ",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0GR1JD976": {
      "last_seen": "2026-12-25",
@@ -3455,7 +3465,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-12-17",
@@ -4545,7 +4555,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro (256 GB) - シルバー",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0HJ9TVNN6": {
      "last_seen": "2026-12-25",
@@ -4721,7 +4731,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone Duo (256 GB) - スターホワイト | 7.",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0HJ9S8FF9": {
      "last_seen": "2026-12-25",
@@ -4729,6 +4739,11 @@
      "points_pct": null
     },
     "B0HJB2HWSS": {
+     "last_seen": "2026-12-25",
+     "pct": null,
+     "points_pct": null
+    },
+    "B0HJB5B189": {
      "last_seen": "2026-12-25",
      "pct": null,
      "points_pct": null
@@ -4761,13 +4776,13 @@
    },
    "no_variations": false,
    "seed": "B0HJ9S8FF9",
-   "variation_count": 5
+   "variation_count": 6
   },
   "B0HJC9K517": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "ワイヤレス充電ケース付きApple AirPods 5ワイヤレスイヤーバッド",
-   "last_sweep_at": "2026-12-25T01:07:14+09:00",
+   "last_sweep_at": "2026-12-25T08:07:14+09:00",
    "members": {
     "B0HJ9VNBZ8": {
      "last_seen": "2026-12-25",
