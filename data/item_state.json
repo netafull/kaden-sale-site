@@ -937,6 +937,16 @@
     "genre": "充電器",
     "price": 3790
   },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 42,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3790
+  },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
     "first_seen_at": "2026-07-28T12:00:00+09:00",
@@ -1352,10 +1362,10 @@
     "first_seen_at": "2026-07-30T12:00:00+09:00",
     "last_seen": "2026-12-25",
     "title": "SwitchBot スイッチボット スイッチ ボタンに適用 指ロボット スマートホーム ワイヤレス タイマー スマホで遠隔操作 ホワイト 工事不要 | 寒い夜も布団の中からスマホで消灯/工事不要で壁スイッチに後付け/一人暮らし 便利グッズ/Alexa・Google Home・Siriショートカット・IFTTT対応（別売のSwitchBotハブが必要）",
-    "percent_off": 24,
+    "percent_off": 20,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 3790
+    "price": 3984
   },
   "B09KCF5Z79": {
     "first_seen": "2026-12-25",
@@ -2185,16 +2195,6 @@
         "percent_off": 25
       }
     ]
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 42,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3790
   },
   "B0GF26RSYQ": {
     "first_seen": "2026-07-27",
