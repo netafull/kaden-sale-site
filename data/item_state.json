@@ -844,27 +844,6 @@
     "genre": "モバイルバッテリー",
     "price": 4674
   },
-  "B0CQY7SRTY": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T23:13:36+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 6990,
-    "past": [
-      {
-        "first_seen": "2026-09-13",
-        "last_seen": "2026-11-01",
-        "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 31
-      }
-    ]
-  },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T16:13:07+09:00",
@@ -1077,6 +1056,16 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 2180
+  },
+  "B0CM6BR4MR": {
+    "first_seen": "2026-11-25",
+    "first_seen_at": "2026-11-25T09:13:18+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Anker MagGo Wireless Charger (Pad) ホワイト | 【Qi2対応 / マグネット式ワイヤレス充電器 / 15W】MagSafe対応 iPhone 16 / 15 / 14 / 13 シリーズ",
+    "percent_off": 15,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3398
   },
   "B09378JC6B": {
     "first_seen": "2026-12-21",
@@ -1422,6 +1411,27 @@
     "brand": "Cosori",
     "genre": "エアフライヤー",
     "price": 13980
+  },
+  "B0CQY7SRTY": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T23:13:36+09:00",
+    "last_seen": "2026-12-24",
+    "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 6990,
+    "past": [
+      {
+        "first_seen": "2026-09-13",
+        "last_seen": "2026-11-01",
+        "title": "Anker Power Bank (20000mAh, 30W) ブラック | モバイルバッテリー 20000mAh 大容量 最大30W出力 USB-Cケーブル付属 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 Android iPad その他各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 31
+      }
+    ]
   },
   "B0F6MFJNM1": {
     "first_seen": "2026-12-12",
@@ -5328,16 +5338,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 357488
-  },
-  "B0CM6BR4MR": {
-    "first_seen": "2026-11-25",
-    "first_seen_at": "2026-11-25T09:13:18+09:00",
-    "last_seen": "2026-12-12",
-    "title": "Anker MagGo Wireless Charger (Pad) ホワイト | 【Qi2対応 / マグネット式ワイヤレス充電器 / 15W】MagSafe対応 iPhone 16 / 15 / 14 / 13 シリーズ",
-    "percent_off": 19,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3980
   },
   "B0D7TQ5G34": {
     "first_seen": "2026-12-08",
