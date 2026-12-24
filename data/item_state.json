@@ -914,15 +914,15 @@
     "genre": "充電器",
     "price": 3790
   },
-  "B0CZKS697C": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
+  "B0D53VJJ7F": {
+    "first_seen": "2026-07-28",
+    "first_seen_at": "2026-07-28T12:00:00+09:00",
     "last_seen": "2026-12-24",
-    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
+    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
     "percent_off": null,
-    "brand": "CIO MATE",
+    "brand": "CIO",
     "genre": "充電器",
-    "price": 1980
+    "price": 6589
   },
   "B0GGYV99SR": {
     "first_seen": "2026-12-05",
@@ -933,6 +933,16 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 5600
+  },
+  "B0CZKS697C": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-24",
+    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
+    "percent_off": null,
+    "brand": "CIO MATE",
+    "genre": "充電器",
+    "price": 1980
   },
   "B0D53VKL36": {
     "first_seen": "2026-07-29",
@@ -1399,16 +1409,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0D53VJJ7F": {
-    "first_seen": "2026-07-28",
-    "first_seen_at": "2026-07-28T12:00:00+09:00",
-    "last_seen": "2026-12-24",
-    "title": "CIO NovaPort TRIOⅡ 65W 2C1A PD急速充電器 USB-C×2+USB-A×1 3台同時充電 世界最小級 (ブラック) | ノートPC対応, MacBook対応, iPhone対応, iPad対応, Android対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 6589
   },
   "B0FJS3P8NT": {
     "first_seen": "2026-12-19",

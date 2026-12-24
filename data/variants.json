@@ -768,7 +768,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "iPad(A16と第10世代)用Magic Keyboard Folio - 日",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0BJN7ZJF6": {
      "last_seen": "2026-12-24",
@@ -784,7 +784,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Pro（M5）用Magic Keyboard -",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0D3J6Y26W": {
      "last_seen": "2026-12-24",
@@ -875,7 +875,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air (M4) 用Magic Keyboard",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0DZ7YJC17": {
      "last_seen": "2026-12-24",
@@ -968,7 +968,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11 インチ iPad (A16): 11 インチモデル、Liqui",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0DZ7VLVTB": {
      "last_seen": "2026-12-24",
@@ -997,8 +997,8 @@
     },
     "B0DZ85MZJ4": {
      "last_seen": "2026-12-24",
-     "pct": null,
-     "points_pct": null
+     "pct": 0,
+     "points_pct": 1
     },
     "B0DZ895SXY": {
      "last_seen": "2026-12-24",
@@ -1173,13 +1173,13 @@
    },
    "no_variations": false,
    "seed": "B0DZ7WF87P",
-   "variation_count": 35
+   "variation_count": 38
   },
   "B0F5GPBW6S": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Pencil (USB-C): ピクセルレベルの精度。傾きを感知する",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0CL7Z6M4J": {
      "last_seen": "2026-12-24",
@@ -1230,7 +1230,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Magic Trackpad (USB-C) - ホワイト(Multi-Touc",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0DL6WXF1G": {
      "last_seen": "2026-12-24",
@@ -1389,7 +1389,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：P",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0FQFJN864": {
      "last_seen": "2026-12-24",
@@ -1447,7 +1447,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Series 11(GPSモデル)- 42mmローズゴー",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0FQFJ1XJN": {
      "last_seen": "2026-12-24",
@@ -1466,8 +1466,8 @@
     },
     "B0FQG2B81Z": {
      "last_seen": "2026-12-24",
-     "pct": 0,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0FQGJ91GZ": {
      "last_seen": "2026-12-24",
@@ -1508,7 +1508,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0HJ9ZMG17": {
      "last_seen": "2026-12-24",
@@ -1564,7 +1564,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPSモデル）",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0FQFQ5BGS": {
      "last_seen": "2026-12-24",
@@ -1705,7 +1705,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - モダンバックル - （42mm）ケース用 ",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0FQFJFZ44": {
      "last_seen": "2026-12-24",
@@ -1821,7 +1821,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツバンド - （40mm）ケース用 ",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0FQFM1QKM": {
      "last_seen": "2026-12-24",
@@ -2131,7 +2131,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone Air 512GB (SIMフリー)",
-   "last_sweep_at": "2026-12-24T10:07:13+09:00",
+   "last_sweep_at": "2026-12-24T16:07:19+09:00",
    "members": {
     "B0FQFLWSWZ": {
      "last_seen": "2026-12-24",
