@@ -1,4 +1,25 @@
 {
+  "B0FQFPZW9G": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple iPhone Air 512GB (SIMフリー) - スカイブルー | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 172900,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 512GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 172900,
+        "percent_off": 23
+      }
+    ]
+  },
   "B0FQG1QPLW": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T01:13:59+09:00",
@@ -13,6 +34,48 @@
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
         "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 145900,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0FQFLWSWZ": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple iPhone Air 256GB (SIMフリー) - スペースブラック | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 21,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 149800,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 145900,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0FQGTZLWX": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple iPhone Air 256GB (SIMフリー) - クラウドホワイト | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 21,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 149800,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；クラウドホワイト",
         "brand": "Apple(アップル)",
         "genre": "Apple製品",
         "price": 145900,
@@ -1439,16 +1502,6 @@
     "genre": "スマートウォッチ",
     "price": 8950
   },
-  "B0BWF35J1G": {
-    "first_seen": "2026-10-15",
-    "first_seen_at": "2026-10-15T14:15:44+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
-    "percent_off": 19,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 51082
-  },
   "B0HF4QH3DH": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T21:14:02+09:00",
@@ -1458,16 +1511,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 170100
-  },
-  "B0HF4BLG1Y": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T09:14:26+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 154609
   },
   "B0FFT61X6F": {
     "first_seen": "2026-12-25",
@@ -1551,6 +1594,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 7051
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": 27,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 10980
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1661,6 +1714,36 @@
         "genre": "キーボード・マウス",
         "price": 9702,
         "percent_off": 31
+      }
+    ]
+  },
+  "B0BKP2XWY5": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
+    "percent_off": 26,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 2980,
+    "past": [
+      {
+        "first_seen": "2026-11-03",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 26
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 2950,
+        "percent_off": 26
       }
     ]
   },
@@ -2083,6 +2166,26 @@
       }
     ]
   },
+  "B0BWF35J1G": {
+    "first_seen": "2026-10-15",
+    "first_seen_at": "2026-10-15T14:15:44+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 51082
+  },
+  "B0HF4BLG1Y": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T09:14:26+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 154609
+  },
   "B0GZT5XM4R": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T21:13:50+09:00",
@@ -2215,27 +2318,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3990
-  },
-  "B0FQGTZLWX": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple iPhone Air 256GB (SIMフリー) - クラウドホワイト | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
-    "percent_off": 21,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 149800,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；クラウドホワイト",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 145900,
-        "percent_off": 23
-      }
-    ]
   },
   "B0CYZQ8HVG": {
     "first_seen": "2026-12-25",
@@ -2431,16 +2513,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": 27,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 10980
   },
   "B09Q5GNCRS": {
     "first_seen": "2026-11-28",
@@ -7060,17 +7132,6 @@
     "price": 18000,
     "archived": true
   },
-  "B0FQFLWSWZ": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 145900,
-    "archived": true
-  },
   "B0CL7Z6M4J": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -8314,28 +8375,6 @@
     "price": 93980,
     "archived": true
   },
-  "B0BKP2XWY5": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T11:13:37+09:00",
-    "last_seen": "2026-12-07",
-    "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
-    "percent_off": 26,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 2950,
-    "past": [
-      {
-        "first_seen": "2026-11-03",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 26
-      }
-    ],
-    "archived": true
-  },
   "B08GP2H88M": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T23:14:23+09:00",
@@ -9137,17 +9176,6 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 21879,
-    "archived": true
-  },
-  "B0FQFPZW9G": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T04:13:46+09:00",
-    "last_seen": "2026-12-07",
-    "title": "Apple iPhone Air 512GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 172900,
     "archived": true
   },
   "B0DW3TKWWN": {
