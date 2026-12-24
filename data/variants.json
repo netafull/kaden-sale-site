@@ -682,7 +682,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2024 iMac 8 コア CPU、8 コア GPU の M4 チ",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0DL6MTB5K": {
      "last_seen": "2026-12-24",
@@ -2227,7 +2227,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツループ - （46mm）ケース用 ",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0FQFJY7M5": {
      "last_seen": "2026-12-24",
@@ -2585,7 +2585,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバ",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0FWDC2FKB": {
      "last_seen": "2026-12-18",
@@ -2614,8 +2614,8 @@
     },
     "B0FWDQR9JF": {
      "last_seen": "2026-12-24",
-     "pct": 24,
-     "points_pct": 0
+     "pct": 0,
+     "points_pct": 1
     },
     "B0FWDZRZK1": {
      "last_seen": "2026-12-24",
@@ -2684,7 +2684,7 @@
     },
     "B0GXXPQZD7": {
      "last_seen": "2026-12-24",
-     "pct": 22,
+     "pct": 0,
      "points_pct": 0
     },
     "B0GXXTV8JQ": {
@@ -2710,7 +2710,7 @@
    },
    "no_variations": false,
    "seed": "B0FX46NSHB",
-   "variation_count": 18
+   "variation_count": 15
   },
   "B0FWJR4K4Q": {
    "aliases": {
@@ -2860,7 +2860,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11インチiPad Air（M4）：Liquid Retinaディス",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0GQW2J67Z": {
      "last_seen": "2026-12-24",
@@ -2919,7 +2919,7 @@
     },
     "B0GQWSBMQ1": {
      "last_seen": "2026-12-24",
-     "pct": 0,
+     "pct": 8,
      "points_pct": 1
     },
     "B0GQWWWH1T": {
@@ -2989,7 +2989,7 @@
     },
     "B0GRTRCX5R": {
      "last_seen": "2026-12-24",
-     "pct": 1,
+     "pct": 8,
      "points_pct": 0
     },
     "B0GRTS4RWC": {
@@ -3079,7 +3079,7 @@
     },
     "B0GXXV4XKN": {
      "last_seen": "2026-12-24",
-     "pct": 0,
+     "pct": 7,
      "points_pct": 0
     },
     "B0GXXW7D17": {
@@ -3374,7 +3374,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載15インチノートブッ",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0GR1JD976": {
      "last_seen": "2026-12-24",
@@ -3443,7 +3443,7 @@
     },
     "B0GRTVRZWP": {
      "last_seen": "2026-12-24",
-     "pct": 2,
+     "pct": 3,
      "points_pct": 0
     },
     "B0GRTZH3X2": {
@@ -3465,7 +3465,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0GR1FMTNG": {
      "last_seen": "2026-12-17",
@@ -3590,7 +3590,7 @@
    },
    "no_variations": false,
    "seed": "B0GR1QRHVC",
-   "variation_count": 22
+   "variation_count": 20
   },
   "B0GT2W1KLS": {
    "aliases": {},
@@ -4550,12 +4550,12 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro (256 GB) - シルバー",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0HJ9TVNN6": {
      "last_seen": "2026-12-24",
-     "pct": 0,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     },
     "B0HJ9VQ6Q8": {
      "last_seen": "2026-12-24",
@@ -4634,8 +4634,8 @@
     },
     "B0HM6TRHXR": {
      "last_seen": "2026-12-24",
-     "pct": 0,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM6TTHV9": {
      "last_seen": "2026-12-24",
@@ -4709,8 +4709,8 @@
     },
     "B0HM75LR1J": {
      "last_seen": "2026-12-24",
-     "pct": 0,
-     "points_pct": 0
+     "pct": null,
+     "points_pct": null
     },
     "B0HM783GG5": {
      "last_seen": "2026-12-24",
@@ -4720,13 +4720,13 @@
    },
    "no_variations": false,
    "seed": "B0HJB462SW",
-   "variation_count": 28
+   "variation_count": 27
   },
   "B0HJC83N5V": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone Duo (256 GB) - スターホワイト | 7.",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0HJ9S8FF9": {
      "last_seen": "2026-12-24",
@@ -4772,7 +4772,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "ワイヤレス充電ケース付きApple AirPods 5ワイヤレスイヤーバッド",
-   "last_sweep_at": "2026-12-24T11:07:21+09:00",
+   "last_sweep_at": "2026-12-24T18:07:15+09:00",
    "members": {
     "B0HJ9VNBZ8": {
      "last_seen": "2026-12-24",
