@@ -123,27 +123,6 @@
       }
     ]
   },
-  "B0DL76T2FJ": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T09:13:39+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-    "percent_off": 16,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 274752,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-05",
-        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 5
-      }
-    ]
-  },
   "B0HJB1RSC8": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -1041,6 +1020,16 @@
     "genre": "充電器",
     "price": 3790
   },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 42,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3790
+  },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
     "first_seen_at": "2026-07-28T12:00:00+09:00",
@@ -1741,16 +1730,6 @@
       }
     ]
   },
-  "B0GSHC4PWG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-25",
-    "title": "【New】Amazon Fire TV Stick 4K | 4Kの高画質ストリーミング | 新しいFire TVリモコン付属 | ストリーミングメディアプレイヤー",
-    "percent_off": 38,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 7051
-  },
   "B0G2TXBSWJ": {
     "first_seen": "2026-11-13",
     "first_seen_at": "2026-11-13T00:15:52+09:00",
@@ -1760,6 +1739,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 10980
+  },
+  "B0GSHC4PWG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-25",
+    "title": "【New】Amazon Fire TV Stick 4K | 4Kの高画質ストリーミング | 新しいFire TVリモコン付属 | ストリーミングメディアプレイヤー",
+    "percent_off": 19,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 7051
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -2292,6 +2281,27 @@
       }
     ]
   },
+  "B0DL76T2FJ": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T09:13:39+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+    "percent_off": 16,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 274752,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-05",
+        "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 5
+      }
+    ]
+  },
   "B0FQFPZW9G": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T06:14:06+09:00",
@@ -2362,16 +2372,6 @@
         "percent_off": 24
       }
     ]
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 42,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3790
   },
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
