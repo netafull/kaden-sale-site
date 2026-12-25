@@ -347,16 +347,6 @@
     "genre": "Apple製品",
     "price": 48800
   },
-  "B0HJB77S18": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T17:14:16+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 80801
-  },
   "B0FRZ2RXQC": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T19:14:05+09:00",
@@ -366,6 +356,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 76234
+  },
+  "B0HJB77S18": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T17:14:16+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 80801
   },
   "B0DL6MTB5K": {
     "first_seen": "2026-12-25",
@@ -459,16 +459,6 @@
     "genre": "Apple製品",
     "price": 136800
   },
-  "B0GQWFB3MV": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 136800
-  },
   "B0GRTQ9N6X": {
     "first_seen": "2026-11-11",
     "first_seen_at": "2026-11-11T15:15:38+09:00",
@@ -488,16 +478,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 134601
-  },
-  "B0GRTHM63D": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 151601
   },
   "B0GRTX5F2S": {
     "first_seen": "2026-11-27",
@@ -704,11 +684,11 @@
       }
     ]
   },
-  "B0DPX8BQ4P": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T21:14:23+09:00",
+  "B0DPX7W84T": {
+    "first_seen": "2026-10-20",
+    "first_seen_at": "2026-10-20T15:15:01+09:00",
     "last_seen": "2026-12-26",
-    "title": "Anker Soundcore Q30i ピンク (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
+    "title": "Anker Soundcore Q30i ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
     "percent_off": 10,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
@@ -724,15 +704,26 @@
     "genre": "ワイヤレスイヤホン",
     "price": 30600
   },
-  "B0HHFPDCSV": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T22:13:57+09:00",
+  "B0FL2HYBGJ": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
     "last_seen": "2026-12-26",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 チェリーチョコレート",
+    "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
     "percent_off": 23,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
-    "price": 45900
+    "price": 45900,
+    "past": [
+      {
+        "first_seen": "2026-09-23",
+        "last_seen": "2026-11-02",
+        "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
   },
   "B0C6MK4LXR": {
     "first_seen": "2026-12-24",
@@ -764,6 +755,36 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 20500
+  },
+  "B0FPQN7DBD": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-26",
+    "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ハイブリッドデュアルドライバー(BAドライバー+ダイナミックドライバー) ブルー | ワイヤレスイヤホン、Bluetooth、ハイブリッドノイズキャンセリング2.0、ハイレゾワイヤレスLDAC、マルチポイント、防塵・防水、ワイヤレス充電対応、スマートタッチディスプレイ搭載 /JBLTOURPRO3BLU",
+    "percent_off": 20,
+    "brand": "JBL",
+    "genre": "ワイヤレスイヤホン",
+    "price": 23990,
+    "past": [
+      {
+        "first_seen": "2026-10-14",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/デュアルドライバー/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ブルー /JBLTOURPRO3BLU",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 25
+      },
+      {
+        "first_seen": "2026-11-28",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン デュアルドライバー ブルー | bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ネイビー /JBLTOURPRO3BLU",
+        "brand": "JBL",
+        "genre": "ワイヤレスイヤホン",
+        "price": 23990,
+        "percent_off": 24
+      }
+    ]
   },
   "B0CBKQZXT7": {
     "first_seen": "2026-12-25",
@@ -816,6 +837,16 @@
     "genre": "モバイルバッテリー",
     "price": 8990
   },
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
+    "last_seen": "2026-12-26",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 33,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4580
+  },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T23:14:01+09:00",
@@ -825,16 +856,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 4674
-  },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-26",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5980
   },
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
@@ -929,21 +950,52 @@
       }
     ]
   },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
+  "B0DRFQNPDQ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T03:13:59+09:00",
     "last_seen": "2026-12-26",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 42,
+    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+    "percent_off": 16,
     "brand": "Anker",
-    "genre": "充電器",
-    "price": 3790
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 3990,
+        "percent_off": 20
+      }
+    ]
+  },
+  "B0FMXR6TR7": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T01:13:34+09:00",
+    "last_seen": "2026-12-26",
+    "title": "【アマゾン限定】Belkin モバイルバッテリー 3C認証 軽量 10000mAh 20W USB-Cケーブル内蔵 2台同時充電 ズートピア | BoostCharge ccc認証 モバイルバッテリー PD対応 PPS対応 iPhone18，17〜12対応 Android対応 PSE認証 機内持込可能 コンパクト アウトドア 災害対策 2年保証 2500ドルのCEW補償",
+    "percent_off": 16,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 3713
   },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
     "first_seen_at": "2026-09-08T21:14:34+09:00",
     "last_seen": "2026-12-26",
     "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 42,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3790
+  },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
     "percent_off": 42,
     "brand": "Anker",
     "genre": "充電器",
@@ -1389,36 +1441,6 @@
       }
     ]
   },
-  "B0DHCY37HY": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
-    "last_seen": "2026-12-26",
-    "title": "【1台4役】SwitchBot 空気清浄機 Table 25畳対応 5層浄化 花粉 ニオイ対策 ペット対応 静音 省エネ アプリ・音声操作 | 360°吸気 空気循環 花粉・ホコリ・抜け毛を集じん ペット臭・生活臭対策 自動風量調整 空気質の見える化 スケジュール設定 ムードライト ワイヤレス充電 サイドテーブル Alexa・Google Home・Siriに対応",
-    "percent_off": 30,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 19790,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "【1台4役】SwitchBot 空気清浄機 Table 25畳対応 空気浄化 花粉対策 脱臭 ワイヤレス充電 静音 省エネ HEPA フィルター | 360°吸気 空気循環 花粉・ホコリ・抜け毛を集じん ペット臭・生活臭対策 アプリ操作 タイマー機能 ムードライト リビング・寝室向け Alexa Google Home Siriに対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 26
-      },
-      {
-        "first_seen": "2026-11-30",
-        "last_seen": "2026-12-07",
-        "title": "【1台4役】SwitchBot 空気清浄機 Table 25畳対応 5層浄化 花粉 ニオイ対策 ペット対応 静音 省エネ アプリ・音声操作 | 360°吸気 空気循環 花粉・ホコリ・抜け毛を集じん ペット臭・生活臭対策 自動風量調整 空気質の見える化 スケジュール設定 ムードライト ワイヤレス充電 サイドテーブル Alexa・Google Home・Siriに対応",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 19790,
-        "percent_off": 30
-      }
-    ]
-  },
   "B07B7NXV4R": {
     "first_seen": "2026-07-30",
     "first_seen_at": "2026-07-30T12:00:00+09:00",
@@ -1428,6 +1450,36 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 3600
+  },
+  "B0DYD1R49S": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T01:13:34+09:00",
+    "last_seen": "2026-12-26",
+    "title": "SwitchBot 空気清浄機Table スマートリモコン ハブ2 アレクサ - スイッチボット 25畳 小型 省エネ 大風量 360度全方位 浄化 消臭 除菌 集じん HEPA フィルター 花粉 ニオイ対策 タイマー機能 Alexa Google Home Siriに対応 (空気清浄機Table 1点+ハブ2 1点)",
+    "percent_off": 27,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 27669,
+    "past": [
+      {
+        "first_seen": "2026-11-06",
+        "last_seen": "2026-11-13",
+        "title": "SwitchBot 空気清浄機Table スマートリモコン ハブ2 アレクサ - スイッチボット 25畳 小型 省エネ 大風量 360度全方位 浄化 消臭 除菌 集じん HEPA フィルター 花粉 ニオイ対策 タイマー機能 Alexa Google Home Siriに対応 (空気清浄機Table 1点+ハブ2 1点)",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 23
+      },
+      {
+        "first_seen": "2026-11-30",
+        "last_seen": "2026-12-04",
+        "title": "SwitchBot 空気清浄機Table スマートリモコン ハブ2 アレクサ - スイッチボット 25畳 小型 省エネ 大風量 360度全方位 浄化 消臭 除菌 集じん HEPA フィルター 花粉 ニオイ対策 タイマー機能 Alexa Google Home Siriに対応 (空気清浄機Table 1点+ハブ2 1点)",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 27770,
+        "percent_off": 27
+      }
+    ]
   },
   "B0FB3LPDBQ": {
     "first_seen": "2026-12-25",
@@ -1647,16 +1699,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 171805
-  },
-  "B0GQLM2HG7": {
-    "first_seen": "2026-11-18",
-    "first_seen_at": "2026-11-18T22:15:10+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Xiaomi Redmi Watch 6 シャオミ スマートウォッチ GPS Bluetooth通話 着信通知 防水 24日間持続 iPhone対応 | 2.07インチ有機EL 2000nits高輝度 薄型軽量 GPS/GNSS搭載 Bluetooth通話対応 録音機能 24日間バッテリー 24時間モニタリング 女性健康管理 スポーツモード ランニング 5ATM防水 水中心拍測定",
-    "percent_off": 16,
-    "brand": "シャオミ(Xiaomi)",
-    "genre": "スマートウォッチ",
-    "price": 12460
   },
   "B0FFT61X6F": {
     "first_seen": "2026-12-25",
@@ -1936,26 +1978,15 @@
       }
     ]
   },
-  "B0BKPCB1TC": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T23:14:11+09:00",
+  "B0BKPL1VKW": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T21:14:48+09:00",
     "last_seen": "2026-12-26",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LBL ラージ ブルー M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
     "percent_off": 22,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4108,
-    "past": [
-      {
-        "first_seen": "2026-11-13",
-        "last_seen": "2026-11-13",
-        "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LBL ラージ ブルー M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      }
-    ]
+    "price": 4136
   },
   "B0D9Y1J4NH": {
     "first_seen": "2026-12-25",
@@ -2028,16 +2059,6 @@
     "genre": "キーボード・マウス",
     "price": 4700
   },
-  "B0CJR8Y56J": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-26",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4372
-  },
   "B0BWDSC5ZB": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -2059,15 +2080,15 @@
       }
     ]
   },
-  "B0CFKK7ZF8": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T00:13:14+09:00",
+  "B0CJR8Y56J": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
     "last_seen": "2026-12-26",
-    "title": "エレコム(ELECOM) マウス ワイヤレスマウス EX-G Bluetooth 静音 Lサイズ 5ボタン マルチペアリング 「AskDoctors評価サービス」認証 抗菌 ブラック M-XGL30BBSKABK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 3690
+    "price": 4372
   },
   "B07NDLQ5YY": {
     "first_seen": "2026-12-24",
@@ -2173,15 +2194,126 @@
       }
     ]
   },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
-    "last_seen": "2026-12-25",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 33,
+  "B0GQWFB3MV": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
+  "B0GRTHM63D": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 151601
+  },
+  "B0DPX8BQ4P": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T21:14:23+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Anker Soundcore Q30i ピンク (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
+    "percent_off": 10,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8990
+  },
+  "B0HHFPDCSV": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T22:13:57+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 チェリーチョコレート",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 45900
+  },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-26",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 31,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
-    "price": 4580
+    "price": 5980
+  },
+  "B0DHCY37HY": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2026-12-26",
+    "title": "【1台4役】SwitchBot 空気清浄機 Table 25畳対応 5層浄化 花粉 ニオイ対策 ペット対応 静音 省エネ アプリ・音声操作 | 360°吸気 空気循環 花粉・ホコリ・抜け毛を集じん ペット臭・生活臭対策 自動風量調整 空気質の見える化 スケジュール設定 ムードライト ワイヤレス充電 サイドテーブル Alexa・Google Home・Siriに対応",
+    "percent_off": 30,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 19790,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "【1台4役】SwitchBot 空気清浄機 Table 25畳対応 空気浄化 花粉対策 脱臭 ワイヤレス充電 静音 省エネ HEPA フィルター | 360°吸気 空気循環 花粉・ホコリ・抜け毛を集じん ペット臭・生活臭対策 アプリ操作 タイマー機能 ムードライト リビング・寝室向け Alexa Google Home Siriに対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 26
+      },
+      {
+        "first_seen": "2026-11-30",
+        "last_seen": "2026-12-07",
+        "title": "【1台4役】SwitchBot 空気清浄機 Table 25畳対応 5層浄化 花粉 ニオイ対策 ペット対応 静音 省エネ アプリ・音声操作 | 360°吸気 空気循環 花粉・ホコリ・抜け毛を集じん ペット臭・生活臭対策 自動風量調整 空気質の見える化 スケジュール設定 ムードライト ワイヤレス充電 サイドテーブル Alexa・Google Home・Siriに対応",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 19790,
+        "percent_off": 30
+      }
+    ]
+  },
+  "B0GQLM2HG7": {
+    "first_seen": "2026-11-18",
+    "first_seen_at": "2026-11-18T22:15:10+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Xiaomi Redmi Watch 6 シャオミ スマートウォッチ GPS Bluetooth通話 着信通知 防水 24日間持続 iPhone対応 | 2.07インチ有機EL 2000nits高輝度 薄型軽量 GPS/GNSS搭載 Bluetooth通話対応 録音機能 24日間バッテリー 24時間モニタリング 女性健康管理 スポーツモード ランニング 5ATM防水 水中心拍測定",
+    "percent_off": 16,
+    "brand": "シャオミ(Xiaomi)",
+    "genre": "スマートウォッチ",
+    "price": 12460
+  },
+  "B0BKPCB1TC": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T23:14:11+09:00",
+    "last_seen": "2026-12-26",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LBL ラージ ブルー M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4108,
+    "past": [
+      {
+        "first_seen": "2026-11-13",
+        "last_seen": "2026-11-13",
+        "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750LBL ラージ ブルー M750 国内正規品 | 手の大きめな方向け、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
+      }
+    ]
+  },
+  "B0CFKK7ZF8": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T00:13:14+09:00",
+    "last_seen": "2026-12-26",
+    "title": "エレコム(ELECOM) マウス ワイヤレスマウス EX-G Bluetooth 静音 Lサイズ 5ボタン マルチペアリング 「AskDoctors評価サービス」認証 抗菌 ブラック M-XGL30BBSKABK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 3690
   },
   "B0H1GYVFVR": {
     "first_seen": "2026-12-21",
@@ -2389,27 +2521,6 @@
     "genre": "Amazonデバイス",
     "price": 10980
   },
-  "B0DRFQNPDQ": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T03:13:59+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-    "percent_off": 16,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
   "B0C5CBV6L3": {
     "first_seen": "2026-10-30",
     "first_seen_at": "2026-10-30T00:15:48+09:00",
@@ -2534,16 +2645,6 @@
       }
     ]
   },
-  "B0BKPL1VKW": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T21:14:48+09:00",
-    "last_seen": "2026-12-25",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 22,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4136
-  },
   "B099MXK6P8": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T21:15:06+09:00",
@@ -2624,16 +2725,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 7490
-  },
-  "B0DPX7W84T": {
-    "first_seen": "2026-10-20",
-    "first_seen_at": "2026-10-20T15:15:01+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Soundcore Q30i ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
-    "percent_off": 10,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8990
   },
   "B0FL2KNHYM": {
     "first_seen": "2026-11-28",
@@ -3012,27 +3103,6 @@
     "genre": "Apple製品",
     "price": 134601
   },
-  "B0FL2HYBGJ": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
-    "percent_off": 23,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 45900,
-    "past": [
-      {
-        "first_seen": "2026-09-23",
-        "last_seen": "2026-11-02",
-        "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 14
-      }
-    ]
-  },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
     "first_seen_at": "2026-10-15T14:15:44+09:00",
@@ -3307,36 +3377,6 @@
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
     "price": 20500
-  },
-  "B0FPQN7DBD": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-25",
-    "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ハイブリッドデュアルドライバー(BAドライバー+ダイナミックドライバー) ブルー | ワイヤレスイヤホン、Bluetooth、ハイブリッドノイズキャンセリング2.0、ハイレゾワイヤレスLDAC、マルチポイント、防塵・防水、ワイヤレス充電対応、スマートタッチディスプレイ搭載 /JBLTOURPRO3BLU",
-    "percent_off": 20,
-    "brand": "JBL",
-    "genre": "ワイヤレスイヤホン",
-    "price": 23990,
-    "past": [
-      {
-        "first_seen": "2026-10-14",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/デュアルドライバー/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ブルー /JBLTOURPRO3BLU",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 25
-      },
-      {
-        "first_seen": "2026-11-28",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン デュアルドライバー ブルー | bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ネイビー /JBLTOURPRO3BLU",
-        "brand": "JBL",
-        "genre": "ワイヤレスイヤホン",
-        "price": 23990,
-        "percent_off": 24
-      }
-    ]
   },
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
@@ -10783,28 +10823,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 10175,
-    "archived": true
-  },
-  "B0DYD1R49S": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T10:14:37+09:00",
-    "last_seen": "2026-12-04",
-    "title": "SwitchBot 空気清浄機Table スマートリモコン ハブ2 アレクサ - スイッチボット 25畳 小型 省エネ 大風量 360度全方位 浄化 消臭 除菌 集じん HEPA フィルター 花粉 ニオイ対策 タイマー機能 Alexa Google Home Siriに対応 (空気清浄機Table 1点+ハブ2 1点)",
-    "percent_off": 27,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 27770,
-    "past": [
-      {
-        "first_seen": "2026-11-06",
-        "last_seen": "2026-11-13",
-        "title": "SwitchBot 空気清浄機Table スマートリモコン ハブ2 アレクサ - スイッチボット 25畳 小型 省エネ 大風量 360度全方位 浄化 消臭 除菌 集じん HEPA フィルター 花粉 ニオイ対策 タイマー機能 Alexa Google Home Siriに対応 (空気清浄機Table 1点+ハブ2 1点)",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 23
-      }
-    ],
     "archived": true
   },
   "B0GVJG7D7K": {
