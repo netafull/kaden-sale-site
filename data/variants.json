@@ -783,7 +783,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "iPad(A16と第10世代)用Magic Keyboard Folio - 日",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0BJN7ZJF6": {
      "last_seen": "2026-12-25",
@@ -799,7 +799,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Pro（M5）用Magic Keyboard -",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0D3J6Y26W": {
      "last_seen": "2026-12-25",
@@ -890,7 +890,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 13インチiPad Air (M4) 用Magic Keyboard",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0DZ7YJC17": {
      "last_seen": "2026-12-25",
@@ -983,7 +983,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple 11 インチ iPad (A16): 11 インチモデル、Liqui",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0DZ7VLVTB": {
      "last_seen": "2026-12-25",
@@ -1194,7 +1194,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Pencil (USB-C): ピクセルレベルの精度。傾きを感知する",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0CL7Z6M4J": {
      "last_seen": "2026-12-25",
@@ -1245,7 +1245,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Magic Trackpad (USB-C) - ホワイト(Multi-Touc",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0DL6WXF1G": {
      "last_seen": "2026-12-25",
@@ -1404,7 +1404,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone 17 Pro Max 512GB (SIMフリー)：P",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0FQFJN864": {
      "last_seen": "2026-12-25",
@@ -1462,11 +1462,11 @@
    },
    "genre": "Apple製品",
    "label": "Apple Watch Series 11(GPSモデル)- 42mmローズゴー",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0FQFJ1XJN": {
      "last_seen": "2026-12-25",
-     "pct": 0,
+     "pct": 12,
      "points_pct": 1
     },
     "B0FQFJ8BVB": {
@@ -1496,7 +1496,7 @@
     },
     "B0FRZ2RXQC": {
      "last_seen": "2026-12-25",
-     "pct": 2,
+     "pct": 11,
      "points_pct": 0
     },
     "B0FRZ3NZS9": {
@@ -1517,13 +1517,13 @@
    },
    "no_variations": false,
    "seed": "B0FQFJ1XJN",
-   "variation_count": 8
+   "variation_count": 6
   },
   "B0FQHYBCJH": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPS + Cellularモデル）",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0HJ9ZMG17": {
      "last_seen": "2026-12-25",
@@ -1579,7 +1579,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch SE 3（GPSモデル）",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0FQFQ5BGS": {
      "last_seen": "2026-12-25",
@@ -1719,13 +1719,13 @@
    },
    "no_variations": false,
    "seed": "B0FQFQ5BGS",
-   "variation_count": 23
+   "variation_count": 21
   },
   "B0FQJ56MKH": {
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - モダンバックル - （42mm）ケース用 ",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0FQFJFZ44": {
      "last_seen": "2026-12-25",
@@ -1841,7 +1841,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple Watch Band - スポーツバンド - （40mm）ケース用 ",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0FQFM1QKM": {
      "last_seen": "2026-12-25",
@@ -2151,7 +2151,7 @@
    },
    "genre": "Apple製品",
    "label": "Apple iPhone Air 512GB (SIMフリー)",
-   "last_sweep_at": "2026-12-25T13:07:13+09:00",
+   "last_sweep_at": "2026-12-25T19:07:13+09:00",
    "members": {
     "B0FQFLWSWZ": {
      "last_seen": "2026-12-25",
