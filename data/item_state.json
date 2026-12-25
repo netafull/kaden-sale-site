@@ -1,25 +1,4 @@
 {
-  "B0FQFPZW9G": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T06:14:06+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple iPhone Air 512GB (SIMフリー) - スカイブルー | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
-    "percent_off": 23,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 172900,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Apple iPhone Air 512GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 172900,
-        "percent_off": 23
-      }
-    ]
-  },
   "B0FQG1QPLW": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T01:13:59+09:00",
@@ -175,6 +154,16 @@
     "genre": "Apple製品",
     "price": 35400
   },
+  "B0HJB41D4Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": 15,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 35400
+  },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -235,6 +224,16 @@
         "percent_off": 15
       }
     ]
+  },
+  "B0HM6QGJY8": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 44800
   },
   "B0HM6X4Q9B": {
     "first_seen": "2026-12-02",
@@ -349,6 +348,27 @@
     "genre": "Apple製品",
     "price": 49800
   },
+  "B0HM77ZRG2": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T06:14:05+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 43800,
+    "past": [
+      {
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-07",
+        "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 42540,
+        "percent_off": 15
+      }
+    ]
+  },
   "B0HM6591T6": {
     "first_seen": "2026-12-02",
     "first_seen_at": "2026-12-02T01:14:13+09:00",
@@ -379,6 +399,16 @@
     "genre": "Apple製品",
     "price": 48800
   },
+  "B0HJB77S18": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T17:14:16+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 80801
+  },
   "B0FQGJ91GZ": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:14:00+09:00",
@@ -408,26 +438,6 @@
         "percent_off": 10
       }
     ]
-  },
-  "B0HJB77S18": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T17:14:16+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 80801
-  },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
   },
   "B0FRZ3NZS9": {
     "first_seen": "2026-12-23",
@@ -753,15 +763,26 @@
     "genre": "ワイヤレスイヤホン",
     "price": 11490
   },
-  "B0CKFHB9P3": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T13:13:37+09:00",
+  "B0GZT5XM4R": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T21:13:50+09:00",
     "last_seen": "2026-12-25",
-    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修 / ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱 / LE Audio対応 / アクティブノイズキャンセリング / 立体音響 / 最大約24時間バッテリー / 急速充電 / マイク付き",
-    "percent_off": 31,
-    "brand": "Sony",
+    "title": "Anker Soundcore P42i ブラック (完全ワイヤレスイヤホン, ウルトラノイズキャンセリング 3.5) | （Bluetooth 6.1)【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5 / マルチポイント接続 / 最大40時間再生 / コンパクト形状/持ち運びに便利 / IP55 防塵防水位規格/PSE技術基準適合】",
+    "percent_off": 25,
+    "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 20500
+    "price": 7490,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-11-27",
+        "title": "Anker Soundcore P42i ブラック (完全ワイヤレスイヤホン, ウルトラノイズキャンセリング 3.5) | （Bluetooth 6.1)【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5 / マルチポイント接続 / 最大40時間再生 / コンパクト形状/持ち運びに便利 / IP55 防塵防水位規格/PSE技術基準適合】",
+        "brand": "Soundcore",
+        "genre": "ワイヤレスイヤホン",
+        "price": 7490,
+        "percent_off": 25
+      }
+    ]
   },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
@@ -825,35 +846,15 @@
       }
     ]
   },
-  "B0FPQN7DBD": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
+  "B0GW7WT5SQ": {
+    "first_seen": "2026-10-07",
+    "first_seen_at": "2026-10-07T00:14:58+09:00",
     "last_seen": "2026-12-25",
-    "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ハイブリッドデュアルドライバー(BAドライバー+ダイナミックドライバー) ブルー | ワイヤレスイヤホン、Bluetooth、ハイブリッドノイズキャンセリング2.0、ハイレゾワイヤレスLDAC、マルチポイント、防塵・防水、ワイヤレス充電対応、スマートタッチディスプレイ搭載 /JBLTOURPRO3BLU",
-    "percent_off": 20,
-    "brand": "JBL",
+    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修/ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱/LE Audio対応/アクティブノイズキャンセリング/立体音響 / 最大約24時間バッテリー / 急速充電/マイク付き",
+    "percent_off": 21,
+    "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
-    "price": 23990,
-    "past": [
-      {
-        "first_seen": "2026-10-14",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/デュアルドライバー/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ブルー /JBLTOURPRO3BLU",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 25
-      },
-      {
-        "first_seen": "2026-11-28",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン デュアルドライバー ブルー | bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ネイビー /JBLTOURPRO3BLU",
-        "brand": "JBL",
-        "genre": "ワイヤレスイヤホン",
-        "price": 23990,
-        "percent_off": 24
-      }
-    ]
+    "price": 20500
   },
   "B0CBKQZXT7": {
     "first_seen": "2026-12-25",
@@ -1273,6 +1274,27 @@
     "genre": "充電器",
     "price": 3398
   },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
+  },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1303,6 +1325,16 @@
     "brand": "バッファロー",
     "genre": "SSD・メモリーカード",
     "price": 3380
+  },
+  "B0H4YXRJ53": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T21:13:50+09:00",
+    "last_seen": "2026-12-25",
+    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
+    "percent_off": 16,
+    "brand": "SANDISK",
+    "genre": "SSD・メモリーカード",
+    "price": 5333
   },
   "B0F2DW782K": {
     "first_seen": "2026-12-15",
@@ -1656,6 +1688,16 @@
         "percent_off": 26
       }
     ]
+  },
+  "B0FLYF8DDH": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T14:13:19+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 59400
   },
   "B0DRVPMT4T": {
     "first_seen": "2026-12-25",
@@ -2250,6 +2292,77 @@
       }
     ]
   },
+  "B0FQFPZW9G": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple iPhone Air 512GB (SIMフリー) - スカイブルー | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 23,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 172900,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 512GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 172900,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B0CKFHB9P3": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T13:13:37+09:00",
+    "last_seen": "2026-12-25",
+    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修 / ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱 / LE Audio対応 / アクティブノイズキャンセリング / 立体音響 / 最大約24時間バッテリー / 急速充電 / マイク付き",
+    "percent_off": 31,
+    "brand": "Sony",
+    "genre": "ワイヤレスイヤホン",
+    "price": 20500
+  },
+  "B0FPQN7DBD": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-25",
+    "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ハイブリッドデュアルドライバー(BAドライバー+ダイナミックドライバー) ブルー | ワイヤレスイヤホン、Bluetooth、ハイブリッドノイズキャンセリング2.0、ハイレゾワイヤレスLDAC、マルチポイント、防塵・防水、ワイヤレス充電対応、スマートタッチディスプレイ搭載 /JBLTOURPRO3BLU",
+    "percent_off": 20,
+    "brand": "JBL",
+    "genre": "ワイヤレスイヤホン",
+    "price": 23990,
+    "past": [
+      {
+        "first_seen": "2026-10-14",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/デュアルドライバー/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ブルー /JBLTOURPRO3BLU",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 25
+      },
+      {
+        "first_seen": "2026-11-28",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp 限定】JBL TOUR PRO 3 ワイヤレスイヤホン デュアルドライバー ブルー | bluetooth/ハイブリッドノイズキャンセリング/ハイレゾワイヤレスLDAC/マルチポイント/防塵・防水/ワイヤレス充電対応/スマートタッチディスプレイ搭載/ネイビー /JBLTOURPRO3BLU",
+        "brand": "JBL",
+        "genre": "ワイヤレスイヤホン",
+        "price": 23990,
+        "percent_off": 24
+      }
+    ]
+  },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
     "first_seen_at": "2026-09-08T21:14:34+09:00",
@@ -2259,27 +2372,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3790
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
   },
   "B0FQGJ2YKK": {
     "first_seen": "2026-12-16",
@@ -2338,47 +2430,6 @@
         "genre": "エアフライヤー",
         "price": 17800,
         "percent_off": 28
-      }
-    ]
-  },
-  "B0H4YXRJ53": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T21:13:50+09:00",
-    "last_seen": "2026-12-25",
-    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
-    "percent_off": 16,
-    "brand": "SANDISK",
-    "genre": "SSD・メモリーカード",
-    "price": 5333
-  },
-  "B0FLYF8DDH": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T14:13:19+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
-    "percent_off": 25,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 59400
-  },
-  "B0GZT5XM4R": {
-    "first_seen": "2026-12-23",
-    "first_seen_at": "2026-12-23T21:13:50+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Soundcore P42i ブラック (完全ワイヤレスイヤホン, ウルトラノイズキャンセリング 3.5) | （Bluetooth 6.1)【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5 / マルチポイント接続 / 最大40時間再生 / コンパクト形状/持ち運びに便利 / IP55 防塵防水位規格/PSE技術基準適合】",
-    "percent_off": 25,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 7490,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-11-27",
-        "title": "Anker Soundcore P42i ブラック (完全ワイヤレスイヤホン, ウルトラノイズキャンセリング 3.5) | （Bluetooth 6.1)【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5 / マルチポイント接続 / 最大40時間再生 / コンパクト形状/持ち運びに便利 / IP55 防塵防水位規格/PSE技術基準適合】",
-        "brand": "Soundcore",
-        "genre": "ワイヤレスイヤホン",
-        "price": 7490,
-        "percent_off": 25
       }
     ]
   },
@@ -3057,16 +3108,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
-  },
-  "B0GW7WT5SQ": {
-    "first_seen": "2026-10-07",
-    "first_seen_at": "2026-10-07T00:14:58+09:00",
-    "last_seen": "2026-12-24",
-    "title": "ソニー ゲーミングイヤホン INZONE Buds:WF-G700N Fnatic監修/ワイヤレス / 低遅延2.4GHzワイヤレス接続 USBType-Cトランシーバー同梱/LE Audio対応/アクティブノイズキャンセリング/立体音響 / 最大約24時間バッテリー / 急速充電/マイク付き",
-    "percent_off": 21,
-    "brand": "Sony",
-    "genre": "ワイヤレスイヤホン",
-    "price": 20500
   },
   "B0FKTL1CPV": {
     "first_seen": "2026-12-19",
@@ -3902,47 +3943,6 @@
         "genre": "モバイルバッテリー",
         "price": 4490,
         "percent_off": null
-      }
-    ]
-  },
-  "B0HJB41D4Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple Watch SE 3（GPSモデル） | 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L。Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 35400
-  },
-  "B0HM6QGJY8": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 44800
-  },
-  "B0HM77ZRG2": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T06:14:05+09:00",
-    "last_seen": "2026-12-22",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43800,
-    "past": [
-      {
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-07",
-        "title": "Apple Watch SE 3（GPSモデル）- 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 42540,
-        "percent_off": 15
       }
     ]
   },
