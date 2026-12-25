@@ -961,6 +961,16 @@
     "genre": "充電器",
     "price": 3790
   },
+  "B0C5CBV6L3": {
+    "first_seen": "2026-10-30",
+    "first_seen_at": "2026-10-30T00:15:48+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Anker Prime Wall Charger (67W, 3 ports, GaN) (ブラック) | 充電器【 PD対応/PSE技術基準適合/折りたたみ式プラグ】iphone 18 / 17 Pro / 17 Pro Max 他 iPhone シリーズ MacBook Windows PC iPad Galaxy Android スマートフォン",
+    "percent_off": 41,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 4980
+  },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
     "first_seen_at": "2026-07-28T12:00:00+09:00",
@@ -1681,16 +1691,6 @@
     "genre": "Amazonデバイス",
     "price": 7051
   },
-  "B00V4KTGZU": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T17:13:05+09:00",
-    "last_seen": "2026-12-25",
-    "title": "バッファロー マウス 有線 静音/3ボタン/Mサイズ ブラック BSMOU27SMBK",
-    "percent_off": 69,
-    "brand": "バッファロー",
-    "genre": "キーボード・マウス",
-    "price": 514
-  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -1880,6 +1880,27 @@
         "genre": "キーボード・マウス",
         "price": 989,
         "percent_off": 31
+      }
+    ]
+  },
+  "B0BFDQG4T6": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
+    "percent_off": 23,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 927,
+    "past": [
+      {
+        "first_seen": "2026-11-10",
+        "last_seen": "2026-11-11",
+        "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 42
       }
     ]
   },
@@ -2201,6 +2222,16 @@
       }
     ]
   },
+  "B00V4KTGZU": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T17:13:05+09:00",
+    "last_seen": "2026-12-25",
+    "title": "バッファロー マウス 有線 静音/3ボタン/Mサイズ ブラック BSMOU27SMBK",
+    "percent_off": 69,
+    "brand": "バッファロー",
+    "genre": "キーボード・マウス",
+    "price": 514
+  },
   "B0FL1S48XY": {
     "first_seen": "2026-09-08",
     "first_seen_at": "2026-09-08T21:14:34+09:00",
@@ -2210,27 +2241,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3790
-  },
-  "B0BFDQG4T6": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-25",
-    "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
-    "percent_off": 23,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 927,
-    "past": [
-      {
-        "first_seen": "2026-11-10",
-        "last_seen": "2026-11-11",
-        "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 42
-      }
-    ]
   },
   "B0FQGJ91GZ": {
     "first_seen": "2026-12-23",
@@ -4305,16 +4315,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 7990
-  },
-  "B0C5CBV6L3": {
-    "first_seen": "2026-10-30",
-    "first_seen_at": "2026-10-30T00:15:48+09:00",
-    "last_seen": "2026-12-20",
-    "title": "Anker Prime Wall Charger (67W, 3 ports, GaN) (ブラック) | 充電器【 PD対応/PSE技術基準適合/折りたたみ式プラグ】iphone 18 / 17 Pro / 17 Pro Max 他 iPhone シリーズ MacBook Windows PC iPad Galaxy Android スマートフォン",
-    "percent_off": 47,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4500
   },
   "B0BF43HS1G": {
     "first_seen": "2026-07-27",
