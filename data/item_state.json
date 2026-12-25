@@ -419,6 +419,16 @@
     "genre": "Apple製品",
     "price": 80801
   },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
   "B0FRZ3NZS9": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:14:00+09:00",
@@ -599,16 +609,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 51919
-  },
-  "B0FQGJ2YKK": {
-    "first_seen": "2026-12-16",
-    "first_seen_at": "2026-12-16T10:14:15+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple iPhone 17 512GB (SIMフリー):6.3インチディスプレイ - ラベンダー | ProMotionを採用、A19チップ、グループセルフィーを一段とスマートに撮れるセンターフレームフロントカメラ、向上した耐擦傷性能、一日中使えるバッテリー",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 186929
   },
   "B0GR1NTKL9": {
     "first_seen": "2026-11-24",
@@ -916,16 +916,6 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
-    "last_seen": "2026-12-25",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 33,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 4580
-  },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
     "first_seen_at": "2026-12-09T23:14:01+09:00",
@@ -935,6 +925,16 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 4674
+  },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-25",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 31,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5980
   },
   "B0CQY7SRTY": {
     "first_seen": "2026-11-28",
@@ -1080,26 +1080,6 @@
     "genre": "充電器",
     "price": 5600
   },
-  "B0CZKS697C": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-25",
-    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
-    "percent_off": null,
-    "brand": "CIO MATE",
-    "genre": "充電器",
-    "price": 1980
-  },
-  "B0D53VKL36": {
-    "first_seen": "2026-07-29",
-    "first_seen_at": "2026-07-29T12:00:00+09:00",
-    "last_seen": "2026-12-25",
-    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
-    "percent_off": null,
-    "brand": "CIO",
-    "genre": "充電器",
-    "price": 5480
-  },
   "B0CD1NVW7R": {
     "first_seen": "2026-12-22",
     "first_seen_at": "2026-12-22T23:14:10+09:00",
@@ -1120,6 +1100,26 @@
         "percent_off": 39
       }
     ]
+  },
+  "B0CZKS697C": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "CIO Mate Charger003 20W USB-C×2 薄型 かわいい PD急速充電器 (ライトブラック) | 薄型で持ち運びに最適 iPhone対応, Android対応, 2ポート搭載",
+    "percent_off": null,
+    "brand": "CIO MATE",
+    "genre": "充電器",
+    "price": 1980
+  },
+  "B0D53VKL36": {
+    "first_seen": "2026-07-29",
+    "first_seen_at": "2026-07-29T12:00:00+09:00",
+    "last_seen": "2026-12-25",
+    "title": "CIO NovaPort DUOⅡ 65W PD急速充電器 USB-C×2 2台同時充電 世界最小級（ブラック） | ノートPC対応, MacBook対応, iPhone対応, iPad対応, 電力を自動最適配分",
+    "percent_off": null,
+    "brand": "CIO",
+    "genre": "充電器",
+    "price": 5480
   },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
@@ -1334,16 +1334,6 @@
     "brand": "バッファロー",
     "genre": "SSD・メモリーカード",
     "price": 3380
-  },
-  "B0DPZTG9L2": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T08:14:16+09:00",
-    "last_seen": "2026-12-25",
-    "title": "KIOXIA(キオクシア)【日本製】SDカード 128GB EXCERIA PLUS UHS-I U3 V30 Class10 SDXC 最大読出速度100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLNPAE128G",
-    "percent_off": 24,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 4780
   },
   "B0F2DW782K": {
     "first_seen": "2026-12-15",
@@ -1647,6 +1637,16 @@
     "genre": "スマートウォッチ",
     "price": 8950
   },
+  "B0BWF35J1G": {
+    "first_seen": "2026-10-15",
+    "first_seen_at": "2026-10-15T14:15:44+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 51082
+  },
   "B0HF4QH3DH": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T21:14:02+09:00",
@@ -1656,6 +1656,16 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 170100
+  },
+  "B0HF4BLG1Y": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T09:14:26+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 154609
   },
   "B0FFT61X6F": {
     "first_seen": "2026-12-25",
@@ -2271,15 +2281,35 @@
       }
     ]
   },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
+  "B0FQGJ2YKK": {
+    "first_seen": "2026-12-16",
+    "first_seen_at": "2026-12-16T10:14:15+09:00",
     "last_seen": "2026-12-25",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
+    "title": "Apple iPhone 17 512GB (SIMフリー):6.3インチディスプレイ - ラベンダー | ProMotionを採用、A19チップ、グループセルフィーを一段とスマートに撮れるセンターフレームフロントカメラ、向上した耐擦傷性能、一日中使えるバッテリー",
+    "percent_off": 5,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 89800
+    "price": 186929
+  },
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
+    "last_seen": "2026-12-25",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 33,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4580
+  },
+  "B0DPZTG9L2": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T08:14:16+09:00",
+    "last_seen": "2026-12-25",
+    "title": "KIOXIA(キオクシア)【日本製】SDカード 128GB EXCERIA PLUS UHS-I U3 V30 Class10 SDXC 最大読出速度100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLNPAE128G",
+    "percent_off": 24,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 4780
   },
   "B0H33X4142": {
     "first_seen": "2026-12-25",
@@ -2321,16 +2351,6 @@
     "genre": "SSD・メモリーカード",
     "price": 5333
   },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-25",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5980
-  },
   "B0FLYF8DDH": {
     "first_seen": "2026-12-01",
     "first_seen_at": "2026-12-01T14:13:19+09:00",
@@ -2340,26 +2360,6 @@
     "brand": "Meta",
     "genre": "XR・ARグラス",
     "price": 59400
-  },
-  "B0BWF35J1G": {
-    "first_seen": "2026-10-15",
-    "first_seen_at": "2026-10-15T14:15:44+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
-    "percent_off": 19,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 51082
-  },
-  "B0HF4BLG1Y": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T09:14:26+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 154609
   },
   "B0GZT5XM4R": {
     "first_seen": "2026-12-23",
