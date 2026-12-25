@@ -347,36 +347,6 @@
     "genre": "Apple製品",
     "price": 80801
   },
-  "B0FQGJ91GZ": {
-    "first_seen": "2026-12-23",
-    "first_seen_at": "2026-12-23T02:14:00+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 69495,
-    "past": [
-      {
-        "first_seen": "2026-09-24",
-        "last_seen": "2026-11-11",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 10
-      },
-      {
-        "first_seen": "2026-12-07",
-        "last_seen": "2026-12-07",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 69495,
-        "percent_off": 10
-      }
-    ]
-  },
   "B0DL6MTB5K": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T15:13:34+09:00",
@@ -395,36 +365,6 @@
         "genre": null,
         "price": null,
         "percent_off": 8
-      }
-    ]
-  },
-  "B0FRZ3NZS9": {
-    "first_seen": "2026-12-23",
-    "first_seen_at": "2026-12-23T02:14:00+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-    "percent_off": 10,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 82295,
-    "past": [
-      {
-        "first_seen": "2026-10-27",
-        "last_seen": "2026-11-11",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 10
-      },
-      {
-        "first_seen": "2026-12-07",
-        "last_seen": "2026-12-07",
-        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 82295,
-        "percent_off": 10
       }
     ]
   },
@@ -1016,6 +956,16 @@
     "first_seen_at": "2026-09-07T21:14:48+09:00",
     "last_seen": "2026-12-25",
     "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 42,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3790
+  },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
     "percent_off": 42,
     "brand": "Anker",
     "genre": "充電器",
@@ -1618,16 +1568,6 @@
     "genre": "スマートウォッチ",
     "price": 8950
   },
-  "B0BWF35J1G": {
-    "first_seen": "2026-10-15",
-    "first_seen_at": "2026-10-15T14:15:44+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
-    "percent_off": 19,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 51082
-  },
   "B0HF4QH3DH": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T21:14:02+09:00",
@@ -1637,16 +1577,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 170100
-  },
-  "B0HF4BLG1Y": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T09:14:26+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 154609
   },
   "B0FFT61X6F": {
     "first_seen": "2026-12-25",
@@ -2272,6 +2202,86 @@
       }
     ]
   },
+  "B0FQGJ91GZ": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T02:14:00+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 69495,
+    "past": [
+      {
+        "first_seen": "2026-09-24",
+        "last_seen": "2026-11-11",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 10
+      },
+      {
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L、睡眠時無呼吸、高血圧パターン、血中酸素、心電図、排卵推定、心拍数、服薬、マインドフルネス、ノイズ、睡眠スコア、転倒検出、IPX6X防塵、泳げる耐水、Suica対応、高速充電対応",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 69495,
+        "percent_off": 10
+      }
+    ]
+  },
+  "B0FRZ3NZS9": {
+    "first_seen": "2026-12-23",
+    "first_seen_at": "2026-12-23T02:14:00+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+    "percent_off": 10,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 82295,
+    "past": [
+      {
+        "first_seen": "2026-10-27",
+        "last_seen": "2026-11-11",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 10
+      },
+      {
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07",
+        "title": "Apple Watch Series 11(GPSモデル)- 46mmスペースグレイアルミニウムケースとブラックスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch Series 11",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 82295,
+        "percent_off": 10
+      }
+    ]
+  },
+  "B0BWF35J1G": {
+    "first_seen": "2026-10-15",
+    "first_seen_at": "2026-10-15T14:15:44+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 51082
+  },
+  "B0HF4BLG1Y": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T09:14:26+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 154609
+  },
   "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -2312,16 +2322,6 @@
         "percent_off": 15
       }
     ]
-  },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 42,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3790
   },
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
