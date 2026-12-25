@@ -961,16 +961,6 @@
     "genre": "充電器",
     "price": 3790
   },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 42,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3790
-  },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
     "first_seen_at": "2026-07-28T12:00:00+09:00",
@@ -1568,6 +1558,16 @@
     "genre": "スマートウォッチ",
     "price": 8950
   },
+  "B0BWF35J1G": {
+    "first_seen": "2026-10-15",
+    "first_seen_at": "2026-10-15T14:15:44+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 51082
+  },
   "B0HF4QH3DH": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T21:14:02+09:00",
@@ -1577,6 +1577,16 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 170100
+  },
+  "B0HF4BLG1Y": {
+    "first_seen": "2026-12-20",
+    "first_seen_at": "2026-12-20T09:14:26+09:00",
+    "last_seen": "2026-12-25",
+    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 154609
   },
   "B0FFT61X6F": {
     "first_seen": "2026-12-25",
@@ -1670,6 +1680,16 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 7051
+  },
+  "B00V4KTGZU": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T17:13:05+09:00",
+    "last_seen": "2026-12-25",
+    "title": "バッファロー マウス 有線 静音/3ボタン/Mサイズ ブラック BSMOU27SMBK",
+    "percent_off": 69,
+    "brand": "バッファロー",
+    "genre": "キーボード・マウス",
+    "price": 514
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1860,27 +1880,6 @@
         "genre": "キーボード・マウス",
         "price": 989,
         "percent_off": 31
-      }
-    ]
-  },
-  "B0BFDQG4T6": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T22:13:06+09:00",
-    "last_seen": "2026-12-25",
-    "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
-    "percent_off": 23,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 927,
-    "past": [
-      {
-        "first_seen": "2026-11-10",
-        "last_seen": "2026-11-11",
-        "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 42
       }
     ]
   },
@@ -2202,6 +2201,37 @@
       }
     ]
   },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-25",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 42,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3790
+  },
+  "B0BFDQG4T6": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T22:13:06+09:00",
+    "last_seen": "2026-12-25",
+    "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
+    "percent_off": 23,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 927,
+    "past": [
+      {
+        "first_seen": "2026-11-10",
+        "last_seen": "2026-11-11",
+        "title": "ロジクール M171rGR ワイヤレスマウス 無線 小型 軽量 左右対称 小さい 軽い M171r windows mac chrome マウス グレー 国内正規品",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 42
+      }
+    ]
+  },
   "B0FQGJ91GZ": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:14:00+09:00",
@@ -2261,26 +2291,6 @@
         "percent_off": 10
       }
     ]
-  },
-  "B0BWF35J1G": {
-    "first_seen": "2026-10-15",
-    "first_seen_at": "2026-10-15T14:15:44+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music White 【日本正規品】",
-    "percent_off": 19,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 51082
-  },
-  "B0HF4BLG1Y": {
-    "first_seen": "2026-12-20",
-    "first_seen_at": "2026-12-20T09:14:26+09:00",
-    "last_seen": "2026-12-25",
-    "title": "GARMIN(ガーミン)スマートウォッチ fēnix 9 Pro Sapphire AMOLED 47mm DLC Ti/Black",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 154609
   },
   "B0HJB41D4Q": {
     "first_seen": "2026-11-27",
