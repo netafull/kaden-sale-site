@@ -347,16 +347,6 @@
     "genre": "Apple製品",
     "price": 48800
   },
-  "B0HJB77S18": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T17:14:16+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 80801
-  },
   "B0FRZ2RXQC": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T19:14:05+09:00",
@@ -366,6 +356,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 76234
+  },
+  "B0HJB77S18": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T17:14:16+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 80801
   },
   "B0DL6MTB5K": {
     "first_seen": "2026-12-25",
@@ -746,6 +746,16 @@
       }
     ]
   },
+  "B0HHFRP63C": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T03:13:14+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Bose Ultra Open Earbuds (第2世代) オープンイヤー型 クリップ式 ワイヤレスイヤホン Bluetooth イマーシブオーディオ ワイヤレス充電 最長28.5時間再生 旅行・学校・オフィスに最適 ホワイトスモーク",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 30600
+  },
   "B0GW7WT5SQ": {
     "first_seen": "2026-10-07",
     "first_seen_at": "2026-10-07T00:14:58+09:00",
@@ -817,6 +827,16 @@
     "genre": "モバイルバッテリー",
     "price": 3990
   },
+  "B0CCJFY2V4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990
+  },
   "B0CX4C1TVK": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -827,15 +847,15 @@
     "genre": "モバイルバッテリー",
     "price": 8990
   },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
+  "B0DB17C63X": {
+    "first_seen": "2026-09-26",
+    "first_seen_at": "2026-09-26T00:14:56+09:00",
     "last_seen": "2026-12-26",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 33,
-    "brand": "UGREEN",
+    "title": "Anker MagGo Power Bank (10000mAh, Slim) ブラック Qi2認証 薄型 | モバイルバッテリー 10000mAh Qi2認証 ワイヤレス充電 最大出力15W マグセーフ対応 マグネット式ワイヤレス充電対応 コンパクト 薄型 小型 magsafe iPhone 18 / 17 / 16 / 15 シリーズ対応",
+    "percent_off": 20,
+    "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 4580
+    "price": 7990
   },
   "B0DJXN3N3L": {
     "first_seen": "2026-12-09",
@@ -846,6 +866,16 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 4674
+  },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-26",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 31,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5980
   },
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
@@ -908,16 +938,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 6280
-  },
-  "B0GYRHXQGL": {
-    "first_seen": "2026-12-17",
-    "first_seen_at": "2026-12-17T02:13:21+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Anker Nano Power Bank (MagGo, Plus) オレンジ 【釘を刺しても燃えないモバイルバッテリー】 | 10000mAh MagSafeモバイルバッテリー PSE 3C認証 安全 Qi2 最大出力15W マグセーフ マグネット式ワイヤレス充電対応 薄型 大容量 iPhone 18 / 17 / 16 / 15 シリーズ対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 11990
   },
   "B0CTLQRSFX": {
     "first_seen": "2026-12-25",
@@ -1204,27 +1224,6 @@
     "genre": "充電器",
     "price": 12990
   },
-  "B0GBW6HF6Z": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T00:13:14+09:00",
-    "last_seen": "2026-12-26",
-    "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 7580,
-    "past": [
-      {
-        "first_seen": "2026-11-01",
-        "last_seen": "2026-11-19",
-        "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式PD3.0/PPS/QC4/SCP对应 新代GaNInfinity™芯片+UG独有Airpyra技术 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12系列 PSE认证",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5671,
-        "percent_off": 25
-      }
-    ]
-  },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
     "first_seen_at": "2026-11-25T09:13:18+09:00",
@@ -1338,6 +1337,27 @@
     "genre": "モニター・ディスプレイ",
     "price": 29980
   },
+  "B0C9TKSP8V": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-26",
+    "title": "SwitchBot サーキュレーター DCモーター コードレス扇風機 アレクサ - 静音 強力 上下左右首振り 30畳 100段階風量調整 省エネ | バッテリー搭載、AC・Type-C充電対応、充電しながら使用可能、Alexa対応、遠隔操作、リモコン付き、分解丸洗い、チャイルドロック、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
+    "percent_off": 40,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6980,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-08",
+        "title": "SwitchBot サーキュレーター DCモーター コードレス扇風機 アレクサ - 静音 強力 上下左右首振り 30畳 100段階風量調整 省エネ | バッテリー搭載、AC・Type-C充電対応、充電しながら使用可能、Alexa対応、遠隔操作、リモコン付き、分解丸洗い、チャイルドロック、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 9580,
+        "percent_off": 20
+      }
+    ]
+  },
   "B09Z68BVSK": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1400,6 +1420,27 @@
     "genre": "スマートホーム",
     "price": 3600
   },
+  "B0FB3LPDBQ": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-26",
+    "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
+    "percent_off": 26,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6980,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 6580,
+        "percent_off": 31
+      }
+    ]
+  },
   "B0DYD1R49S": {
     "first_seen": "2026-12-26",
     "first_seen_at": "2026-12-26T01:13:34+09:00",
@@ -1430,27 +1471,6 @@
       }
     ]
   },
-  "B0FB3LPDBQ": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-26",
-    "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
-    "percent_off": 26,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6980,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 6580,
-        "percent_off": 31
-      }
-    ]
-  },
   "B0HLD2C5JC": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T09:13:18+09:00",
@@ -1469,27 +1489,6 @@
         "genre": "スマートホーム",
         "price": 16983,
         "percent_off": 15
-      }
-    ]
-  },
-  "B0HF83XDN3": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-26",
-    "title": "SwitchBot RGBICライトバー テーブルランプ 間接照明 1600万色 白色光対応 1～100%無段階調光 Matter対応 マグネット式 | 2本セット テーブル/モニター/テレビ周り用RGBライト 複数色を同時表示 2200～6500K白色光対応 マグネット・縦置き・横置き・背面貼り付け SwitchBot ハブ不要でMatter接続 Alexa・Google Homeで音声操作",
-    "percent_off": 22,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6980,
-    "past": [
-      {
-        "first_seen": "2026-12-06",
-        "last_seen": "2026-12-06",
-        "title": "SwitchBot RGBICライトバー テーブルランプ 間接照明 1600万色 白色光対応 1～100%無段階調光 Matter対応 マグネット式 | 2本セット テーブル/モニター/テレビ周り用RGBライト 複数色を同時表示 2200～6500K白色光対応 マグネット・縦置き・横置き・背面貼り付け SwitchBot ハブ不要でMatter接続 Alexa・Google Homeで音声操作",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 6980,
-        "percent_off": 22
       }
     ]
   },
@@ -1553,27 +1552,6 @@
         "genre": "スマートホーム",
         "price": 4471,
         "percent_off": 28
-      }
-    ]
-  },
-  "B0FGNQRYPK": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T22:13:57+09:00",
-    "last_seen": "2026-12-26",
-    "title": "SwitchBot サーキュレーター スタンド型 DCモーター 首振り - コードレス扇風機 充電式 静音強力送風 3段階高さ調節 省エネ 30畳 | バッテリー搭載、100段階風量調整、リモコン付き、ナイトライト付き、ベビーモード、分解丸洗い、Alexa対応、遠隔操作、木目調、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 13580,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-03",
-        "title": "SwitchBot サーキュレーター スタンド型 DCモーター 首振り - コードレス扇風機 充電式 静音強力送風 3段階高さ調節 省エネ 30畳 | バッテリー搭載、100段階風量調整、リモコン付き、ナイトライト付き、ベビーモード、分解丸洗い、Alexa対応、遠隔操作、木目調、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 13580,
-        "percent_off": 15
       }
     ]
   },
@@ -1700,16 +1678,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B0G2TXBSWJ": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T00:15:52+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
-    "percent_off": 27,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 10980
   },
   "B0GSHC4PWG": {
     "first_seen": "2026-11-27",
@@ -2192,6 +2160,99 @@
       }
     ]
   },
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
+    "last_seen": "2026-12-26",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 33,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4580
+  },
+  "B0GYRHXQGL": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T02:13:21+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Anker Nano Power Bank (MagGo, Plus) オレンジ 【釘を刺しても燃えないモバイルバッテリー】 | 10000mAh MagSafeモバイルバッテリー PSE 3C認証 安全 Qi2 最大出力15W マグセーフ マグネット式ワイヤレス充電対応 薄型 大容量 iPhone 18 / 17 / 16 / 15 シリーズ対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 11990
+  },
+  "B0GBW6HF6Z": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T00:13:14+09:00",
+    "last_seen": "2026-12-26",
+    "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 7580,
+    "past": [
+      {
+        "first_seen": "2026-11-01",
+        "last_seen": "2026-11-19",
+        "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式PD3.0/PPS/QC4/SCP对应 新代GaNInfinity™芯片+UG独有Airpyra技术 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12系列 PSE认证",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5671,
+        "percent_off": 25
+      }
+    ]
+  },
+  "B0HF83XDN3": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-26",
+    "title": "SwitchBot RGBICライトバー テーブルランプ 間接照明 1600万色 白色光対応 1～100%無段階調光 Matter対応 マグネット式 | 2本セット テーブル/モニター/テレビ周り用RGBライト 複数色を同時表示 2200～6500K白色光対応 マグネット・縦置き・横置き・背面貼り付け SwitchBot ハブ不要でMatter接続 Alexa・Google Homeで音声操作",
+    "percent_off": 22,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6980,
+    "past": [
+      {
+        "first_seen": "2026-12-06",
+        "last_seen": "2026-12-06",
+        "title": "SwitchBot RGBICライトバー テーブルランプ 間接照明 1600万色 白色光対応 1～100%無段階調光 Matter対応 マグネット式 | 2本セット テーブル/モニター/テレビ周り用RGBライト 複数色を同時表示 2200～6500K白色光対応 マグネット・縦置き・横置き・背面貼り付け SwitchBot ハブ不要でMatter接続 Alexa・Google Homeで音声操作",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 6980,
+        "percent_off": 22
+      }
+    ]
+  },
+  "B0FGNQRYPK": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T22:13:57+09:00",
+    "last_seen": "2026-12-26",
+    "title": "SwitchBot サーキュレーター スタンド型 DCモーター 首振り - コードレス扇風機 充電式 静音強力送風 3段階高さ調節 省エネ 30畳 | バッテリー搭載、100段階風量調整、リモコン付き、ナイトライト付き、ベビーモード、分解丸洗い、Alexa対応、遠隔操作、木目調、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 13580,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-03",
+        "title": "SwitchBot サーキュレーター スタンド型 DCモーター 首振り - コードレス扇風機 充電式 静音強力送風 3段階高さ調節 省エネ 30畳 | バッテリー搭載、100段階風量調整、リモコン付き、ナイトライト付き、ベビーモード、分解丸洗い、Alexa対応、遠隔操作、木目調、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 13580,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0G2TXBSWJ": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T00:15:52+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Amazon Fire TV Stick 4K Max(マックス) | Fire TV Stick史上最もパワフル | ストリーミングメディアプレイヤー",
+    "percent_off": 27,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 10980
+  },
   "B0CCJFF6ZB": {
     "first_seen": "2026-12-15",
     "first_seen_at": "2026-12-15T02:14:07+09:00",
@@ -2303,16 +2364,6 @@
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
     "price": 45900
-  },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-26",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5980
   },
   "B0DHCY37HY": {
     "first_seen": "2026-12-25",
@@ -2806,26 +2857,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 8490
   },
-  "B0CCJFY2V4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990
-  },
-  "B0DB17C63X": {
-    "first_seen": "2026-09-26",
-    "first_seen_at": "2026-09-26T00:14:56+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker MagGo Power Bank (10000mAh, Slim) ブラック Qi2認証 薄型 | モバイルバッテリー 10000mAh Qi2認証 ワイヤレス充電 最大出力15W マグセーフ対応 マグネット式ワイヤレス充電対応 コンパクト 薄型 小型 magsafe iPhone 18 / 17 / 16 / 15 シリーズ対応",
-    "percent_off": 20,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 7990
-  },
   "B0CQY7SRTY": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T23:13:36+09:00",
@@ -2886,27 +2917,6 @@
         "genre": "充電器",
         "price": 2180,
         "percent_off": null
-      }
-    ]
-  },
-  "B0C9TKSP8V": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-25",
-    "title": "SwitchBot サーキュレーター DCモーター コードレス扇風機 アレクサ - 静音 強力 上下左右首振り 30畳 100段階風量調整 省エネ | バッテリー搭載、AC・Type-C充電対応、充電しながら使用可能、Alexa対応、遠隔操作、リモコン付き、分解丸洗い、チャイルドロック、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
-    "percent_off": 40,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6980,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-08",
-        "title": "SwitchBot サーキュレーター DCモーター コードレス扇風機 アレクサ - 静音 強力 上下左右首振り 30畳 100段階風量調整 省エネ | バッテリー搭載、AC・Type-C充電対応、充電しながら使用可能、Alexa対応、遠隔操作、リモコン付き、分解丸洗い、チャイルドロック、加湿ミストの広範囲拡散をサポート、暖房効率アップ、空気循環、スイッチボット、さーきゅれーた",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 9580,
-        "percent_off": 20
       }
     ]
   },
