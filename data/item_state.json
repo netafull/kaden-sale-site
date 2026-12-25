@@ -419,16 +419,6 @@
     "genre": "Apple製品",
     "price": 80801
   },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0FRZ3NZS9": {
     "first_seen": "2026-12-23",
     "first_seen_at": "2026-12-23T02:14:00+09:00",
@@ -1344,6 +1334,16 @@
     "brand": "バッファロー",
     "genre": "SSD・メモリーカード",
     "price": 3380
+  },
+  "B0DPZTG9L2": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T08:14:16+09:00",
+    "last_seen": "2026-12-25",
+    "title": "KIOXIA(キオクシア)【日本製】SDカード 128GB EXCERIA PLUS UHS-I U3 V30 Class10 SDXC 最大読出速度100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLNPAE128G",
+    "percent_off": 24,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 4780
   },
   "B0F2DW782K": {
     "first_seen": "2026-12-15",
@@ -2271,15 +2271,15 @@
       }
     ]
   },
-  "B0DPZTG9L2": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T08:14:16+09:00",
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
     "last_seen": "2026-12-25",
-    "title": "KIOXIA(キオクシア)【日本製】SDカード 128GB EXCERIA PLUS UHS-I U3 V30 Class10 SDXC 最大読出速度100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLNPAE128G",
-    "percent_off": 24,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 4780
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
   },
   "B0H33X4142": {
     "first_seen": "2026-12-25",
