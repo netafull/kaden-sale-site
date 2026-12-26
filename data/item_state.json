@@ -429,6 +429,26 @@
     "genre": "Apple製品",
     "price": 564612
   },
+  "B0GQWFB3MV": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T21:15:05+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
+  "B0GQWWWH1T": {
+    "first_seen": "2026-10-13",
+    "first_seen_at": "2026-10-13T10:16:05+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - スペースグレイ | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 136800
+  },
   "B0GRTQ9N6X": {
     "first_seen": "2026-11-11",
     "first_seen_at": "2026-11-11T15:15:38+09:00",
@@ -448,6 +468,26 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 134601
+  },
+  "B0GRTHM63D": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 151601
+  },
+  "B0GRTXC9Q2": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
+    "percent_off": 7,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 151601
   },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
@@ -1224,27 +1264,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3398
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
   },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
@@ -2204,6 +2223,27 @@
       }
     ]
   },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-26",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
+  },
   "B0F6NFHB31": {
     "first_seen": "2026-07-25",
     "first_seen_at": "2026-07-25T12:00:00+09:00",
@@ -2469,26 +2509,6 @@
         "percent_off": 20
       }
     ]
-  },
-  "B0GQWFB3MV": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T21:15:05+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - ブルー | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 136800
-  },
-  "B0GRTHM63D": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — ブルー + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 151601
   },
   "B0DPX8BQ4P": {
     "first_seen": "2026-11-29",
@@ -3489,26 +3509,6 @@
         "percent_off": 28
       }
     ]
-  },
-  "B0GQWWWH1T": {
-    "first_seen": "2026-10-13",
-    "first_seen_at": "2026-10-13T10:16:05+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple 11インチiPad Air(M4):Liquid Retinaディスプレイ、256GB、Wi-Fi 7 - スペースグレイ | 12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 136800
-  },
-  "B0GRTXC9Q2": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Apple 11インチiPad Air（M4）：Liquid Retinaディスプレイ、256GB、12MPフロント/バックカメラ、Apple N1によるWi-Fi 7、Touch ID、一日中使えるバッテリー — スペースグレイ + 2年延長 AppleCare+ for iPad Air 11-inch (M4)|ダウンロード版",
-    "percent_off": 7,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 151601
   },
   "B0CCJG2DLV": {
     "first_seen": "2026-12-11",
