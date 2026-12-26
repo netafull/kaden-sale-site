@@ -379,16 +379,6 @@
     "genre": "Apple製品",
     "price": 121010
   },
-  "B0GRTST8MJ": {
-    "first_seen": "2026-11-24",
-    "first_seen_at": "2026-11-24T10:13:28+09:00",
-    "last_seen": "2026-12-27",
-    "title": "Apple 2026 MacBook Pro 18コアCPU、20コアGPUのM5 Proチップ搭載ノートパソコン：AIのために設計、14.2インチLiquid Retina XDRディスプレイ、24GBユニファイドメモリ、2TBのSSDストレージ - シルバー + 3年延長 AppleCare+ for 14インチMacBook Pro(M5 Pro/M5 Max)|ダウンロード版",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 564612
-  },
   "B0GRTQ9N6X": {
     "first_seen": "2026-11-11",
     "first_seen_at": "2026-11-11T15:15:38+09:00",
@@ -767,6 +757,16 @@
     "genre": "モバイルバッテリー",
     "price": 4674
   },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-27",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 31,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5980
+  },
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
     "first_seen_at": "2026-08-29T03:42:48+09:00",
@@ -836,6 +836,27 @@
         "genre": "モバイルバッテリー",
         "price": 793,
         "percent_off": 43
+      }
+    ]
+  },
+  "B0DRFQNPDQ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T03:13:59+09:00",
+    "last_seen": "2026-12-27",
+    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+    "percent_off": 16,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 3990,
+        "percent_off": 20
       }
     ]
   },
@@ -1588,7 +1609,7 @@
     "percent_off": 14,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 72593
+    "price": 72562
   },
   "B094VSZPPP": {
     "first_seen": "2026-10-07",
@@ -1928,11 +1949,11 @@
       }
     ]
   },
-  "B0BKP5V7M2": {
-    "first_seen": "2026-11-22",
-    "first_seen_at": "2026-11-22T21:13:31+09:00",
+  "B0BKPL1VKW": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T21:14:48+09:00",
     "last_seen": "2026-12-27",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MRD レギュラー レッド M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
     "percent_off": 22,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
@@ -2030,6 +2051,36 @@
       }
     ]
   },
+  "B0D21S5SPG": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-27",
+    "title": "ロジクール 静音 ワイヤレスマウス 無線 Silent Bluetooth M240GRd グラファイト 国内正規品 【Amazon.co.jp限定】 | 静音、小型、左右対称、電池式（単3乾電池 x 1）、電池寿命18ヶ月、Bluetooth、Logibolt、M240、Windows、macOS、iPadOS、ChromeOS、Linux、Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 1750,
+    "past": [
+      {
+        "first_seen": "2026-10-06",
+        "last_seen": "2026-11-12",
+        "title": "ロジクール 静音 ワイヤレスマウス 無線 Silent Bluetooth M240GRd グラファイト 国内正規品 【Amazon.co.jp限定】 | 静音、小型、左右対称、電池式（単3乾電池 x 1）、電池寿命18ヶ月、Bluetooth、Logibolt、M240、Windows、macOS、iPadOS、ChromeOS、Linux、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 17
+      },
+      {
+        "first_seen": "2026-11-28",
+        "last_seen": "2026-12-07",
+        "title": "ロジクール 静音 ワイヤレスマウス 無線 Silent Bluetooth M240GRd グラファイト 国内正規品 【Amazon.co.jp限定】 | 静音、小型、左右対称、電池式（単3乾電池 x 1）、電池寿命18ヶ月、Bluetooth、Logibolt、M240、Windows、macOS、iPadOS、ChromeOS、Linux、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 1480,
+        "percent_off": 30
+      }
+    ]
+  },
   "B0CJR8Y56J": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -2039,16 +2090,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 4373
-  },
-  "B0CFKK7ZF8": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T00:13:14+09:00",
-    "last_seen": "2026-12-27",
-    "title": "エレコム(ELECOM) マウス ワイヤレスマウス EX-G Bluetooth 静音 Lサイズ 5ボタン マルチペアリング 「AskDoctors評価サービス」認証 抗菌 ブラック M-XGL30BBSKABK",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 3690
   },
   "B07NDLQ5YY": {
     "first_seen": "2026-12-24",
@@ -2153,6 +2194,66 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0H33X4142": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-27",
+    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JSTNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ベージュ",
+    "percent_off": 27,
+    "brand": "NINJA",
+    "genre": "エアフライヤー",
+    "price": 18000,
+    "past": [
+      {
+        "first_seen": "2026-11-07",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JSTNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ベージュ",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 24
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-11-29",
+        "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JSTNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ベージュ",
+        "brand": "NINJA",
+        "genre": "エアフライヤー",
+        "price": 17800,
+        "percent_off": 28
+      }
+    ]
+  },
+  "B0GRTST8MJ": {
+    "first_seen": "2026-11-24",
+    "first_seen_at": "2026-11-24T10:13:28+09:00",
+    "last_seen": "2026-12-27",
+    "title": "Apple 2026 MacBook Pro 18コアCPU、20コアGPUのM5 Proチップ搭載ノートパソコン：AIのために設計、14.2インチLiquid Retina XDRディスプレイ、24GBユニファイドメモリ、2TBのSSDストレージ - シルバー + 3年延長 AppleCare+ for 14インチMacBook Pro(M5 Pro/M5 Max)|ダウンロード版",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 564612
+  },
+  "B0BKP5V7M2": {
+    "first_seen": "2026-11-22",
+    "first_seen_at": "2026-11-22T21:13:31+09:00",
+    "last_seen": "2026-12-27",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MRD レギュラー レッド M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4136
+  },
+  "B0CFKK7ZF8": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T00:13:14+09:00",
+    "last_seen": "2026-12-27",
+    "title": "エレコム(ELECOM) マウス ワイヤレスマウス EX-G Bluetooth 静音 Lサイズ 5ボタン マルチペアリング 「AskDoctors評価サービス」認証 抗菌 ブラック M-XGL30BBSKABK",
+    "percent_off": 16,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 3690
   },
   "B0GR1NTKL9": {
     "first_seen": "2026-11-24",
@@ -2592,27 +2693,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 8490
   },
-  "B0DRFQNPDQ": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T03:13:59+09:00",
-    "last_seen": "2026-12-26",
-    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-    "percent_off": 16,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
   "B0D53Z4WX3": {
     "first_seen": "2026-10-25",
     "first_seen_at": "2026-10-25T22:14:38+09:00",
@@ -2674,16 +2754,6 @@
       }
     ]
   },
-  "B0BKPL1VKW": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T21:14:48+09:00",
-    "last_seen": "2026-12-26",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 22,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4136
-  },
   "B0DC5X912P": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T21:13:13+09:00",
@@ -2723,36 +2793,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 4372
-  },
-  "B0H33X4142": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-26",
-    "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JSTNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ベージュ",
-    "percent_off": 27,
-    "brand": "NINJA",
-    "genre": "エアフライヤー",
-    "price": 18000,
-    "past": [
-      {
-        "first_seen": "2026-11-07",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JSTNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ベージュ",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 24
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-11-29",
-        "title": "【Amazon.co.jp限定】 Ninja ニンジャ Crispi クリスピー FN100JSTNR 自動調理器 3つの調理モード (クリスプ/ベイク・ロースト/リクリスプ) 煮る 焼く 蒸す 炒める 煮込む 炊く 温風調理 エアフライヤー ノンフライヤー FN100J ベージュ",
-        "brand": "NINJA",
-        "genre": "エアフライヤー",
-        "price": 17800,
-        "percent_off": 28
-      }
-    ]
   },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
@@ -2988,16 +3028,6 @@
         "percent_off": 23
       }
     ]
-  },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
-    "last_seen": "2026-12-26",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5980
   },
   "B0GQWWWH1T": {
     "first_seen": "2026-10-13",
@@ -3542,36 +3572,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 3845
-  },
-  "B0D21S5SPG": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-25",
-    "title": "ロジクール 静音 ワイヤレスマウス 無線 Silent Bluetooth M240GRd グラファイト 国内正規品 【Amazon.co.jp限定】 | 静音、小型、左右対称、電池式（単3乾電池 x 1）、電池寿命18ヶ月、Bluetooth、Logibolt、M240、Windows、macOS、iPadOS、ChromeOS、Linux、Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 1750,
-    "past": [
-      {
-        "first_seen": "2026-10-06",
-        "last_seen": "2026-11-12",
-        "title": "ロジクール 静音 ワイヤレスマウス 無線 Silent Bluetooth M240GRd グラファイト 国内正規品 【Amazon.co.jp限定】 | 静音、小型、左右対称、電池式（単3乾電池 x 1）、電池寿命18ヶ月、Bluetooth、Logibolt、M240、Windows、macOS、iPadOS、ChromeOS、Linux、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 17
-      },
-      {
-        "first_seen": "2026-11-28",
-        "last_seen": "2026-12-07",
-        "title": "ロジクール 静音 ワイヤレスマウス 無線 Silent Bluetooth M240GRd グラファイト 国内正規品 【Amazon.co.jp限定】 | 静音、小型、左右対称、電池式（単3乾電池 x 1）、電池寿命18ヶ月、Bluetooth、Logibolt、M240、Windows、macOS、iPadOS、ChromeOS、Linux、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 1480,
-        "percent_off": 30
-      }
-    ]
   },
   "B0GQX1MR9M": {
     "first_seen": "2026-12-25",
