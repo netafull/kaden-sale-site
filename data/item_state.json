@@ -9,27 +9,6 @@
     "genre": "Apple製品",
     "price": 6015
   },
-  "B0FQFLWSWZ": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T06:14:06+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple iPhone Air 256GB (SIMフリー) - スペースブラック | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
-    "percent_off": 21,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 149800,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 145900,
-        "percent_off": 23
-      }
-    ]
-  },
   "B0FQG1QPLW": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T01:13:59+09:00",
@@ -44,6 +23,27 @@
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
         "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 145900,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0FQFLWSWZ": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple iPhone Air 256GB (SIMフリー) - スペースブラック | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 21,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 149800,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
         "brand": "Apple(アップル)",
         "genre": "Apple製品",
         "price": 145900,
@@ -112,48 +112,6 @@
     "genre": "Apple製品",
     "price": 247785
   },
-  "B0HM6LHBSL": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T06:14:05+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 44800,
-    "past": [
-      {
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-06",
-        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 44240,
-        "percent_off": 15
-      }
-    ]
-  },
-  "B0HM7769YD": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T06:14:05+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 44800,
-    "past": [
-      {
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-03",
-        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 44240,
-        "percent_off": 15
-      }
-    ]
-  },
   "B0HJB1CR9Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -163,68 +121,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 41800
-  },
-  "B0HM6TJX4B": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T06:14:05+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43800,
-    "past": [
-      {
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-03",
-        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 42540,
-        "percent_off": 15
-      }
-    ]
-  },
-  "B0HM6Z8PSG": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T06:14:05+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43800,
-    "past": [
-      {
-        "first_seen": "2026-12-02",
-        "last_seen": "2026-12-06",
-        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 42540,
-        "percent_off": 15
-      }
-    ]
-  },
-  "B0HM6ZGWK6": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 44mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 49800
-  },
-  "B0HM6ZX9NW": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
-    "percent_off": 13,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 49800
   },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
@@ -256,26 +152,6 @@
     "genre": "Apple製品",
     "price": 46800
   },
-  "B0HM6591T6": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 12,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 48800
-  },
-  "B0HM72WT3V": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T01:14:13+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3（GPSモデル）- 44mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
-    "percent_off": 12,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 48800
-  },
   "B0HJB77S18": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T17:14:16+09:00",
@@ -306,16 +182,6 @@
         "percent_off": 8
       }
     ]
-  },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
   },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
@@ -563,15 +429,47 @@
     "genre": "ワイヤレスイヤホン",
     "price": 30600
   },
-  "B0FL2L6QJ1": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T22:13:06+09:00",
+  "B0C6MK4LXR": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T21:13:25+09:00",
     "last_seen": "2026-12-28",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ミッドナイトバイオレット",
+    "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+    "percent_off": 23,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8490,
+    "past": [
+      {
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-06",
+        "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン / ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+        "brand": "Soundcore",
+        "genre": "ワイヤレスイヤホン",
+        "price": 8490,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0FL2HYBGJ": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
     "percent_off": 23,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
-    "price": 45900
+    "price": 45900,
+    "past": [
+      {
+        "first_seen": "2026-09-23",
+        "last_seen": "2026-11-02",
+        "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
   },
   "B0HHFRP63C": {
     "first_seen": "2026-12-26",
@@ -684,16 +582,6 @@
     "genre": "モバイルバッテリー",
     "price": 15890
   },
-  "B0F6LBDFC7": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T02:13:06+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Anker Nano Power Bank (5000mAh, MagGo, Slim) ホワイト Qi2認証 薄型 8.6mm | モバイルバッテリー Qi2認証 ワイヤレス充電 最大出力15W MagSafe対応 マグネット式ワイヤレス充電対応 コンパクト スリ 軽量 薄型 8.6mm 小型 iPhone 18 / 17 / 16 / 15シリーズ / Air 対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 7990
-  },
   "B0F6NC41DZ": {
     "first_seen": "2026-08-06",
     "first_seen_at": "2026-08-06T21:18:24+09:00",
@@ -755,16 +643,6 @@
         "percent_off": 30
       }
     ]
-  },
-  "B0FQTLFFXP": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T21:14:48+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆Type-C×1／3台同時充電】モバイルバッテリー ピンク PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ピンク",
-    "percent_off": 7,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 3980
   },
   "B0CTLQRSFX": {
     "first_seen": "2026-12-25",
@@ -967,27 +845,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 1583
-  },
-  "B0GGGMH2M2": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T22:13:17+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 PSE対応 | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
-    "percent_off": 24,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3580,
-    "past": [
-      {
-        "first_seen": "2026-11-22",
-        "last_seen": "2026-11-29",
-        "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 GaNII | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 3370,
-        "percent_off": 28
-      }
-    ]
   },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
@@ -1217,27 +1074,6 @@
       }
     ]
   },
-  "B0DT4CC313": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T22:13:57+09:00",
-    "last_seen": "2026-12-28",
-    "title": "SwitchBot フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付属 アプリ操作 | 高さ1.35m 最大1200lm 色温度2700～6500K 昼光色 電球色 1%単位の調光 縦置き・横置き 音声・コントローラー操作 2.4GHz Wi-Fi・Bluetooth リビング・寝室 Alexa・Google Home・Siri対応",
-    "percent_off": 30,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6280,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付属 アプリ操作 | 高さ1.35m 最大1200lm 色温度2700～6500K 昼光色 電球色 1%単位の調光 縦置き・横置き 音声・コントローラー操作 2.4GHz Wi-Fi・Bluetooth リビング・寝室 Alexa・Google Home・Siri対応",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 6592,
-        "percent_off": 27
-      }
-    ]
-  },
   "B0CL4R54X4": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1268,6 +1104,27 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 3600
+  },
+  "B0FB3LPDBQ": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-28",
+    "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
+    "percent_off": 26,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6980,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 6580,
+        "percent_off": 31
+      }
+    ]
   },
   "B0HLD2C5JC": {
     "first_seen": "2026-12-25",
@@ -1987,15 +1844,15 @@
       }
     ]
   },
-  "B0CJR82M5M": {
-    "first_seen": "2026-08-04",
-    "first_seen_at": "2026-08-04T21:17:38+09:00",
+  "B0CJR8Y56J": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
     "last_seen": "2026-12-28",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sOW 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s オフホワイト 国内正規品",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
     "percent_off": 17,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4372
+    "price": 4373
   },
   "B07NDLQ5YY": {
     "first_seen": "2026-12-24",
@@ -2100,6 +1957,222 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0HM6LHBSL": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T06:14:05+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 44800,
+    "past": [
+      {
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-06",
+        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 44240,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0HM7769YD": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T06:14:05+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 44800,
+    "past": [
+      {
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
+        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 44240,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0HM6TJX4B": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T06:14:05+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 43800,
+    "past": [
+      {
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-03",
+        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - M/L + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 42540,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0HM6Z8PSG": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T06:14:05+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 43800,
+    "past": [
+      {
+        "first_seen": "2026-12-02",
+        "last_seen": "2026-12-06",
+        "title": "Apple Watch SE 3（GPSモデル）- 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 42540,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0HM6ZGWK6": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 44mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 49800
+  },
+  "B0HM6ZX9NW": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M + 2年延長 AppleCare+ 盗難・紛失プラン for Apple Watch SE (3rd gen)",
+    "percent_off": 13,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 49800
+  },
+  "B0HM6591T6": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+    "percent_off": 12,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 48800
+  },
+  "B0HM72WT3V": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T01:14:13+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3（GPSモデル）- 44mmスターライトアルミニウムケースとサンドスポーツバンド - S/M + 2年延長 AppleCare+ for Apple Watch SE 第3世代）",
+    "percent_off": 12,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 48800
+  },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B0FL2L6QJ1": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T22:13:06+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ミッドナイトバイオレット",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 45900
+  },
+  "B0F6LBDFC7": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T02:13:06+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Anker Nano Power Bank (5000mAh, MagGo, Slim) ホワイト Qi2認証 薄型 8.6mm | モバイルバッテリー Qi2認証 ワイヤレス充電 最大出力15W MagSafe対応 マグネット式ワイヤレス充電対応 コンパクト スリ 軽量 薄型 8.6mm 小型 iPhone 18 / 17 / 16 / 15シリーズ / Air 対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 7990
+  },
+  "B0FQTLFFXP": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T21:14:48+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN Zapix【20000mAh／PD20W／USB-A×2＆Type-C×1／3台同時充電】モバイルバッテリー ピンク PB312 | 急速充電／パススルー機能／小電流モード搭載／LCDバッテリー残量表示 小型 コンパクト PSE技術基準適合 iPhone18/Android/iPad 各種機器に対応 ピンク",
+    "percent_off": 7,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 3980
+  },
+  "B0GGGMH2M2": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T22:13:17+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 PSE対応 | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
+    "percent_off": 24,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 3580,
+    "past": [
+      {
+        "first_seen": "2026-11-22",
+        "last_seen": "2026-11-29",
+        "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 GaNII | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 3370,
+        "percent_off": 28
+      }
+    ]
+  },
+  "B0DT4CC313": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T22:13:57+09:00",
+    "last_seen": "2026-12-28",
+    "title": "SwitchBot フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付属 アプリ操作 | 高さ1.35m 最大1200lm 色温度2700～6500K 昼光色 電球色 1%単位の調光 縦置き・横置き 音声・コントローラー操作 2.4GHz Wi-Fi・Bluetooth リビング・寝室 Alexa・Google Home・Siri対応",
+    "percent_off": 30,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 6280,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付属 アプリ操作 | 高さ1.35m 最大1200lm 色温度2700～6500K 昼光色 電球色 1%単位の調光 縦置き・横置き 音声・コントローラー操作 2.4GHz Wi-Fi・Bluetooth リビング・寝室 Alexa・Google Home・Siri対応",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 6592,
+        "percent_off": 27
+      }
+    ]
+  },
+  "B0CJR82M5M": {
+    "first_seen": "2026-08-04",
+    "first_seen_at": "2026-08-04T21:17:38+09:00",
+    "last_seen": "2026-12-28",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sOW 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s オフホワイト 国内正規品",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4372
   },
   "B0HJB8FM84": {
     "first_seen": "2026-12-22",
@@ -2531,27 +2604,6 @@
     "genre": "充電器",
     "price": 2790
   },
-  "B0FB3LPDBQ": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-27",
-    "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
-    "percent_off": 26,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 6980,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot RGBIC フロアライト LED 間接照明 Matter対応 1600万色 無段階調光調色 コントローラー付き アプリ操作 | RGB マルチカラー 光の演出 昼光色 電球色 音楽連動 縦置き・横置き 1%単位の調光 高さ1.35m スタンドライト リビング・寝室向け 2.4GHz Wi-Fi・Bluetooth Alexa・Google Home・Siri対応",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 6580,
-        "percent_off": 31
-      }
-    ]
-  },
   "B0CR3Y76ZH": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T21:13:13+09:00",
@@ -2860,16 +2912,6 @@
       }
     ]
   },
-  "B0CJR8Y56J": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
-    "last_seen": "2026-12-27",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4373
-  },
   "B0CZ8VSCCH": {
     "first_seen": "2026-12-27",
     "first_seen_at": "2026-12-27T21:13:03+09:00",
@@ -2930,27 +2972,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 8990
-  },
-  "B0FL2HYBGJ": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
-    "last_seen": "2026-12-27",
-    "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
-    "percent_off": 23,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 45900,
-    "past": [
-      {
-        "first_seen": "2026-09-23",
-        "last_seen": "2026-11-02",
-        "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 14
-      }
-    ]
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -3062,27 +3083,6 @@
         "genre": "充電器",
         "price": 3180,
         "percent_off": 20
-      }
-    ]
-  },
-  "B0C6MK4LXR": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T21:13:25+09:00",
-    "last_seen": "2026-12-27",
-    "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-    "percent_off": 23,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8490,
-    "past": [
-      {
-        "first_seen": "2026-12-03",
-        "last_seen": "2026-12-06",
-        "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン / ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-        "brand": "Soundcore",
-        "genre": "ワイヤレスイヤホン",
-        "price": 8490,
-        "percent_off": 23
       }
     ]
   },
