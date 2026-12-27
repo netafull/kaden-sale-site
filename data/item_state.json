@@ -429,27 +429,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 30600
   },
-  "B0C6MK4LXR": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T21:13:25+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-    "percent_off": 23,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8490,
-    "past": [
-      {
-        "first_seen": "2026-12-03",
-        "last_seen": "2026-12-06",
-        "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン / ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-        "brand": "Soundcore",
-        "genre": "ワイヤレスイヤホン",
-        "price": 8490,
-        "percent_off": 23
-      }
-    ]
-  },
   "B0FL2HYBGJ": {
     "first_seen": "2026-12-08",
     "first_seen_at": "2026-12-08T21:13:10+09:00",
@@ -665,6 +644,27 @@
       }
     ]
   },
+  "B0DRFQNPDQ": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T03:13:59+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+    "percent_off": 16,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 4190,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 3990,
+        "percent_off": 20
+      }
+    ]
+  },
   "B0DZ1TGX6T": {
     "first_seen": "2026-07-24",
     "first_seen_at": "2026-07-24T12:00:00+09:00",
@@ -846,6 +846,27 @@
     "genre": "充電器",
     "price": 1583
   },
+  "B0FJS3P8NT": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T22:13:02+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN 45W USB-C*4+USB-A*1 急速充電器 Type-C GaNⅡ タイプc PSE適合/PD3.0/PPS/SCP/QC3.0 | マルチポートタイプCアダプター iPhone18/17/16/15 Galaxy S26 S25 Ultra、Pixel 10、iPadに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 3980,
+    "past": [
+      {
+        "first_seen": "2026-07-27",
+        "last_seen": "2026-11-20",
+        "title": "UGREEN 45W USB-C*4+USB-A*1 急速充電器 Type-C GaNⅡ タイプc PSE適合/PD3.0/PPS/SCP/QC3.0 | マルチポートタイプCアダプター iPhone18/17/16/15 Galaxy S26 S25 Ultra、Pixel 10、iPadに対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 3180,
+        "percent_off": 20
+      }
+    ]
+  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -886,27 +907,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 12990
-  },
-  "B0GBW6HF6Z": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T00:13:14+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 7580,
-    "past": [
-      {
-        "first_seen": "2026-11-01",
-        "last_seen": "2026-11-19",
-        "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式PD3.0/PPS/QC4/SCP对应 新代GaNInfinity™芯片+UG独有Airpyra技术 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12系列 PSE认证",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5671,
-        "percent_off": 25
-      }
-    ]
   },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
@@ -1713,36 +1713,6 @@
       }
     ]
   },
-  "B0DC5X912P": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
-    "last_seen": "2026-12-28",
-    "title": "ロジクール 静音 ワイヤレス トラックボール マウス MXTB2 MX ERGO S Bluetooth Logibolt 無線 windows mac iPad OS Chrome Android トラックボールマウス グラファイト 国内正規品",
-    "percent_off": 21,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 15536,
-    "past": [
-      {
-        "first_seen": "2026-10-20",
-        "last_seen": "2026-11-11",
-        "title": "ロジクール 静音 ワイヤレス トラックボール マウス MXTB2 MX ERGO S Bluetooth Logibolt 無線 windows mac iPad OS Chrome Android トラックボールマウス グラファイト 国内正規品",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-09",
-        "title": "ロジクール 静音 ワイヤレス トラックボール マウス MXTB2 MX ERGO S Bluetooth Logibolt 無線 windows mac iPad OS Chrome Android トラックボールマウス グラファイト 国内正規品",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 14427,
-        "percent_off": 26
-      }
-    ]
-  },
   "B015H5YHEM": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T18:13:07+09:00",
@@ -1955,6 +1925,78 @@
         "genre": "キーボード・マウス",
         "price": 2880,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0C6MK4LXR": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T21:13:25+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+    "percent_off": 23,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8490,
+    "past": [
+      {
+        "first_seen": "2026-12-03",
+        "last_seen": "2026-12-06",
+        "title": "Anker Soundcore Space One ブラック (ワイヤレス ヘッドホン / ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+        "brand": "Soundcore",
+        "genre": "ワイヤレスイヤホン",
+        "price": 8490,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0GBW6HF6Z": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T00:13:14+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 7580,
+    "past": [
+      {
+        "first_seen": "2026-11-01",
+        "last_seen": "2026-11-19",
+        "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式PD3.0/PPS/QC4/SCP对应 新代GaNInfinity™芯片+UG独有Airpyra技术 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12系列 PSE认证",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5671,
+        "percent_off": 25
+      }
+    ]
+  },
+  "B0DC5X912P": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2026-12-28",
+    "title": "ロジクール 静音 ワイヤレス トラックボール マウス MXTB2 MX ERGO S Bluetooth Logibolt 無線 windows mac iPad OS Chrome Android トラックボールマウス グラファイト 国内正規品",
+    "percent_off": 21,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 15536,
+    "past": [
+      {
+        "first_seen": "2026-10-20",
+        "last_seen": "2026-11-11",
+        "title": "ロジクール 静音 ワイヤレス トラックボール マウス MXTB2 MX ERGO S Bluetooth Logibolt 無線 windows mac iPad OS Chrome Android トラックボールマウス グラファイト 国内正規品",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-09",
+        "title": "ロジクール 静音 ワイヤレス トラックボール マウス MXTB2 MX ERGO S Bluetooth Logibolt 無線 windows mac iPad OS Chrome Android トラックボールマウス グラファイト 国内正規品",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 14427,
+        "percent_off": 26
       }
     ]
   },
@@ -2983,27 +3025,6 @@
     "genre": "モバイルバッテリー",
     "price": 6280
   },
-  "B0DRFQNPDQ": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T03:13:59+09:00",
-    "last_seen": "2026-12-27",
-    "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-    "percent_off": 16,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 4190,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Anker Zolo Power Bank (20000mAh, 30W, Built-In USB-Cケーブル) ブラック | モバイルバッテリー 20000mAh 20K 大容量 30W出力 USB-C ケーブル一体型 ディスプレイ搭載【PD/PowerIQ搭載/PSE技術基準適合】iPhone 18 / 17 / 16 / 15 iPad その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
   "B0D9Y1SNQT": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T01:13:59+09:00",
@@ -3062,27 +3083,6 @@
         "genre": "スマートホーム",
         "price": 9333,
         "percent_off": 15
-      }
-    ]
-  },
-  "B0FJS3P8NT": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T22:13:02+09:00",
-    "last_seen": "2026-12-27",
-    "title": "UGREEN 45W USB-C*4+USB-A*1 急速充電器 Type-C GaNⅡ タイプc PSE適合/PD3.0/PPS/SCP/QC3.0 | マルチポートタイプCアダプター iPhone18/17/16/15 Galaxy S26 S25 Ultra、Pixel 10、iPadに対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3980,
-    "past": [
-      {
-        "first_seen": "2026-07-27",
-        "last_seen": "2026-11-20",
-        "title": "UGREEN 45W USB-C*4+USB-A*1 急速充電器 Type-C GaNⅡ タイプc PSE適合/PD3.0/PPS/SCP/QC3.0 | マルチポートタイプCアダプター iPhone18/17/16/15 Galaxy S26 S25 Ultra、Pixel 10、iPadに対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 3180,
-        "percent_off": 20
       }
     ]
   },
