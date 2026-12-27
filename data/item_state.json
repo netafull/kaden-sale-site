@@ -112,16 +112,6 @@
     "genre": "Apple製品",
     "price": 247785
   },
-  "B0HJB1CR9Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 41800
-  },
   "B0HJ9TYVYH": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -183,6 +173,16 @@
       }
     ]
   },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
@@ -233,6 +233,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 135811
+  },
+  "B0HJB1CR9Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 41800
   },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
@@ -591,6 +601,37 @@
     "genre": "モバイルバッテリー",
     "price": 8480
   },
+  "B0DJXN3N3L": {
+    "first_seen": "2026-12-09",
+    "first_seen_at": "2026-12-09T23:14:01+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN 10000mAh Qi2認証 15W Magsafe モバイルバッテリー マグネット式 ワイヤレス充電 iPhone18Pro対応 | 強力な吸着力、PD 20W 急速充電、ワイヤレス充電＋有線充電対応、PSE技術基準適合、iPhone18Pro/17/16シリーズ マグネット対応機種に適用、PB763、黒",
+    "percent_off": 28,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4980
+  },
+  "B0G39944C8": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T19:13:48+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5980,
+    "past": [
+      {
+        "first_seen": "2026-11-20",
+        "last_seen": "2026-11-20",
+        "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
+        "brand": "UGREEN",
+        "genre": "モバイルバッテリー",
+        "price": 5980,
+        "percent_off": 25
+      }
+    ]
+  },
   "B0C3GTMX5M": {
     "first_seen": "2026-12-06",
     "first_seen_at": "2026-12-06T14:13:27+09:00",
@@ -713,16 +754,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 5430
-  },
-  "B0GGYV99SR": {
-    "first_seen": "2026-12-05",
-    "first_seen_at": "2026-12-05T08:14:41+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Belkin Qi2認証 25W ワイヤレス充電器 3in1充電スタンド iPhone 18・Galaxy S26・Pixel 10 ProXL対応 | 【2026グッドデザイン受賞】Qi2認証・最大25W急速充電、ChillBoost冷却設計、3台同時充電、ウォッチ充電器別売、2年保証 サンド",
-    "percent_off": 38,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 5600
   },
   "B0CZKS697C": {
     "first_seen": "2026-12-13",
@@ -1466,6 +1497,16 @@
     "genre": "Amazonデバイス",
     "price": 6980
   },
+  "B08TGXBGPG": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T10:14:00+09:00",
+    "last_seen": "2026-12-28",
+    "title": "エレコム ワイヤレスマウス M-DY11DRSKWH 静音 抗菌 3ボタン Mサイズ ホワイト",
+    "percent_off": 63,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 501
+  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -1496,16 +1537,6 @@
     "brand": "エレコム(ELECOM)",
     "genre": "キーボード・マウス",
     "price": 4760
-  },
-  "B08TGXBGPG": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T10:14:00+09:00",
-    "last_seen": "2026-12-28",
-    "title": "エレコム ワイヤレスマウス M-DY11DRSKWH 静音 抗菌 3ボタン Mサイズ ホワイト",
-    "percent_off": 38,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 847
   },
   "B07PJW2X2F": {
     "first_seen": "2026-07-26",
@@ -1936,6 +1967,16 @@
       }
     ]
   },
+  "B0GGYV99SR": {
+    "first_seen": "2026-12-05",
+    "first_seen_at": "2026-12-05T08:14:41+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Belkin Qi2認証 25W ワイヤレス充電器 3in1充電スタンド iPhone 18・Galaxy S26・Pixel 10 ProXL対応 | 【2026グッドデザイン受賞】Qi2認証・最大25W急速充電、ChillBoost冷却設計、3台同時充電、ウォッチ充電器別売、2年保証 サンド",
+    "percent_off": 38,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 5600
+  },
   "B0FJS3P8NT": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T22:13:02+09:00",
@@ -2174,16 +2215,6 @@
     "genre": "Apple製品",
     "price": 48800
   },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0FL2L6QJ1": {
     "first_seen": "2026-12-15",
     "first_seen_at": "2026-12-15T22:13:06+09:00",
@@ -2337,37 +2368,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
-  },
-  "B0DJXN3N3L": {
-    "first_seen": "2026-12-09",
-    "first_seen_at": "2026-12-09T23:14:01+09:00",
-    "last_seen": "2026-12-27",
-    "title": "UGREEN 10000mAh Qi2認証 15W Magsafe モバイルバッテリー マグネット式 ワイヤレス充電 iPhone18Pro対応 | 強力な吸着力、PD 20W 急速充電、ワイヤレス充電＋有線充電対応、PSE技術基準適合、iPhone18Pro/17/16シリーズ マグネット対応機種に適用、PB763、黒",
-    "percent_off": 32,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 4674
-  },
-  "B0G39944C8": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T19:13:48+09:00",
-    "last_seen": "2026-12-27",
-    "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
-    "percent_off": 25,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5980,
-    "past": [
-      {
-        "first_seen": "2026-11-20",
-        "last_seen": "2026-11-20",
-        "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
-        "brand": "UGREEN",
-        "genre": "モバイルバッテリー",
-        "price": 5980,
-        "percent_off": 25
-      }
-    ]
   },
   "B0H1G5LYR8": {
     "first_seen": "2026-11-27",
