@@ -133,6 +133,16 @@
     "genre": "Apple製品",
     "price": 247313
   },
+  "B0HJB1CR9Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 41800
+  },
   "B0HJB8FM84": {
     "first_seen": "2026-12-22",
     "first_seen_at": "2026-12-22T00:14:05+09:00",
@@ -194,16 +204,6 @@
     "genre": "Apple製品",
     "price": 80801
   },
-  "B0HJBCTPN2": {
-    "first_seen": "2026-11-20",
-    "first_seen_at": "2026-11-20T15:14:56+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 89800
-  },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
@@ -254,16 +254,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 135811
-  },
-  "B0HJB1CR9Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 41800
   },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
@@ -428,6 +418,16 @@
         "percent_off": 5
       }
     ]
+  },
+  "B0GZT9GP7W": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T21:13:25+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Anker Soundcore P42i オフホワイト (完全ワイヤレスイヤホン, ウルトラノイズキャンセリング 3.5) | （Bluetooth 6.1)【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5 / マルチポイント接続 / 最大40時間再生 / コンパクト形状/持ち運びに便利 / IP55 防塵防水位規格/PSE技術基準適合】",
+    "percent_off": 25,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 7490
   },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
@@ -1528,16 +1528,6 @@
     "genre": "Amazonデバイス",
     "price": 6980
   },
-  "B08TGXBGPG": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T10:14:00+09:00",
-    "last_seen": "2026-12-28",
-    "title": "エレコム ワイヤレスマウス M-DY11DRSKWH 静音 抗菌 3ボタン Mサイズ ホワイト",
-    "percent_off": 63,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 501
-  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -2078,6 +2068,26 @@
         "percent_off": 28
       }
     ]
+  },
+  "B0HJBCTPN2": {
+    "first_seen": "2026-11-20",
+    "first_seen_at": "2026-11-20T15:14:56+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch Series 12(GPSモデル) 46mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ - M/L | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 89800
+  },
+  "B08TGXBGPG": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T10:14:00+09:00",
+    "last_seen": "2026-12-28",
+    "title": "エレコム ワイヤレスマウス M-DY11DRSKWH 静音 抗菌 3ボタン Mサイズ ホワイト",
+    "percent_off": 63,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 501
   },
   "B0F6NC41DZ": {
     "first_seen": "2026-08-06",
@@ -4074,16 +4084,6 @@
         "percent_off": 7
       }
     ]
-  },
-  "B0GZT9GP7W": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T21:13:25+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Soundcore P42i オフホワイト (完全ワイヤレスイヤホン, ウルトラノイズキャンセリング 3.5) | （Bluetooth 6.1)【完全ワイヤレスイヤホン/ウルトラノイズキャンセリング 3.5 / マルチポイント接続 / 最大40時間再生 / コンパクト形状/持ち運びに便利 / IP55 防塵防水位規格/PSE技術基準適合】",
-    "percent_off": 25,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 7490
   },
   "B0HD6NDJC8": {
     "first_seen": "2026-12-25",
