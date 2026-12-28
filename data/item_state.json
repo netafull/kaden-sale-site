@@ -257,16 +257,6 @@
     "genre": "Apple製品",
     "price": 46800
   },
-  "B0HJB77S18": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T17:14:16+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 80801
-  },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
@@ -369,16 +359,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 51919
-  },
-  "B0HJB41D4Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 41800
   },
   "B0GQWBTXPR": {
     "first_seen": "2026-10-26",
@@ -656,16 +636,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 17990
   },
-  "B0CCJFY2V4": {
-    "first_seen": "2026-11-04",
-    "first_seen_at": "2026-11-04T00:15:51+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990
-  },
   "B0CX4C1TVK": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -768,6 +738,16 @@
       }
     ]
   },
+  "B0CT2JNCT5": {
+    "first_seen": "2026-10-21",
+    "first_seen_at": "2026-10-21T21:15:05+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー ねり色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": 10,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2580
+  },
   "B0C3GTMX5M": {
     "first_seen": "2026-12-06",
     "first_seen_at": "2026-12-06T14:13:27+09:00",
@@ -840,16 +820,6 @@
         "percent_off": 20
       }
     ]
-  },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2980
   },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
@@ -952,36 +922,6 @@
       }
     ]
   },
-  "B0D9QP375K": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 952,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 31
-      },
-      {
-        "first_seen": "2026-12-07",
-        "last_seen": "2026-12-07",
-        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 958,
-        "percent_off": 31
-      }
-    ]
-  },
   "B0FYFDD1WW": {
     "first_seen": "2026-11-14",
     "first_seen_at": "2026-11-14T01:15:03+09:00",
@@ -991,6 +931,27 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 9080
+  },
+  "B0CD1NVW7R": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T23:14:10+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN NexodePro 充電器 当社比超薄15mm 65W Type-C 2C1A 3ポート PD3.2/PPS4.5A 対応 折り畳み式 | USB-C *2とUSB-A*1 QC4.0/SCP/FCP対応 MacBook/ノートPC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 GaN搭載【VGP 2025／レッドドット・デザイン賞受賞】",
+    "percent_off": 30,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 5280,
+    "past": [
+      {
+        "first_seen": "2026-09-15",
+        "last_seen": "2026-12-07",
+        "title": "UGREEN NexodePro 充電器 当社比超薄15mm 65W Type-C 2C1A 3ポート PD3.0/PPS4.5A 対応 折り畳み式 | USB-C *2とUSB-A*1 QC4.0/SCP/FCP対応 MacBook/ノートPC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 GaN搭載【VGP 2025／レッドドット・デザイン賞受賞】",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 4633,
+        "percent_off": 39
+      }
+    ]
   },
   "B0G64NF1FQ": {
     "first_seen": "2026-09-16",
@@ -1498,27 +1459,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 63674
-  },
-  "B0FS1DGRML": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T12:13:15+09:00",
-    "last_seen": "2026-12-28",
-    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 66187,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-16",
-        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
-        "brand": "ガーミン(GARMIN)",
-        "genre": "スマートウォッチ",
-        "price": 64972,
-        "percent_off": 19
-      }
-    ]
   },
   "B0B4JHS716": {
     "first_seen": "2026-09-25",
@@ -2195,15 +2135,96 @@
       }
     ]
   },
-  "B0CT2JNCT5": {
-    "first_seen": "2026-10-21",
-    "first_seen_at": "2026-10-21T21:15:05+09:00",
+  "B0HJB77S18": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T17:14:16+09:00",
     "last_seen": "2026-12-28",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー ねり色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": 10,
+    "title": "Apple Watch Series 12(GPSモデル) 42mmダークブロンズアルミニウムケースとダークブロンズミラネーゼループ | 健康 + フィットネス + 睡眠記録、心拍数、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 80801
+  },
+  "B0HJB41D4Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 41800
+  },
+  "B0CCJFY2V4": {
+    "first_seen": "2026-11-04",
+    "first_seen_at": "2026-11-04T00:15:51+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ブラック | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990
+  },
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": null,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
-    "price": 2580
+    "price": 2980
+  },
+  "B0D9QP375K": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
+    "last_seen": "2026-12-28",
+    "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+    "percent_off": 31,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 952,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 31
+      },
+      {
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07",
+        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 958,
+        "percent_off": 31
+      }
+    ]
+  },
+  "B0FS1DGRML": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T12:13:15+09:00",
+    "last_seen": "2026-12-28",
+    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 66187,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-16",
+        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
+        "brand": "ガーミン(GARMIN)",
+        "genre": "スマートウォッチ",
+        "price": 64972,
+        "percent_off": 19
+      }
+    ]
   },
   "B0CZKS697C": {
     "first_seen": "2026-12-13",
@@ -2633,27 +2654,6 @@
         "genre": "モバイルバッテリー",
         "price": 7130,
         "percent_off": null
-      }
-    ]
-  },
-  "B0CD1NVW7R": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T23:14:10+09:00",
-    "last_seen": "2026-12-27",
-    "title": "UGREEN NexodePro 充電器 当社比超薄15mm 65W Type-C 2C1A 3ポート PD3.2/PPS4.5A 対応 折り畳み式 | USB-C *2とUSB-A*1 QC4.0/SCP/FCP対応 MacBook/ノートPC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 GaN搭載【VGP 2025／レッドドット・デザイン賞受賞】",
-    "percent_off": 38,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 4680,
-    "past": [
-      {
-        "first_seen": "2026-09-15",
-        "last_seen": "2026-12-07",
-        "title": "UGREEN NexodePro 充電器 当社比超薄15mm 65W Type-C 2C1A 3ポート PD3.0/PPS4.5A 対応 折り畳み式 | USB-C *2とUSB-A*1 QC4.0/SCP/FCP対応 MacBook/ノートPC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 GaN搭載【VGP 2025／レッドドット・デザイン賞受賞】",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 4633,
-        "percent_off": 39
       }
     ]
   },

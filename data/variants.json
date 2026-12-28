@@ -1626,7 +1626,7 @@
     "B0HJB41D4Q": {
      "last_seen": "2026-12-28",
      "pct": 0,
-     "points_pct": 6
+     "points_pct": 0
     },
     "B0HJB5B1SW": {
      "last_seen": "2026-12-27",
@@ -4050,6 +4050,59 @@
    "seed": "B0HGGTS7VZ",
    "variation_count": null
   },
+  "B0HGKF9QBL": {
+   "aliases": {},
+   "genre": "Apple製品",
+   "label": "",
+   "last_sweep_at": "2026-12-28T12:07:19+09:00",
+   "members": {},
+   "no_variations": true,
+   "seed": "B0HGKF9QBL",
+   "variation_count": null
+  },
+  "B0HHH35T91": {
+   "aliases": {
+    "B0HGGGHGRP": "2026-12-28"
+   },
+   "genre": "Apple製品",
+   "label": "Apple 2026 Mac mini 12コアCPU、12コアGPUのM6チッ",
+   "last_sweep_at": "2026-12-28T12:07:19+09:00",
+   "members": {
+    "B0HGGJLP8P": {
+     "last_seen": "2026-12-28",
+     "pct": 0,
+     "points_pct": 2
+    },
+    "B0HGGMDZ63": {
+     "last_seen": "2026-12-28",
+     "pct": 0,
+     "points_pct": 2
+    },
+    "B0HGH1RV1L": {
+     "last_seen": "2026-12-28",
+     "pct": 0,
+     "points_pct": 2
+    },
+    "B0HM6RP2TZ": {
+     "last_seen": "2026-12-28",
+     "pct": 0,
+     "points_pct": 0
+    },
+    "B0HM6WMS4N": {
+     "last_seen": "2026-12-28",
+     "pct": 0,
+     "points_pct": 0
+    },
+    "B0HM6Y1G1Q": {
+     "last_seen": "2026-12-28",
+     "pct": 0,
+     "points_pct": 0
+    }
+   },
+   "no_variations": false,
+   "seed": "B0HGGJLP8P",
+   "variation_count": 6
+  },
   "B0HJB5CPZJ": {
    "aliases": {},
    "genre": "Apple製品",
@@ -4347,7 +4400,7 @@
     "B0HJB77S18": {
      "last_seen": "2026-12-28",
      "pct": 0,
-     "points_pct": 11
+     "points_pct": 1
     },
     "B0HJB812TG": {
      "last_seen": "2026-12-28",
