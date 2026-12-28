@@ -759,16 +759,6 @@
     "genre": "充電器",
     "price": 1400
   },
-  "B0FL1S48XY": {
-    "first_seen": "2026-09-08",
-    "first_seen_at": "2026-09-08T21:14:34+09:00",
-    "last_seen": "2026-12-29",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": 42,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3790
-  },
   "B0FL1SH21C": {
     "first_seen": "2026-09-07",
     "first_seen_at": "2026-09-07T21:14:48+09:00",
@@ -941,27 +931,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 12990
-  },
-  "B0CYZQ8HVG": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-29",
-    "title": "UGREEN 急速充電器 100W Type-C 4C 4ポート PD3.1/PPS/QC4規格対応 GaN窒化ガリウム 折り畳み式 | USB-C *4 Nexode 軽量 iPhone18/17/16/15/14 /S26 Ultra/Android Galaxy 2 /Macbook iPad向け/ノートPC/その他USB-C機器対応 PSE技術基準適合 ブラック",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 9380,
-    "past": [
-      {
-        "first_seen": "2026-11-18",
-        "last_seen": "2026-11-18",
-        "title": "UGREEN 急速充電器 100W Type-C 4C 4ポート PD3.1/PPS/QC4規格対応 GaN窒化ガリウム 折り畳み式 | USB-C *4 Nexode 軽量 iPhone18/17/16/15/14 /S26 Ultra/Android Galaxy 2 /Macbook iPad向け/ノートPC/その他USB-C機器対応 PSE技術基準適合 ブラック",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5579,
-        "percent_off": 41
-      }
-    ]
   },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
@@ -1501,6 +1470,16 @@
     "genre": "キーボード・マウス",
     "price": 501
   },
+  "B0H8DXPFYD": {
+    "first_seen": "2026-12-29",
+    "first_seen_at": "2026-12-29T02:13:00+09:00",
+    "last_seen": "2026-12-29",
+    "title": "エレコム ワイヤレスマウス 静音 3ボタン 省電力 約2.5年電池交換不要 ブラック M-IR07DRSBK/EC (× 3)",
+    "percent_off": 43,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 3360
+  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -1979,6 +1958,37 @@
         "genre": "エアフライヤー",
         "price": 17800,
         "percent_off": 28
+      }
+    ]
+  },
+  "B0FL1S48XY": {
+    "first_seen": "2026-09-08",
+    "first_seen_at": "2026-09-08T21:14:34+09:00",
+    "last_seen": "2026-12-29",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ブラック - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": 42,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3790
+  },
+  "B0CYZQ8HVG": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-29",
+    "title": "UGREEN 急速充電器 100W Type-C 4C 4ポート PD3.1/PPS/QC4規格対応 GaN窒化ガリウム 折り畳み式 | USB-C *4 Nexode 軽量 iPhone18/17/16/15/14 /S26 Ultra/Android Galaxy 2 /Macbook iPad向け/ノートPC/その他USB-C機器対応 PSE技術基準適合 ブラック",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 9380,
+    "past": [
+      {
+        "first_seen": "2026-11-18",
+        "last_seen": "2026-11-18",
+        "title": "UGREEN 急速充電器 100W Type-C 4C 4ポート PD3.1/PPS/QC4規格対応 GaN窒化ガリウム 折り畳み式 | USB-C *4 Nexode 軽量 iPhone18/17/16/15/14 /S26 Ultra/Android Galaxy 2 /Macbook iPad向け/ノートPC/その他USB-C機器対応 PSE技術基準適合 ブラック",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5579,
+        "percent_off": 41
       }
     ]
   },
