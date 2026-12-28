@@ -729,16 +729,6 @@
       }
     ]
   },
-  "B0FMXRXFPH": {
-    "first_seen": "2026-12-29",
-    "first_seen_at": "2026-12-29T01:16:39+09:00",
-    "last_seen": "2026-12-29",
-    "title": "【アマゾン限定】Belkin モバイルバッテリー 3C認証 軽量 10000mAh 20W USB-Cケーブル内蔵 2台同時充電 スパイダーマン | BoostCharge ccc認証 モバイルバッテリー PD対応 PPS対応 iPhone18，17〜12対応 Android対応 PSE認証 機内持込可能 コンパクト アウトドア 災害対策 2年保証 2500ドルのCEW補償",
-    "percent_off": 16,
-    "brand": "Belkin",
-    "genre": "モバイルバッテリー",
-    "price": 3713
-  },
   "B0DZ1TGX6T": {
     "first_seen": "2026-07-24",
     "first_seen_at": "2026-07-24T12:00:00+09:00",
@@ -1408,6 +1398,16 @@
       }
     ]
   },
+  "B0GQZVG4MD": {
+    "first_seen": "2026-11-10",
+    "first_seen_at": "2026-11-10T15:15:03+09:00",
+    "last_seen": "2026-12-29",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 66819
+  },
   "B0DRVPMT4T": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1726,36 +1726,6 @@
     "genre": "キーボード・マウス",
     "price": 1900
   },
-  "B0FR8KBS5K": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T23:14:09+09:00",
-    "last_seen": "2026-12-29",
-    "title": "ロジクール アドバンスド ワイヤレス マウス 静音 無線 MX MASTER 3S Bluetooth Edition MX2300CRd 国内正規品 | 静音、8000dpi、高速スクロールホイール、Logi Bolt、Bluetooth、USB-C 充電式、無線、MX2300、グラファイト、Unifying非対応、【Amazon.co.jp限定】 壁紙ダウンロード付き",
-    "percent_off": 20,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 12980,
-    "past": [
-      {
-        "first_seen": "2026-11-03",
-        "last_seen": "2026-11-07",
-        "title": "ロジクール アドバンスド ワイヤレス マウス 静音 無線 MX MASTER 3S Bluetooth Edition MX2300CRd 国内正規品 | 【Amazon.co.jp限定】 、静音、8000dpi、高速スクロールホイール、Logi Bolt、Bluetooth、USB-C 充電式、無線、MX2300、グラファイト、Unifying非対応、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 20
-      },
-      {
-        "first_seen": "2026-12-01",
-        "last_seen": "2026-12-01",
-        "title": "ロジクール アドバンスド ワイヤレス マウス 静音 無線 MX MASTER 3S Bluetooth Edition MX2300CRd 国内正規品 | 静音、8000dpi、高速スクロールホイール、Logi Bolt、Bluetooth、USB-C 充電式、無線、MX2300、グラファイト、Unifying非対応、【Amazon.co.jp限定】 壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 12840,
-        "percent_off": 21
-      }
-    ]
-  },
   "B07DVC25R2": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -1958,6 +1928,46 @@
         "genre": "エアフライヤー",
         "price": 17800,
         "percent_off": 28
+      }
+    ]
+  },
+  "B0FMXRXFPH": {
+    "first_seen": "2026-12-29",
+    "first_seen_at": "2026-12-29T01:16:39+09:00",
+    "last_seen": "2026-12-29",
+    "title": "【アマゾン限定】Belkin モバイルバッテリー 3C認証 軽量 10000mAh 20W USB-Cケーブル内蔵 2台同時充電 スパイダーマン | BoostCharge ccc認証 モバイルバッテリー PD対応 PPS対応 iPhone18，17〜12対応 Android対応 PSE認証 機内持込可能 コンパクト アウトドア 災害対策 2年保証 2500ドルのCEW補償",
+    "percent_off": 16,
+    "brand": "Belkin",
+    "genre": "モバイルバッテリー",
+    "price": 3713
+  },
+  "B0FR8KBS5K": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T23:14:09+09:00",
+    "last_seen": "2026-12-29",
+    "title": "ロジクール アドバンスド ワイヤレス マウス 静音 無線 MX MASTER 3S Bluetooth Edition MX2300CRd 国内正規品 | 静音、8000dpi、高速スクロールホイール、Logi Bolt、Bluetooth、USB-C 充電式、無線、MX2300、グラファイト、Unifying非対応、【Amazon.co.jp限定】 壁紙ダウンロード付き",
+    "percent_off": 20,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 12980,
+    "past": [
+      {
+        "first_seen": "2026-11-03",
+        "last_seen": "2026-11-07",
+        "title": "ロジクール アドバンスド ワイヤレス マウス 静音 無線 MX MASTER 3S Bluetooth Edition MX2300CRd 国内正規品 | 【Amazon.co.jp限定】 、静音、8000dpi、高速スクロールホイール、Logi Bolt、Bluetooth、USB-C 充電式、無線、MX2300、グラファイト、Unifying非対応、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 20
+      },
+      {
+        "first_seen": "2026-12-01",
+        "last_seen": "2026-12-01",
+        "title": "ロジクール アドバンスド ワイヤレス マウス 静音 無線 MX MASTER 3S Bluetooth Edition MX2300CRd 国内正規品 | 静音、8000dpi、高速スクロールホイール、Logi Bolt、Bluetooth、USB-C 充電式、無線、MX2300、グラファイト、Unifying非対応、【Amazon.co.jp限定】 壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 12840,
+        "percent_off": 21
       }
     ]
   },
@@ -2167,16 +2177,6 @@
         "percent_off": 17
       }
     ]
-  },
-  "B0GQZVG4MD": {
-    "first_seen": "2026-11-10",
-    "first_seen_at": "2026-11-10T15:15:03+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
-    "percent_off": 25,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 66819
   },
   "B0BKPLJNX4": {
     "first_seen": "2026-12-28",
