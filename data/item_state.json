@@ -196,16 +196,6 @@
       }
     ]
   },
-  "B0HJB11K2N": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T02:14:47+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple Watch SE 3(GPSモデル) 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 46800
-  },
   "B0BJN7ZJF6": {
     "first_seen": "2026-09-11",
     "first_seen_at": "2026-09-11T22:14:45+09:00",
@@ -324,6 +314,16 @@
     "first_seen_at": "2026-11-27T02:14:47+09:00",
     "last_seen": "2026-12-28",
     "title": "Apple Watch SE 3(GPSモデル) 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 46800
+  },
+  "B0HJB11K2N": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T02:14:47+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple Watch SE 3(GPSモデル) 44mmミッドナイトアルミニウムケースとネイビーブルースポーツバンド - M/L | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
     "percent_off": null,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
@@ -770,16 +770,6 @@
       }
     ]
   },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2980
-  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -942,6 +932,27 @@
     "genre": "充電器",
     "price": 14990
   },
+  "B0C8HMLHTB": {
+    "first_seen": "2026-12-27",
+    "first_seen_at": "2026-12-27T21:13:03+09:00",
+    "last_seen": "2026-12-28",
+    "title": "エレコム 充電器 65W USB PD対応 3ポート Type-C USB-A 【 iPhone 16 15 14 iPad Macbook Air ノートPC】 ブラック EC-AC4465BK",
+    "percent_off": 17,
+    "brand": "エレコム(ELECOM)",
+    "genre": "充電器",
+    "price": 2490,
+    "past": [
+      {
+        "first_seen": "2026-10-06",
+        "last_seen": "2026-11-02",
+        "title": "エレコム 充電器 65W USB PD対応 3ポート Type-C USB-A 【 iPhone 16 15 14 iPad Macbook Air ノートPC】 ブラック EC-AC4465BK",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": null
+      }
+    ]
+  },
   "B0D3GG4M9N": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T23:15:03+09:00",
@@ -961,6 +972,27 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3398
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
   },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
@@ -1581,6 +1613,27 @@
       }
     ]
   },
+  "B0B8NLL6B6": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T22:13:57+09:00",
+    "last_seen": "2026-12-28",
+    "title": "サンワサプライ USBハブ付コンパクトキーボード SKB-KG3UH2BK ブラック テンキーなし",
+    "percent_off": 29,
+    "brand": "サンワサプライ(Sanwa Supply)",
+    "genre": "キーボード・マウス",
+    "price": 2609,
+    "past": [
+      {
+        "first_seen": "2026-08-02",
+        "last_seen": "2026-12-04",
+        "title": "サンワサプライ USBハブ付コンパクトキーボード SKB-KG3UH2BK ブラック テンキーなし",
+        "brand": "サンワサプライ(Sanwa Supply)",
+        "genre": "キーボード・マウス",
+        "price": 2736,
+        "percent_off": 26
+      }
+    ]
+  },
   "B0BKP2XWY5": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T06:14:06+09:00",
@@ -1607,27 +1660,6 @@
         "brand": "Logicool(ロジクール)",
         "genre": "キーボード・マウス",
         "price": 2950,
-        "percent_off": 26
-      }
-    ]
-  },
-  "B0B8NLL6B6": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T22:13:57+09:00",
-    "last_seen": "2026-12-28",
-    "title": "サンワサプライ USBハブ付コンパクトキーボード SKB-KG3UH2BK ブラック テンキーなし",
-    "percent_off": 26,
-    "brand": "サンワサプライ(Sanwa Supply)",
-    "genre": "キーボード・マウス",
-    "price": 2736,
-    "past": [
-      {
-        "first_seen": "2026-08-02",
-        "last_seen": "2026-12-04",
-        "title": "サンワサプライ USBハブ付コンパクトキーボード SKB-KG3UH2BK ブラック テンキーなし",
-        "brand": "サンワサプライ(Sanwa Supply)",
-        "genre": "キーボード・マウス",
-        "price": 2736,
         "percent_off": 26
       }
     ]
@@ -2030,26 +2062,15 @@
       }
     ]
   },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
     "last_seen": "2026-12-28",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2980
   },
   "B0FS1DGRML": {
     "first_seen": "2026-12-02",
@@ -2213,27 +2234,6 @@
         "genre": "充電器",
         "price": 3180,
         "percent_off": 20
-      }
-    ]
-  },
-  "B0C8HMLHTB": {
-    "first_seen": "2026-12-27",
-    "first_seen_at": "2026-12-27T21:13:03+09:00",
-    "last_seen": "2026-12-28",
-    "title": "エレコム 充電器 65W USB PD対応 3ポート Type-C USB-A 【 iPhone 16 15 14 iPad Macbook Air ノートPC】 ブラック EC-AC4465BK",
-    "percent_off": 17,
-    "brand": "エレコム(ELECOM)",
-    "genre": "充電器",
-    "price": 2490,
-    "past": [
-      {
-        "first_seen": "2026-10-06",
-        "last_seen": "2026-11-02",
-        "title": "エレコム 充電器 65W USB PD対応 3ポート Type-C USB-A 【 iPhone 16 15 14 iPad Macbook Air ノートPC】 ブラック EC-AC4465BK",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": null
       }
     ]
   },
