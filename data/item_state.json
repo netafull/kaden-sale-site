@@ -881,6 +881,16 @@
     "genre": "充電器",
     "price": 5480
   },
+  "B0C5CBV6L3": {
+    "first_seen": "2026-10-30",
+    "first_seen_at": "2026-10-30T00:15:48+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Anker Prime Wall Charger (67W, 3 ports, GaN) (ブラック) | 充電器【 PD対応/PSE技術基準適合/折りたたみ式プラグ】iphone 18 / 17 Pro / 17 Pro Max 他 iPhone シリーズ MacBook Windows PC iPad Galaxy Android スマートフォン",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 8490
+  },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
     "first_seen_at": "2026-08-09T19:54:50+09:00",
@@ -1379,6 +1389,27 @@
       }
     ]
   },
+  "B0F9YY4RSF": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T23:14:11+09:00",
+    "last_seen": "2026-12-28",
+    "title": "SwitchBot RGBIC LEDテープライト アレクサ Matter対応 - 間接照明 RGB 1600万色 無段階 調光調色 5m 切断可能 | 高輝度 電球色 昼白色 昼光色 マルチカラー Wi-Fi Bluetoothに対応 Alexa Google Home Siriに対応 スイッチボット クリスマス 飾り室内・店内装飾 PUコーティング",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 5083,
+    "past": [
+      {
+        "first_seen": "2026-11-28",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot RGBIC LEDテープライト アレクサ Matter対応 - 間接照明 RGB 1600万色 無段階 調光調色 5m 切断可能 | 高輝度 電球色 昼白色 昼光色 マルチカラー Wi-Fi Bluetoothに対応 Alexa Google Home Siriに対応 スイッチボット クリスマス 飾り室内・店内装飾 PUコーティング",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 4784,
+        "percent_off": 20
+      }
+    ]
+  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -1408,16 +1439,6 @@
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
     "price": 9091
-  },
-  "B0FMDBYSQ9": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T05:15:28+09:00",
-    "last_seen": "2026-12-28",
-    "title": "HUAWEI WATCH D2 ウェアラブル血圧計 LCA-B29:ブルー",
-    "percent_off": 23,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 46133
   },
   "B0F2HX7MLK": {
     "first_seen": "2026-12-26",
@@ -1460,15 +1481,36 @@
     "genre": "スマートウォッチ",
     "price": 63674
   },
-  "B0B4JHS716": {
-    "first_seen": "2026-09-25",
-    "first_seen_at": "2026-09-25T10:14:58+09:00",
+  "B09R1T12XX": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T13:13:30+09:00",
     "last_seen": "2026-12-28",
-    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
-    "percent_off": 17,
+    "title": "GARMIN(ガーミン) vivomove Sport Silver/Cool Mint ハイブリッドスマートウォッチ 【日本正規品】 小",
+    "percent_off": 18,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 24800
+    "price": 24471
+  },
+  "B0FS1DGRML": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T12:13:15+09:00",
+    "last_seen": "2026-12-28",
+    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65200,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-16",
+        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
+        "brand": "ガーミン(GARMIN)",
+        "genre": "スマートウォッチ",
+        "price": 64972,
+        "percent_off": 19
+      }
+    ]
   },
   "B0HJH291KS": {
     "first_seen": "2026-12-26",
@@ -1583,16 +1625,6 @@
     "brand": "Amazon",
     "genre": "Amazonデバイス",
     "price": 10980
-  },
-  "B0GSHC4PWG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-28",
-    "title": "【New】Amazon Fire TV Stick 4K | 4Kの高画質ストリーミング | 新しいFire TVリモコン付属 | ストリーミングメディアプレイヤー",
-    "percent_off": 19,
-    "brand": "Amazon",
-    "genre": "Amazonデバイス",
-    "price": 6980
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1950,16 +1982,6 @@
     "genre": "キーボード・マウス",
     "price": 4373
   },
-  "B07NDLQ5YY": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T06:13:16+09:00",
-    "last_seen": "2026-12-28",
-    "title": "エレコム USB-A キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ホワイト TK-FDM106TXWH",
-    "percent_off": 16,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
-  },
   "B0FR8LPP2K": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -2063,6 +2085,16 @@
     "genre": "キーボード・マウス",
     "price": 1964
   },
+  "B07NDLQ5YY": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T06:13:16+09:00",
+    "last_seen": "2026-12-28",
+    "title": "エレコム USB-A キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ホワイト TK-FDM106TXWH",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
+  },
   "B0GJ97GNFT": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -2135,6 +2167,36 @@
       }
     ]
   },
+  "B0FMDBYSQ9": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T05:15:28+09:00",
+    "last_seen": "2026-12-28",
+    "title": "HUAWEI WATCH D2 ウェアラブル血圧計 LCA-B29:ブルー",
+    "percent_off": 23,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 46133
+  },
+  "B0B4JHS716": {
+    "first_seen": "2026-09-25",
+    "first_seen_at": "2026-09-25T10:14:58+09:00",
+    "last_seen": "2026-12-28",
+    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 24800
+  },
+  "B0GSHC4PWG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-28",
+    "title": "【New】Amazon Fire TV Stick 4K | 4Kの高画質ストリーミング | 新しいFire TVリモコン付属 | ストリーミングメディアプレイヤー",
+    "percent_off": 19,
+    "brand": "Amazon",
+    "genre": "Amazonデバイス",
+    "price": 6980
+  },
   "B0HJB77S18": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T17:14:16+09:00",
@@ -2202,27 +2264,6 @@
         "genre": "充電器",
         "price": 958,
         "percent_off": 31
-      }
-    ]
-  },
-  "B0FS1DGRML": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T12:13:15+09:00",
-    "last_seen": "2026-12-28",
-    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 66187,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-16",
-        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
-        "brand": "ガーミン(GARMIN)",
-        "genre": "スマートウォッチ",
-        "price": 64972,
-        "percent_off": 19
       }
     ]
   },
@@ -3373,27 +3414,6 @@
       }
     ]
   },
-  "B0F9YY4RSF": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T23:14:11+09:00",
-    "last_seen": "2026-12-26",
-    "title": "SwitchBot RGBIC LEDテープライト アレクサ Matter対応 - 間接照明 RGB 1600万色 無段階 調光調色 5m 切断可能 | 高輝度 電球色 昼白色 昼光色 マルチカラー Wi-Fi Bluetoothに対応 Alexa Google Home Siriに対応 スイッチボット クリスマス 飾り室内・店内装飾 PUコーティング",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 5083,
-    "past": [
-      {
-        "first_seen": "2026-11-28",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot RGBIC LEDテープライト アレクサ Matter対応 - 間接照明 RGB 1600万色 無段階 調光調色 5m 切断可能 | 高輝度 電球色 昼白色 昼光色 マルチカラー Wi-Fi Bluetoothに対応 Alexa Google Home Siriに対応 スイッチボット クリスマス 飾り室内・店内装飾 PUコーティング",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 4784,
-        "percent_off": 20
-      }
-    ]
-  },
   "B09R1S3MKH": {
     "first_seen": "2026-12-12",
     "first_seen_at": "2026-12-12T12:13:17+09:00",
@@ -4126,16 +4146,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 5080
-  },
-  "B0C5CBV6L3": {
-    "first_seen": "2026-10-30",
-    "first_seen_at": "2026-10-30T00:15:48+09:00",
-    "last_seen": "2026-12-25",
-    "title": "Anker Prime Wall Charger (67W, 3 ports, GaN) (ブラック) | 充電器【 PD対応/PSE技術基準適合/折りたたみ式プラグ】iphone 18 / 17 Pro / 17 Pro Max 他 iPhone シリーズ MacBook Windows PC iPad Galaxy Android スマートフォン",
-    "percent_off": 41,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 4980
   },
   "B09DGBYQD4": {
     "first_seen": "2026-12-25",
