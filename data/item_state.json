@@ -82,16 +82,6 @@
     "genre": "Apple製品",
     "price": 42800
   },
-  "B0GJTW9CL8": {
-    "first_seen": "2026-08-07",
-    "first_seen_at": "2026-08-07T09:18:51+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Apple AirTag(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
-    "percent_off": 15,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 4649
-  },
   "B0GJTXZHDX": {
     "first_seen": "2026-08-07",
     "first_seen_at": "2026-08-07T09:18:51+09:00",
@@ -122,6 +112,16 @@
         "percent_off": 5
       }
     ]
+  },
+  "B0GJTW9CL8": {
+    "first_seen": "2026-08-07",
+    "first_seen_at": "2026-08-07T09:18:51+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Apple AirTag(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 4697
   },
   "B0DL6MTB5K": {
     "first_seen": "2026-12-25",
@@ -962,27 +962,6 @@
     "genre": "充電器",
     "price": 3398
   },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-28",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
-  },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1321,10 +1300,10 @@
     "first_seen_at": "2026-10-13T14:15:16+09:00",
     "last_seen": "2026-12-28",
     "title": "HUAWEI Band 11 Pro GPS搭載 スマートウォッチ 薄型軽量 睡眠管理 大画面 心拍数 ロングバッテリー LINE通知 ブラック | iPhone対応 android対応 8.99mm/18g薄型軽量ボディ 2000nits高輝度 1.62インチ画面 24時間睡眠管理 ランニングモード 健康/情緒モニタリング ランニング 防水",
-    "percent_off": 23,
+    "percent_off": 25,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 9091
+    "price": 8900
   },
   "B0F2HXTC8D": {
     "first_seen": "2026-12-03",
@@ -1355,27 +1334,6 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 63674
-  },
-  "B0FS1DGRML": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T12:13:15+09:00",
-    "last_seen": "2026-12-28",
-    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 65200,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-16",
-        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
-        "brand": "ガーミン(GARMIN)",
-        "genre": "スマートウォッチ",
-        "price": 64972,
-        "percent_off": 19
-      }
-    ]
   },
   "B0B4JHS716": {
     "first_seen": "2026-09-25",
@@ -2069,6 +2027,48 @@
         "genre": "エアフライヤー",
         "price": 17800,
         "percent_off": 28
+      }
+    ]
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-28",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0FS1DGRML": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T12:13:15+09:00",
+    "last_seen": "2026-12-28",
+    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
+    "percent_off": 18,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65200,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-16",
+        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
+        "brand": "ガーミン(GARMIN)",
+        "genre": "スマートウォッチ",
+        "price": 64972,
+        "percent_off": 19
       }
     ]
   },
