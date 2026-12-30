@@ -144,48 +144,6 @@
     "genre": "Apple製品",
     "price": 4744
   },
-  "B0FWDDN98R": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T10:13:54+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Apple 11インチiPad Pro(M5):Ultra Retina XDR ディスプレイ、2TB、Wi-Fi 7 - シルバー | 横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7、Face ID、一日中使えるバッテリー",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 348654,
-    "past": [
-      {
-        "first_seen": "2026-10-28",
-        "last_seen": "2026-11-06",
-        "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ、2TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7、Face ID、一日中使えるバッテリー - シルバー",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 19
-      }
-    ]
-  },
-  "B0FX46NSHB": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T10:13:54+09:00",
-    "last_seen": "2026-12-30",
-    "title": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
-    "percent_off": 14,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 373453,
-    "past": [
-      {
-        "first_seen": "2026-10-28",
-        "last_seen": "2026-11-06",
-        "title": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 18
-      }
-    ]
-  },
   "B0DL76T2FJ": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -401,6 +359,27 @@
       }
     ]
   },
+  "B0BRXQYJFN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-30",
+    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+    "percent_off": 49,
+    "brand": "ゼンハイザー(Sennheiser)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 12000,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-09",
+        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 37
+      }
+    ]
+  },
   "B0DPX7W84T": {
     "first_seen": "2026-10-20",
     "first_seen_at": "2026-10-20T15:15:01+09:00",
@@ -583,27 +562,6 @@
     "genre": "モバイルバッテリー",
     "price": 4980
   },
-  "B0G39944C8": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T19:13:48+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
-    "percent_off": 25,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 5980,
-    "past": [
-      {
-        "first_seen": "2026-11-20",
-        "last_seen": "2026-11-20",
-        "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
-        "brand": "UGREEN",
-        "genre": "モバイルバッテリー",
-        "price": 5980,
-        "percent_off": 25
-      }
-    ]
-  },
   "B0D4F34SB4": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T17:13:13+09:00",
@@ -625,6 +583,16 @@
       }
     ]
   },
+  "B0DT4RGDSJ": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T00:15:28+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 17990
+  },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
     "first_seen_at": "2026-11-23T16:13:07+09:00",
@@ -634,16 +602,6 @@
     "brand": "CIO",
     "genre": "モバイルバッテリー",
     "price": 6280
-  },
-  "B0DT4RGDSJ": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T00:15:28+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
-    "percent_off": 21,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 14130
   },
   "B0CTLQRSFX": {
     "first_seen": "2026-12-25",
@@ -1317,27 +1275,6 @@
       }
     ]
   },
-  "B0DT6X8963": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T22:13:57+09:00",
-    "last_seen": "2026-12-30",
-    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 3210,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 3210,
-        "percent_off": 15
-      }
-    ]
-  },
   "B0DSPXKDP8": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T09:13:18+09:00",
@@ -1476,10 +1413,10 @@
     "first_seen_at": "2026-09-21T17:14:46+09:00",
     "last_seen": "2026-12-30",
     "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
-    "percent_off": 15,
+    "percent_off": 16,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 72378
+    "price": 71300
   },
   "B094VSZPPP": {
     "first_seen": "2026-10-07",
@@ -1992,27 +1929,6 @@
       }
     ]
   },
-  "B0CZ8X3DH8": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
-    "last_seen": "2026-12-30",
-    "title": "ロジクール SIGNATURE SLIM ワイヤレス キーボード K950GR 薄型 静かなタイピング Bluetooth Logi Bolt ワイヤレスキーボード テンキー 無線 Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac Chrome Android K950 グラファイト 国内正規品",
-    "percent_off": 15,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 9282,
-    "past": [
-      {
-        "first_seen": "2026-07-26",
-        "last_seen": "2026-12-01",
-        "title": "ロジクール SIGNATURE SLIM ワイヤレス キーボード K950GR 薄型 静かなタイピング Bluetooth Logi Bolt ワイヤレスキーボード テンキー 無線 Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac Chrome Android K950 グラファイト 国内正規品",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 9282,
-        "percent_off": 15
-      }
-    ]
-  },
   "B07NDLNBQ2": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T02:13:06+09:00",
@@ -2102,6 +2018,111 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0FWDDN98R": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T10:13:54+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Apple 11インチiPad Pro(M5):Ultra Retina XDR ディスプレイ、2TB、Wi-Fi 7 - シルバー | 横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7、Face ID、一日中使えるバッテリー",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 348654,
+    "past": [
+      {
+        "first_seen": "2026-10-28",
+        "last_seen": "2026-11-06",
+        "title": "Apple 11インチiPad Pro（M5）：Ultra Retina XDR ディスプレイ、2TB、横向きの12MP フロント/バックカメラ、LiDAR スキャナ、Apple N1によるWi-Fi 7、Face ID、一日中使えるバッテリー - シルバー",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 19
+      }
+    ]
+  },
+  "B0FX46NSHB": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T10:13:54+09:00",
+    "last_seen": "2026-12-30",
+    "title": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
+    "percent_off": 14,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 373453,
+    "past": [
+      {
+        "first_seen": "2026-10-28",
+        "last_seen": "2026-11-06",
+        "title": "11インチiPad Pro Wi‑Fiモデル 2TB（標準ガラス搭載）- シルバー + AppleCare+ for 11インチiPad Pro（M5）",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 18
+      }
+    ]
+  },
+  "B0G39944C8": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T19:13:48+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5980,
+    "past": [
+      {
+        "first_seen": "2026-11-20",
+        "last_seen": "2026-11-20",
+        "title": "UGREEN Nexode Wavy（燃えにくい薄型 安全情報見える化 10000mAh 45W コード付属）モバイルバッテリー ブラック PB603 | 3C認証／ディスプレイ搭載／BMSバッテリー監視／高安全性／ATLバッテリー寿命向上／ストラップ型／Dymondcell™難燃技術／MacBook／iPhone18～13／Xperia／Galaxy／Android／iPad／Switch 2に適用",
+        "brand": "UGREEN",
+        "genre": "モバイルバッテリー",
+        "price": 5980,
+        "percent_off": 25
+      }
+    ]
+  },
+  "B0DT6X8963": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T22:13:57+09:00",
+    "last_seen": "2026-12-30",
+    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 3210,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 2個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | 2個セットで2台の家電を個別に操作。寝室とリビングで使い分け、家電ごとにタイマーを設定できます。SwitchBotアプリで消費電力を確認し、外出先からの遠隔操作やAlexa・Google Homeの音声操作にも対応。電源管理と節電をサポート。",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 3210,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0CZ8X3DH8": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2026-12-30",
+    "title": "ロジクール SIGNATURE SLIM ワイヤレス キーボード K950GR 薄型 静かなタイピング Bluetooth Logi Bolt ワイヤレスキーボード テンキー 無線 Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac Chrome Android K950 グラファイト 国内正規品",
+    "percent_off": 15,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 9282,
+    "past": [
+      {
+        "first_seen": "2026-07-26",
+        "last_seen": "2026-12-01",
+        "title": "ロジクール SIGNATURE SLIM ワイヤレス キーボード K950GR 薄型 静かなタイピング Bluetooth Logi Bolt ワイヤレスキーボード テンキー 無線 Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac Chrome Android K950 グラファイト 国内正規品",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 9282,
+        "percent_off": 15
       }
     ]
   },
@@ -3660,27 +3681,6 @@
         "genre": "キーボード・マウス",
         "price": 19982,
         "percent_off": 23
-      }
-    ]
-  },
-  "B0BRXQYJFN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
-    "last_seen": "2026-12-28",
-    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-    "percent_off": 49,
-    "brand": "ゼンハイザー(Sennheiser)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 12000,
-    "past": [
-      {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-09",
-        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 37
       }
     ]
   },
