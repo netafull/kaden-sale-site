@@ -247,6 +247,16 @@
       }
     ]
   },
+  "B0HJB1CR9Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2026-12-31",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 41800
+  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -266,16 +276,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 46800
-  },
-  "B0HJB1CR9Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2026-12-31",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 41800
   },
   "B0FWDZRZK1": {
     "first_seen": "2026-12-30",
@@ -318,6 +318,16 @@
     "genre": "Apple製品",
     "price": 247749
   },
+  "B0HJB2HN1R": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T04:13:30+09:00",
+    "last_seen": "2026-12-31",
+    "title": "Apple AirPods 5ワイヤレスイヤーバッド ワイヤレス充電ケース付き | Bluetoothヘッドフォン、アクティブノイズキャンセリング、パーソナライズされた空間オーディオ、ライブ翻訳、USB-C充電ケース、H2チップ",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 27800
+  },
   "B0HJB5CPZJ": {
     "first_seen": "2026-12-24",
     "first_seen_at": "2026-12-24T06:13:16+09:00",
@@ -348,16 +358,6 @@
         "percent_off": 5
       }
     ]
-  },
-  "B0HJB2HN1R": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T04:13:30+09:00",
-    "last_seen": "2026-12-31",
-    "title": "Apple AirPods 5ワイヤレスイヤーバッド ワイヤレス充電ケース付き | Bluetoothヘッドフォン、アクティブノイズキャンセリング、パーソナライズされた空間オーディオ、ライブ翻訳、USB-C充電ケース、H2チップ",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 27800
   },
   "B0F3XFNHCW": {
     "first_seen": "2026-12-30",
@@ -655,11 +655,11 @@
       }
     ]
   },
-  "B0CT2JNCT5": {
-    "first_seen": "2026-10-21",
-    "first_seen_at": "2026-10-21T21:15:05+09:00",
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
     "last_seen": "2026-12-31",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー ねり色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
     "percent_off": null,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
@@ -949,6 +949,27 @@
         "brand": "Anker",
         "genre": "充電器",
         "price": 1990,
+        "percent_off": 33
+      }
+    ]
+  },
+  "B0FH29S7QN": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T21:13:28+09:00",
+    "last_seen": "2026-12-31",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+    "percent_off": 16,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 13131,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-01",
+        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 10879,
         "percent_off": 33
       }
     ]
@@ -1471,16 +1492,6 @@
       }
     ]
   },
-  "B0H8DXPFYD": {
-    "first_seen": "2026-12-29",
-    "first_seen_at": "2026-12-29T02:13:00+09:00",
-    "last_seen": "2026-12-31",
-    "title": "エレコム ワイヤレスマウス 静音 3ボタン 省電力 約2.5年電池交換不要 ブラック M-IR07DRSBK/EC (× 3)",
-    "percent_off": 43,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 3360
-  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -1623,6 +1634,36 @@
     "genre": "キーボード・マウス",
     "price": 3500
   },
+  "B0956X785M": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
+    "last_seen": "2026-12-31",
+    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 23,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 1098,
+    "past": [
+      {
+        "first_seen": "2026-10-06",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 30
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 989,
+        "percent_off": 31
+      }
+    ]
+  },
   "B0BFDQG4T6": {
     "first_seen": "2026-12-13",
     "first_seen_at": "2026-12-13T22:13:06+09:00",
@@ -1665,16 +1706,6 @@
       }
     ]
   },
-  "B0BKPL1VKW": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T21:14:48+09:00",
-    "last_seen": "2026-12-31",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
-    "percent_off": 22,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4136
-  },
   "B0D9Y1J4NH": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1695,6 +1726,16 @@
         "percent_off": 29
       }
     ]
+  },
+  "B0BKPL1VKW": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T21:14:48+09:00",
+    "last_seen": "2026-12-31",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M750MGR レギュラー グラファイト M750 国内正規品 | レギュラーサイズ、6ボタン、サイドボタン、電池式（単3形乾電池x1）、Easy-Switch、DPI切り替え、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS",
+    "percent_off": 22,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4136
   },
   "B015H5YHEM": {
     "first_seen": "2026-11-30",
@@ -1746,6 +1787,27 @@
     "genre": "キーボード・マウス",
     "price": 4700
   },
+  "B0BWDSC5ZB": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-31",
+    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 12980,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 12300,
+        "percent_off": 21
+      }
+    ]
+  },
   "B0D21S5SPG": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1773,27 +1835,6 @@
         "genre": "キーボード・マウス",
         "price": 1480,
         "percent_off": 30
-      }
-    ]
-  },
-  "B0BWDSC5ZB": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-31",
-    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 12980,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 12300,
-        "percent_off": 21
       }
     ]
   },
@@ -1825,6 +1866,57 @@
         "genre": "キーボード・マウス",
         "price": 16900,
         "percent_off": 15
+      }
+    ]
+  },
+  "B088P8QYWN": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T01:13:55+09:00",
+    "last_seen": "2026-12-31",
+    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1150,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+        "brand": "エレコム(ELECOM)",
+        "genre": "キーボード・マウス",
+        "price": 990,
+        "percent_off": 27
+      }
+    ]
+  },
+  "B0D9Y1SNQT": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
+    "last_seen": "2026-12-31",
+    "title": "【Amazon.co.jp限定】 ロジクール 静音 ワイヤレス トラックボール マウス MX ERGO S MXTB2d 無線 グラファイト | 人間工学デザインにより、前腕の筋肉緊張を27%軽減、Logi Bolt、Bluetooth、USB-C 充電式、windows、macOS、iPadOS、ChromeOS、Android、国内正規品、Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 15,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 13980,
+    "past": [
+      {
+        "first_seen": "2026-10-06",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp限定】 ロジクール 静音 ワイヤレス トラックボール マウス MX ERGO S MXTB2d 無線 グラファイト | 人間工学デザインにより、前腕の筋肉緊張を27%軽減、Logi Bolt、Bluetooth、USB-C 充電式、windows、macOS、iPadOS、ChromeOS、Android、国内正規品、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 21
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクール 静音 ワイヤレス トラックボール マウス MX ERGO S MXTB2d 無線 グラファイト | 人間工学デザインにより、前腕の筋肉緊張を27%軽減、Logi Bolt、Bluetooth、USB-C 充電式、windows、macOS、iPadOS、ChromeOS、Android、国内正規品、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 12980,
+        "percent_off": 26
       }
     ]
   },
@@ -1940,6 +2032,26 @@
         "percent_off": 18
       }
     ]
+  },
+  "B0CT2JNCT5": {
+    "first_seen": "2026-10-21",
+    "first_seen_at": "2026-10-21T21:15:05+09:00",
+    "last_seen": "2026-12-31",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー ねり色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2980
+  },
+  "B0H8DXPFYD": {
+    "first_seen": "2026-12-29",
+    "first_seen_at": "2026-12-29T02:13:00+09:00",
+    "last_seen": "2026-12-31",
+    "title": "エレコム ワイヤレスマウス 静音 3ボタン 省電力 約2.5年電池交換不要 ブラック M-IR07DRSBK/EC (× 3)",
+    "percent_off": 43,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 3360
   },
   "B0CCJJGP6Y": {
     "first_seen": "2026-12-15",
@@ -2532,36 +2644,6 @@
       }
     ]
   },
-  "B0D9Y1SNQT": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2026-12-30",
-    "title": "【Amazon.co.jp限定】 ロジクール 静音 ワイヤレス トラックボール マウス MX ERGO S MXTB2d 無線 グラファイト | 人間工学デザインにより、前腕の筋肉緊張を27%軽減、Logi Bolt、Bluetooth、USB-C 充電式、windows、macOS、iPadOS、ChromeOS、Android、国内正規品、Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 15,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 13980,
-    "past": [
-      {
-        "first_seen": "2026-10-06",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp限定】 ロジクール 静音 ワイヤレス トラックボール マウス MX ERGO S MXTB2d 無線 グラファイト | 人間工学デザインにより、前腕の筋肉緊張を27%軽減、Logi Bolt、Bluetooth、USB-C 充電式、windows、macOS、iPadOS、ChromeOS、Android、国内正規品、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 21
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp限定】 ロジクール 静音 ワイヤレス トラックボール マウス MX ERGO S MXTB2d 無線 グラファイト | 人間工学デザインにより、前腕の筋肉緊張を27%軽減、Logi Bolt、Bluetooth、USB-C 充電式、windows、macOS、iPadOS、ChromeOS、Android、国内正規品、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 12980,
-        "percent_off": 26
-      }
-    ]
-  },
   "B0BRXQYJFN": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -2592,78 +2674,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 2580
-  },
-  "B0FH29S7QN": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T21:13:28+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 16,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 13131,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-01",
-        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 10879,
-        "percent_off": 33
-      }
-    ]
-  },
-  "B0956X785M": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2026-12-30",
-    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 23,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 1098,
-    "past": [
-      {
-        "first_seen": "2026-10-06",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 30
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 989,
-        "percent_off": 31
-      }
-    ]
-  },
-  "B088P8QYWN": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T01:13:55+09:00",
-    "last_seen": "2026-12-30",
-    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1150,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-        "brand": "エレコム(ELECOM)",
-        "genre": "キーボード・マウス",
-        "price": 990,
-        "percent_off": 27
-      }
-    ]
   },
   "B08TGXBGPG": {
     "first_seen": "2026-12-24",
@@ -2779,16 +2789,6 @@
         "percent_off": 15
       }
     ]
-  },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2980
   },
   "B0CL8S3WMX": {
     "first_seen": "2026-12-04",
