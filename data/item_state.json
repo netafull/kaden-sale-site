@@ -963,6 +963,16 @@
       }
     ]
   },
+  "B0CFFCHQDT": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T21:13:01+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode Mini 35W タイプc PD 充電器 USB-C+USB-A 急速充電器 type-c充電器 GaNⅡ | PD3.0 PSE適合 タイプc iPhone17 GalaxyS24-S10 Google Pixelシリーズ iPad AirPodsなどに対応",
+    "percent_off": 21,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2580
+  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -1045,6 +1055,27 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3398
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
   },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
@@ -1363,10 +1394,10 @@
     "first_seen_at": "2026-10-13T14:15:16+09:00",
     "last_seen": "2026-12-30",
     "title": "HUAWEI Band 11 Pro GPS搭載 スマートウォッチ 薄型軽量 睡眠管理 大画面 心拍数 ロングバッテリー LINE通知 ブラック | iPhone対応 android対応 8.99mm/18g薄型軽量ボディ 2000nits高輝度 1.62インチ画面 24時間睡眠管理 ランニングモード 健康/情緒モニタリング ランニング 防水",
-    "percent_off": 23,
+    "percent_off": 25,
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
-    "price": 9091
+    "price": 8900
   },
   "B0F9LB5PQF": {
     "first_seen": "2026-12-07",
@@ -2060,27 +2091,6 @@
         "genre": null,
         "price": null,
         "percent_off": 18
-      }
-    ]
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
       }
     ]
   },
@@ -4399,16 +4409,6 @@
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
     "price": 45900
-  },
-  "B0CFFCHQDT": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T21:13:01+09:00",
-    "last_seen": "2026-12-27",
-    "title": "UGREEN Nexode Mini 35W タイプc PD 充電器 USB-C+USB-A 急速充電器 type-c充電器 GaNⅡ | PD3.0 PSE適合 タイプc iPhone17 GalaxyS24-S10 Google Pixelシリーズ iPad AirPodsなどに対応",
-    "percent_off": 21,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2580
   },
   "B09R1S3MKH": {
     "first_seen": "2026-12-12",
