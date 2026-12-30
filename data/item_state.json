@@ -9,27 +9,6 @@
     "genre": "Apple製品",
     "price": 5181
   },
-  "B0FQG1QPLW": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Apple iPhone Air 256GB (SIMフリー) - スカイブルー | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
-    "percent_off": 21,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 149800,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 145900,
-        "percent_off": 23
-      }
-    ]
-  },
   "B0FQFLWSWZ": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T06:14:06+09:00",
@@ -44,6 +23,27 @@
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
         "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 145900,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0FQG1QPLW": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Apple iPhone Air 256GB (SIMフリー) - スカイブルー | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 21,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 149800,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
         "brand": "Apple(アップル)",
         "genre": "Apple製品",
         "price": 145900,
@@ -359,24 +359,24 @@
       }
     ]
   },
-  "B0BRXQYJFN": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T22:14:17+09:00",
+  "B0F3XFNHCW": {
+    "first_seen": "2026-12-30",
+    "first_seen_at": "2026-12-30T21:14:06+09:00",
     "last_seen": "2026-12-30",
-    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-    "percent_off": 49,
-    "brand": "ゼンハイザー(Sennheiser)",
+    "title": "ソニー(SONY) WF-C710N ブラック ワイヤレスイヤホン 高性能ノイズキャンセリング Bluetoothロングバッテリー 外音取り込み IPX4防滴性能 軽量 コンパクト マルチポイント接続",
+    "percent_off": 30,
+    "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
-    "price": 12000,
+    "price": 12325,
     "past": [
       {
-        "first_seen": "2026-10-17",
-        "last_seen": "2026-11-09",
-        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 37
+        "first_seen": "2026-11-01",
+        "last_seen": "2026-11-28",
+        "title": "ソニー(SONY) WF-C710N ブラック ワイヤレスイヤホン 高性能ノイズキャンセリング Bluetoothロングバッテリー 外音取り込み IPX4防滴性能 軽量 コンパクト マルチポイント接続",
+        "brand": "Sony",
+        "genre": "ワイヤレスイヤホン",
+        "price": 12900,
+        "percent_off": 27
       }
     ]
   },
@@ -390,46 +390,46 @@
     "genre": "ワイヤレスイヤホン",
     "price": 8990
   },
-  "B0FCSGGHLL": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
+  "B0FL2H6GJ5": {
+    "first_seen": "2026-11-29",
+    "first_seen_at": "2026-11-29T21:14:23+09:00",
     "last_seen": "2026-12-30",
-    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
+    "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ミッドナイトバイオレット",
     "percent_off": 23,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
     "price": 30600
   },
-  "B0C6ML9BXD": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
+  "B0C6MJQHCV": {
+    "first_seen": "2026-12-30",
+    "first_seen_at": "2026-12-30T21:14:06+09:00",
     "last_seen": "2026-12-30",
-    "title": "Anker Soundcore Space One ホワイト (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+    "title": "Anker Soundcore Space One ブルー (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
     "percent_off": 23,
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
-    "price": 8490
+    "price": 8490,
+    "past": [
+      {
+        "first_seen": "2026-11-30",
+        "last_seen": "2026-12-01",
+        "title": "Anker Soundcore Space One ブルー (ワイヤレス ヘッドホン / ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+        "brand": "Soundcore",
+        "genre": "ワイヤレスイヤホン",
+        "price": 8490,
+        "percent_off": 23
+      }
+    ]
   },
-  "B0FL2HYBGJ": {
-    "first_seen": "2026-12-08",
-    "first_seen_at": "2026-12-08T21:13:10+09:00",
+  "B0FL2L6QJ1": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T22:13:06+09:00",
     "last_seen": "2026-12-30",
-    "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
+    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ミッドナイトバイオレット",
     "percent_off": 23,
     "brand": "BOSE(ボーズ)",
     "genre": "ワイヤレスイヤホン",
-    "price": 45900,
-    "past": [
-      {
-        "first_seen": "2026-09-23",
-        "last_seen": "2026-11-02",
-        "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 14
-      }
-    ]
+    "price": 45900
   },
   "B0HHFPS49P": {
     "first_seen": "2026-12-29",
@@ -502,25 +502,26 @@
       }
     ]
   },
-  "B0DLGJCTPK": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T21:13:11+09:00",
+  "B0CX4PBCKH": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T21:13:01+09:00",
     "last_seen": "2026-12-30",
-    "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
-    "percent_off": 15,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 15324
-  },
-  "B0CX4C1TVK": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ブラック 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ピンク 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
     "percent_off": null,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 8990
+    "price": 8990,
+    "past": [
+      {
+        "first_seen": "2026-10-14",
+        "last_seen": "2026-11-23",
+        "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ピンク | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 8990,
+        "percent_off": null
+      }
+    ]
   },
   "B0DB17C63X": {
     "first_seen": "2026-09-26",
@@ -532,15 +533,15 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
+  "B0H4KSK8N2": {
+    "first_seen": "2026-12-30",
+    "first_seen_at": "2026-12-30T21:14:06+09:00",
     "last_seen": "2026-12-30",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 33,
+    "title": "UGREEN Air 10000mAhモバイルバッテリー Qi2 25W マグネット式 PD45W急速充電 薄型 MagSafe | 【ATL製セル×難燃技術】｜Qi2 25Wワイヤレス充電｜PD45W USB-C急速充電｜厚さ13.9mmの超薄型設計｜USB-Cケーブル内蔵｜複数デバイス同時充電｜iPhone18 Pro/17/16/15 シリーズ対応｜PB579",
+    "percent_off": 29,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
-    "price": 4580
+    "price": 8480
   },
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
@@ -716,16 +717,6 @@
     "genre": "充電器",
     "price": 6490
   },
-  "B0CMQK8CMJ": {
-    "first_seen": "2026-08-05",
-    "first_seen_at": "2026-08-05T21:15:31+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
-    "percent_off": 39,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 5430
-  },
   "B0GSVNFT8T": {
     "first_seen": "2026-12-11",
     "first_seen_at": "2026-12-11T00:14:04+09:00",
@@ -747,6 +738,16 @@
       }
     ]
   },
+  "B0982VFYYJ": {
+    "first_seen": "2026-08-29",
+    "first_seen_at": "2026-08-29T22:14:57+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode 急速 充電器 100W Type-C 3C1A 4ポート PD3.0/PPS/QC3.0対応 折り畳み式 PSE適合 | 4台同時充電 USB-C*3とUSB-A*1 iPhone18/17/16/15/14/MacBook/Dell/iPad/S26 Ultra/Android対応/その他USB-Cデバイス GaN搭載・コンパクト設計 スマート電流管理機能搭載",
+    "percent_off": 37,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 4680
+  },
   "B0D53VKL36": {
     "first_seen": "2026-07-29",
     "first_seen_at": "2026-07-29T12:00:00+09:00",
@@ -767,15 +768,25 @@
     "genre": "充電器",
     "price": 2790
   },
-  "B091BGMKYS": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
+  "B0CLGZGXMD": {
+    "first_seen": "2026-11-13",
+    "first_seen_at": "2026-11-13T14:14:50+09:00",
     "last_seen": "2026-12-30",
-    "title": "UGREEN Nexode 65W 急速 充電器 最大65W出力 USB-C *2とUSB-A*1 PD3.0/PPS 5A/QC3.0 | 折り畳み式 GaNII iPhone18 Pro/Pro Max/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術[2022レッド・ドット・デザイン賞]",
+    "title": "UGREEN Nexode USB-C*2+USB-A*1 65W PD充電器 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
+    "percent_off": 33,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 3980
+  },
+  "B0BN688W42": {
+    "first_seen": "2026-08-07",
+    "first_seen_at": "2026-08-07T22:31:51+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode 急速充電器 65W TypeC 2C1A 3ポートPD/PPS4.5A/QC3.0/SCP/FCP対応 折り畳み式 ブルー | 3台同時充電 USB-C *2とUSB-A*1 GaNII技術 iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術基準適合・2022レッド・ドット・デザイン賞",
     "percent_off": 32,
     "brand": "UGREEN",
     "genre": "充電器",
-    "price": 2990
+    "price": 2998
   },
   "B0G7HPMG6C": {
     "first_seen": "2026-12-11",
@@ -838,6 +849,16 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 1583
+  },
+  "B0GF26RSYQ": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3990
   },
   "B0B38TWKVR": {
     "first_seen": "2026-12-13",
@@ -911,16 +932,6 @@
       }
     ]
   },
-  "B0CFFCHQDT": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T21:13:01+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN Nexode Mini 35W タイプc PD 充電器 USB-C+USB-A 急速充電器 type-c充電器 GaNⅡ | PD3.0 PSE適合 タイプc iPhone17 GalaxyS24-S10 Google Pixelシリーズ iPad AirPodsなどに対応",
-    "percent_off": 21,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2580
-  },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
     "first_seen_at": "2026-10-17T21:15:05+09:00",
@@ -969,27 +980,6 @@
         "brand": "Anker",
         "genre": "充電器",
         "price": 1990,
-        "percent_off": 33
-      }
-    ]
-  },
-  "B0FH29S7QN": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T21:13:28+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 16,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 13131,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-01",
-        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 10879,
         "percent_off": 33
       }
     ]
@@ -1045,16 +1035,6 @@
         "percent_off": 31
       }
     ]
-  },
-  "B0H4YXRJ53": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T21:13:50+09:00",
-    "last_seen": "2026-12-30",
-    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
-    "percent_off": 16,
-    "brand": "SANDISK",
-    "genre": "SSD・メモリーカード",
-    "price": 5333
   },
   "B0F7X3VJ99": {
     "first_seen": "2026-08-02",
@@ -1122,7 +1102,7 @@
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
     "last_seen": "2026-12-30",
-    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
+    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
     "percent_off": 35,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
@@ -1254,26 +1234,15 @@
       }
     ]
   },
-  "B0DT6S7NZ8": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T09:13:18+09:00",
+  "B0FMX375ZM": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T21:13:28+09:00",
     "last_seen": "2026-12-30",
-    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 1個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | いつもの家電を手軽にスマート化。アプリで消費電力を見える化し、節電をサポート。外出先からの遠隔操作やタイマー・スケジュール設定で消し忘れ対策にも便利。Alexa・Google Homeの音声操作に対応。隣の差し込み口をふさぎにくいコンパクト設計。",
+    "title": "SwitchBot 人感センサーPro スイッチボット Alexa セキュリティ - Google Home Siri LINEに対応 スマートホーム 遠隔対応 取付簡単 防犯対策 スマホで確認 アラート機能",
     "percent_off": 15,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 1680,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 1個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | いつもの家電を手軽にスマート化。アプリで消費電力を見える化し、節電をサポート。外出先からの遠隔操作やタイマー・スケジュール設定で消し忘れ対策にも便利。Alexa・Google Homeの音声操作に対応。隣の差し込み口をふさぎにくいコンパクト設計。",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 1680,
-        "percent_off": 15
-      }
-    ]
+    "price": 4230
   },
   "B0DSPXKDP8": {
     "first_seen": "2026-12-25",
@@ -1293,6 +1262,27 @@
         "genre": "スマートホーム",
         "price": 4471,
         "percent_off": 28
+      }
+    ]
+  },
+  "B0DT6S7NZ8": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T09:13:18+09:00",
+    "last_seen": "2026-12-30",
+    "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 1個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | いつもの家電を手軽にスマート化。アプリで消費電力を見える化し、節電をサポート。外出先からの遠隔操作やタイマー・スケジュール設定で消し忘れ対策にも便利。Alexa・Google Homeの音声操作に対応。隣の差し込み口をふさぎにくいコンパクト設計。",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 1680,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot スイッチボット スマートプラグ プラグミニ 1個入り スマートコンセント 消費電力モニター タイマー Wi-Fi対応 | いつもの家電を手軽にスマート化。アプリで消費電力を見える化し、節電をサポート。外出先からの遠隔操作やタイマー・スケジュール設定で消し忘れ対策にも便利。Alexa・Google Homeの音声操作に対応。隣の差し込み口をふさぎにくいコンパクト設計。",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 1680,
+        "percent_off": 15
       }
     ]
   },
@@ -1347,15 +1337,15 @@
     "genre": "スマートウォッチ",
     "price": 8800
   },
-  "B0F9LB5PQF": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T00:13:37+09:00",
+  "B0F9LBSV4V": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T21:14:26+09:00",
     "last_seen": "2026-12-30",
-    "title": "【Forerunner265後継モデル】GARMIN(ガーミン) GPSランニングウォッチ Forerunner 570 47mm Black 【ロングバッテリー/超軽量/高精度GPS/色鮮やかなAMOLEDタッチディスプレイ/スピーカー＆マイク内蔵/ボイスコントロール/睡眠スコア・Body Battery計測/Music保存機能 有・無/Android/iOS対応/Suica機能搭載/防水】",
+    "title": "【Forerunner265後継モデル】 GARMIN(ガーミン) GPSランニングウォッチ Forerunner 570 47mm White/Amp Yellow 最大約10日間の長時間バッテリー 超軽量 色鮮やかなAMOLED大画面ディスプレイ 80種類以上のマルチスポーツ対応 スピーカー＆マイク内蔵でランニング中の心拍数やペース・距離などの情報を音声通知 睡眠スコア",
     "percent_off": 15,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 63674
+    "price": 63575
   },
   "B0BWF35J1G": {
     "first_seen": "2026-10-15",
@@ -1491,6 +1481,16 @@
       }
     ]
   },
+  "B0CZ992BKS": {
+    "first_seen": "2026-12-27",
+    "first_seen_at": "2026-12-27T21:13:03+09:00",
+    "last_seen": "2026-12-30",
+    "title": "エレコム ワイヤレスマウス 静音 3ボタン 省電力 約2.5年電池交換不要 ブラック M-IR07DRSBK/EC",
+    "percent_off": 43,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1120
+  },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
     "first_seen_at": "2026-12-04T18:13:09+09:00",
@@ -1593,60 +1593,20 @@
       }
     ]
   },
-  "B0BKP2XWY5": {
+  "B005EUPRB8": {
     "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
     "last_seen": "2026-12-30",
-    "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
-    "percent_off": 26,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 2980,
-    "past": [
-      {
-        "first_seen": "2026-11-03",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 26
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 2950,
-        "percent_off": 26
-      }
-    ]
-  },
-  "B09Q5SHDR3": {
-    "first_seen": "2026-11-26",
-    "first_seen_at": "2026-11-26T08:13:54+09:00",
-    "last_seen": "2026-12-30",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650MGR レギュラー グラファイト M650 国内正規品 | レギュラーサイズ、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650M",
-    "percent_off": 24,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 3500
-  },
-  "B0956X785M": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2026-12-30",
-    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185BL M185 ブルー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
     "percent_off": 23,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 1098,
     "past": [
       {
-        "first_seen": "2026-10-06",
-        "last_seen": "2026-11-12",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-09",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185BL M185 ブルー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
         "brand": null,
         "genre": null,
         "price": null,
@@ -1654,8 +1614,8 @@
       },
       {
         "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "last_seen": "2026-11-27",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185BL M185 ブルー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
         "brand": "Logicool(ロジクール)",
         "genre": "キーボード・マウス",
         "price": 989,
@@ -1755,36 +1715,25 @@
       }
     ]
   },
-  "B07DVC25R2": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
+  "B099N3L5GF": {
+    "first_seen": "2026-09-22",
+    "first_seen_at": "2026-09-22T21:14:54+09:00",
     "last_seen": "2026-12-30",
-    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ブラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
+    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ライラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
     "percent_off": 18,
     "brand": "Logicool G(ロジクール G)",
     "genre": "キーボード・マウス",
     "price": 4700
   },
-  "B0BWDSC5ZB": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
+  "B09Q5GNCRS": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T21:13:19+09:00",
     "last_seen": "2026-12-30",
-    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650LGR ラージ グラファイト M650 国内正規品 | 手の大きめな方向け、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650L",
     "percent_off": 17,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 12980,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 12300,
-        "percent_off": 21
-      }
-    ]
+    "price": 3845
   },
   "B0D21S5SPG": {
     "first_seen": "2026-12-25",
@@ -1816,15 +1765,26 @@
       }
     ]
   },
-  "B0CJR8Y56J": {
-    "first_seen": "2026-07-26",
-    "first_seen_at": "2026-07-26T12:00:00+09:00",
+  "B0CJR7JGTB": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T22:13:02+09:00",
     "last_seen": "2026-12-30",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGY 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グレージュ 国内正規品",
     "percent_off": 17,
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
-    "price": 4373
+    "price": 4372,
+    "past": [
+      {
+        "first_seen": "2026-11-21",
+        "last_seen": "2026-11-29",
+        "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGY 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グレージュ 国内正規品",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 4372,
+        "percent_off": 17
+      }
+    ]
   },
   "B0FR8LPP2K": {
     "first_seen": "2026-12-25",
@@ -1844,27 +1804,6 @@
         "genre": "キーボード・マウス",
         "price": 16900,
         "percent_off": 15
-      }
-    ]
-  },
-  "B088P8QYWN": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T01:13:55+09:00",
-    "last_seen": "2026-12-30",
-    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1150,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-        "brand": "エレコム(ELECOM)",
-        "genre": "キーボード・マウス",
-        "price": 990,
-        "percent_off": 27
       }
     ]
   },
@@ -1898,6 +1837,26 @@
       }
     ]
   },
+  "B07NDLNBQ2": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T02:13:06+09:00",
+    "last_seen": "2026-12-30",
+    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
+  },
+  "B07NDLQ5YY": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T06:13:16+09:00",
+    "last_seen": "2026-12-30",
+    "title": "エレコム USB-A キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ホワイト TK-FDM106TXWH",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
+  },
   "B0FDQKRJJ3": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1918,26 +1877,6 @@
         "percent_off": 18
       }
     ]
-  },
-  "B07NDLNBQ2": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T02:13:06+09:00",
-    "last_seen": "2026-12-30",
-    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
-  },
-  "B07NDLQ5YY": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T06:13:16+09:00",
-    "last_seen": "2026-12-30",
-    "title": "エレコム USB-A キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ホワイト TK-FDM106TXWH",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
   },
   "B0GJ97GNFT": {
     "first_seen": "2026-12-25",
@@ -2008,6 +1947,301 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0BRXQYJFN": {
+    "first_seen": "2026-11-28",
+    "first_seen_at": "2026-11-28T22:14:17+09:00",
+    "last_seen": "2026-12-30",
+    "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+    "percent_off": 49,
+    "brand": "ゼンハイザー(Sennheiser)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 12000,
+    "past": [
+      {
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-11-09",
+        "title": "ゼンハイザー（Sennheiser）イヤホン 有線 IE 200 ブラック ダイナミック カナル型 オーディオファイル ゲーミング TrueResponseトランスデューサー ブレードケーブル イヤーフック イヤフォン デュアルチューニングシステム 【国内正規品】",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 37
+      }
+    ]
+  },
+  "B0FCSGGHLL": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Bose QuietComfort Ultra Earbuds (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ブラック",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 30600
+  },
+  "B0C6ML9BXD": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Anker Soundcore Space One ホワイト (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
+    "percent_off": 23,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8490
+  },
+  "B0FL2HYBGJ": {
+    "first_seen": "2026-12-08",
+    "first_seen_at": "2026-12-08T21:13:10+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
+    "percent_off": 23,
+    "brand": "BOSE(ボーズ)",
+    "genre": "ワイヤレスイヤホン",
+    "price": 45900,
+    "past": [
+      {
+        "first_seen": "2026-09-23",
+        "last_seen": "2026-11-02",
+        "title": "Bose QuietComfort Ultra Headphones（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ブラック",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 14
+      }
+    ]
+  },
+  "B0DLGJCTPK": {
+    "first_seen": "2026-11-30",
+    "first_seen_at": "2026-11-30T21:13:11+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Anker Soundcore AeroClip ミッドナイトブラック (オープンイヤー型ワイヤレスイヤホン, イヤーカフ型) | （Bluetooth 5.4）【オープンイヤー型ワイヤレスイヤホン/イヤーカフ / IP55 防塵・防水規格 / 最大32時間再生 / マルチポイント接続】",
+    "percent_off": 15,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 15324
+  },
+  "B0CX4C1TVK": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ブラック 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 8990
+  },
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 33,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 4580
+  },
+  "B0CMQK8CMJ": {
+    "first_seen": "2026-08-05",
+    "first_seen_at": "2026-08-05T21:15:31+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 5430
+  },
+  "B091BGMKYS": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode 65W 急速 充電器 最大65W出力 USB-C *2とUSB-A*1 PD3.0/PPS 5A/QC3.0 | 折り畳み式 GaNII iPhone18 Pro/Pro Max/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術[2022レッド・ドット・デザイン賞]",
+    "percent_off": 32,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2990
+  },
+  "B0CFFCHQDT": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T21:13:01+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode Mini 35W タイプc PD 充電器 USB-C+USB-A 急速充電器 type-c充電器 GaNⅡ | PD3.0 PSE適合 タイプc iPhone17 GalaxyS24-S10 Google Pixelシリーズ iPad AirPodsなどに対応",
+    "percent_off": 21,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2580
+  },
+  "B0FH29S7QN": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T21:13:28+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+    "percent_off": 16,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 13131,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-01",
+        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 10879,
+        "percent_off": 33
+      }
+    ]
+  },
+  "B0H4YXRJ53": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T21:13:50+09:00",
+    "last_seen": "2026-12-30",
+    "title": "【Amazon.co.jp限定】SANDISK microSD Extreme 128GB SDSQXH9-128G-GHQMA | 無期限保証 / V30 / U3 /読み出し速度最大245MB/秒 / 書き込み速度最大120MB/秒 / アクションカメラ / ドローン/ androidデバイス / 携帯ゲーム機",
+    "percent_off": 16,
+    "brand": "SANDISK",
+    "genre": "SSD・メモリーカード",
+    "price": 5333
+  },
+  "B0F9LB5PQF": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T00:13:37+09:00",
+    "last_seen": "2026-12-30",
+    "title": "【Forerunner265後継モデル】GARMIN(ガーミン) GPSランニングウォッチ Forerunner 570 47mm Black 【ロングバッテリー/超軽量/高精度GPS/色鮮やかなAMOLEDタッチディスプレイ/スピーカー＆マイク内蔵/ボイスコントロール/睡眠スコア・Body Battery計測/Music保存機能 有・無/Android/iOS対応/Suica機能搭載/防水】",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 63674
+  },
+  "B0BKP2XWY5": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2026-12-30",
+    "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
+    "percent_off": 26,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 2980,
+    "past": [
+      {
+        "first_seen": "2026-11-03",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 26
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクールワイヤレスマウス 静音 無線 Signature M550MBKs レギュラー ブラック 国内正規品 | レギュラーサイズ、3ボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M550、M550M、壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 2950,
+        "percent_off": 26
+      }
+    ]
+  },
+  "B09Q5SHDR3": {
+    "first_seen": "2026-11-26",
+    "first_seen_at": "2026-11-26T08:13:54+09:00",
+    "last_seen": "2026-12-30",
+    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650MGR レギュラー グラファイト M650 国内正規品 | レギュラーサイズ、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650M",
+    "percent_off": 24,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 3500
+  },
+  "B0956X785M": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
+    "last_seen": "2026-12-30",
+    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+    "percent_off": 23,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 1098,
+    "past": [
+      {
+        "first_seen": "2026-10-06",
+        "last_seen": "2026-11-12",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 30
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185CG M185 グレー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 989,
+        "percent_off": 31
+      }
+    ]
+  },
+  "B07DVC25R2": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ブラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
+    "percent_off": 18,
+    "brand": "Logicool G(ロジクール G)",
+    "genre": "キーボード・マウス",
+    "price": 4700
+  },
+  "B0BWDSC5ZB": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2026-12-30",
+    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 12980,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスキーボード 無線 MX KEYS mini KX700GRd 日本語配列 国内正規品 | テンキーレス、コンパクト、薄型、USB-C充電式、Bluetooth、Logi Bolt、イルミネイテッド、グラファイト色、ミニマリスト、KX700 、Unifying接続非対応、壁紙ダウンロード付き",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 12300,
+        "percent_off": 21
+      }
+    ]
+  },
+  "B0CJR8Y56J": {
+    "first_seen": "2026-07-26",
+    "first_seen_at": "2026-07-26T12:00:00+09:00",
+    "last_seen": "2026-12-30",
+    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGR 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グラファイト 国内正規品",
+    "percent_off": 17,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 4373
+  },
+  "B088P8QYWN": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T01:13:55+09:00",
+    "last_seen": "2026-12-30",
+    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1150,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+        "brand": "エレコム(ELECOM)",
+        "genre": "キーボード・マウス",
+        "price": 990,
+        "percent_off": 27
       }
     ]
   },
@@ -2383,16 +2617,6 @@
     "genre": "充電器",
     "price": 6688
   },
-  "B0GF26RSYQ": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Anker Nano Charger (45W, Display, スイングプラグ) ブラック - 充電器 最大45W出力 iPhone iPad対応 | 45W USB-C急速充電器 充電状況が見えるディスプレイ搭載。USB-C/Type-C 1ポート。iPhoneのモデルを検知し出力を最適化。180度スイングプラグ採用。iPhone iPad Galaxy MacBook Air対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3990
-  },
   "B0F9YY4RSF": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T23:14:11+09:00",
@@ -2540,26 +2764,6 @@
       }
     ]
   },
-  "B0982VFYYJ": {
-    "first_seen": "2026-08-29",
-    "first_seen_at": "2026-08-29T22:14:57+09:00",
-    "last_seen": "2026-12-29",
-    "title": "UGREEN Nexode 急速 充電器 100W Type-C 3C1A 4ポート PD3.0/PPS/QC3.0対応 折り畳み式 PSE適合 | 4台同時充電 USB-C*3とUSB-A*1 iPhone18/17/16/15/14/MacBook/Dell/iPad/S26 Ultra/Android対応/その他USB-Cデバイス GaN搭載・コンパクト設計 スマート電流管理機能搭載",
-    "percent_off": 37,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 4680
-  },
-  "B0BN688W42": {
-    "first_seen": "2026-08-07",
-    "first_seen_at": "2026-08-07T22:31:51+09:00",
-    "last_seen": "2026-12-29",
-    "title": "UGREEN Nexode 急速充電器 65W TypeC 2C1A 3ポートPD/PPS4.5A/QC3.0/SCP/FCP対応 折り畳み式 ブルー | 3台同時充電 USB-C *2とUSB-A*1 GaNII技術 iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術基準適合・2022レッド・ドット・デザイン賞",
-    "percent_off": 32,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2998
-  },
   "B0CTC7KYZF": {
     "first_seen": "2026-09-26",
     "first_seen_at": "2026-09-26T23:15:00+09:00",
@@ -2640,16 +2844,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 8990
-  },
-  "B0FL2L6QJ1": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T22:13:06+09:00",
-    "last_seen": "2026-12-29",
-    "title": "Bose QuietComfort Ultra Headphones LE（第2世代） 空間オーディオ 完全 ワイヤレス オーバーイヤー型 ヘッドホン ノイズキャンセリング Bluetooth接続 マイク搭載 最大30時間再生 急速充電 ミッドナイトバイオレット",
-    "percent_off": 23,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 45900
   },
   "B0CX4FKYCS": {
     "first_seen": "2026-12-28",
@@ -2784,27 +2978,6 @@
     "genre": "ワイヤレスイヤホン",
     "price": 45900
   },
-  "B0CX4PBCKH": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T21:13:01+09:00",
-    "last_seen": "2026-12-29",
-    "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ピンク 1台3役 | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 8990,
-    "past": [
-      {
-        "first_seen": "2026-10-14",
-        "last_seen": "2026-11-23",
-        "title": "Anker Power Bank (10000mAh, Fusion, Built-In USB-C ケーブル) ピンク | 10K 30W出力モバイルバッテリー搭載 30W出力USB充電器 / LEDディスプレイ/ケーブル一体型/コンセント一体型/折りたたみ式プラグ 1台3役 / iPhone 18 / 17 / 16 / 15 Android その他各種機器対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 8990,
-        "percent_off": null
-      }
-    ]
-  },
   "B0F6LBDFC7": {
     "first_seen": "2026-12-19",
     "first_seen_at": "2026-12-19T02:13:06+09:00",
@@ -2815,16 +2988,6 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0CLGZGXMD": {
-    "first_seen": "2026-11-13",
-    "first_seen_at": "2026-11-13T14:14:50+09:00",
-    "last_seen": "2026-12-29",
-    "title": "UGREEN Nexode USB-C*2+USB-A*1 65W PD充電器 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
-    "percent_off": 37,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3780
-  },
   "B0B2QSZRCV": {
     "first_seen": "2026-09-22",
     "first_seen_at": "2026-09-22T22:14:54+09:00",
@@ -2834,16 +2997,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 2790
-  },
-  "B0CZ992BKS": {
-    "first_seen": "2026-12-27",
-    "first_seen_at": "2026-12-27T21:13:03+09:00",
-    "last_seen": "2026-12-29",
-    "title": "エレコム ワイヤレスマウス 静音 3ボタン 省電力 約2.5年電池交換不要 ブラック M-IR07DRSBK/EC",
-    "percent_off": 43,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1120
   },
   "B0DC5WQQ2J": {
     "first_seen": "2026-12-29",
@@ -2863,36 +3016,6 @@
         "genre": "キーボード・マウス",
         "price": 6890,
         "percent_off": 19
-      }
-    ]
-  },
-  "B005EUPRB8": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2026-12-29",
-    "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185BL M185 ブルー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
-    "percent_off": 23,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 1098,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-09",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185BL M185 ブルー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 30
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-11-27",
-        "title": "【Amazon.co.jp限定】 ロジクール ワイヤレスマウス 無線 マウス M185BL M185 ブルー 国内正規品 | 小型、軽量、2.4GHzワイヤレス接続、電池式（単3形乾電池 x 1）、電池寿命最大12ケ月、windows10、11以降、macOS 10.5以降、ChromeOS、Linuxカーネル2.6+以降、Amazon.co.jp限定 壁紙ダウンロード付き",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 989,
-        "percent_off": 31
       }
     ]
   },
@@ -3561,16 +3684,6 @@
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
     "price": 4590
-  },
-  "B0FMX375ZM": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T21:13:28+09:00",
-    "last_seen": "2026-12-28",
-    "title": "SwitchBot 人感センサーPro スイッチボット Alexa セキュリティ - Google Home Siri LINEに対応 スマートホーム 遠隔対応 取付簡単 防犯対策 スマホで確認 アラート機能",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4230
   },
   "B07TTH5TMW": {
     "first_seen": "2026-12-28",
@@ -5031,16 +5144,6 @@
       }
     ]
   },
-  "B09Q5GNCRS": {
-    "first_seen": "2026-11-28",
-    "first_seen_at": "2026-11-28T21:13:19+09:00",
-    "last_seen": "2026-12-25",
-    "title": "ロジクール ワイヤレスマウス 静音 無線 高速スクロール Signature M650LGR ラージ グラファイト M650 国内正規品 | 手の大きめな方向け、5ボタン、サイドボタン、電池式（単3形乾電池x1）、Bluetooth、Logi Bolt、Windows10、Windows11、macOS、iPadOS、Android、ChromeOS、M650L",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 3845
-  },
   "B0GQX1MR9M": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T15:13:34+09:00",
@@ -5522,16 +5625,6 @@
     "brand": "Razer(レイザー)",
     "genre": "キーボード・マウス",
     "price": 20719
-  },
-  "B099N3L5GF": {
-    "first_seen": "2026-09-22",
-    "first_seen_at": "2026-09-22T21:14:54+09:00",
-    "last_seen": "2026-12-24",
-    "title": "Logicool G ゲーミングマウス G304 LIGHTSPEED ワイヤレスマウス ライラック 軽量 99g 国内正規品 | HERO 12Kセンサー, 6個プログラムボタン, 250時間連続使用可能,PC,windows, mac, 軽量マウス, PCゲーミングマウス,マウス, ファイナルファンタジー XIV 推奨モデル",
-    "percent_off": 18,
-    "brand": "Logicool G(ロジクール G)",
-    "genre": "キーボード・マウス",
-    "price": 4700
   },
   "B0F1FD99K8": {
     "first_seen": "2026-09-25",
@@ -6237,16 +6330,6 @@
     "genre": "SSD・メモリーカード",
     "price": 12405
   },
-  "B0FL2H6GJ5": {
-    "first_seen": "2026-11-29",
-    "first_seen_at": "2026-11-29T21:14:23+09:00",
-    "last_seen": "2026-12-21",
-    "title": "Bose QuietComfort Ultra Earbuds LE (第2世代) ワイヤレス ノイズキャンセリング Bluetooth イヤホン 最長6時間連続再生 IPX4規格準拠 イマーシブオーディオ 迫力の重低音 ミッドナイトバイオレット",
-    "percent_off": 18,
-    "brand": "BOSE(ボーズ)",
-    "genre": "ワイヤレスイヤホン",
-    "price": 32300
-  },
   "B0D8S1G53W": {
     "first_seen": "2026-11-20",
     "first_seen_at": "2026-11-20T22:14:58+09:00",
@@ -6471,27 +6554,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 340099
-  },
-  "B0CJR7JGTB": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T22:13:02+09:00",
-    "last_seen": "2026-12-20",
-    "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGY 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グレージュ 国内正規品",
-    "percent_off": 17,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 4372,
-    "past": [
-      {
-        "first_seen": "2026-11-21",
-        "last_seen": "2026-11-29",
-        "title": "ロジクール ワイヤレスキーボード PEBBLE KEYS 2 K380sGY 薄型 軽量 415g 小型 Bluetooth Logi Bolt ワイヤレス 無線 キーボード Easy-Switch 日本語配列 電池寿命36ケ月 Windows Mac iPad iOS Android Chrome K380s グレージュ 国内正規品",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 4372,
-        "percent_off": 17
-      }
-    ]
   },
   "B0DB1JV955": {
     "first_seen": "2026-12-11",
@@ -6728,16 +6790,6 @@
     "brand": "LG",
     "genre": "モニター・ディスプレイ",
     "price": 52800
-  },
-  "B0F9LBSV4V": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T21:14:26+09:00",
-    "last_seen": "2026-12-19",
-    "title": "【Forerunner265後継モデル】 GARMIN(ガーミン) GPSランニングウォッチ Forerunner 570 47mm White/Amp Yellow 最大約10日間の長時間バッテリー 超軽量 色鮮やかなAMOLED大画面ディスプレイ 80種類以上のマルチスポーツ対応 スピーカー＆マイク内蔵でランニング中の心拍数やペース・距離などの情報を音声通知 睡眠スコア",
-    "percent_off": 18,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 61193
   },
   "B0D3T5ZW6Z": {
     "first_seen": "2026-11-09",
@@ -12145,17 +12197,6 @@
     "price": 71980,
     "archived": true
   },
-  "B0C6MJQHCV": {
-    "first_seen": "2026-11-30",
-    "first_seen_at": "2026-11-30T21:13:11+09:00",
-    "last_seen": "2026-12-01",
-    "title": "Anker Soundcore Space One ブルー (ワイヤレス ヘッドホン / ウルトラノイズキャンセリング 2.0) | （Bluetooth 5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング2.0 / 最大55時間音楽再生 / LDAC/ハイレゾ対応 （ワイヤレス/有線） / マルチポイント対応/外音取り込み/マイク内蔵】",
-    "percent_off": 23,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8490,
-    "archived": true
-  },
   "B0FLQ2HL2S": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T02:14:47+09:00",
@@ -12825,17 +12866,6 @@
     "brand": "REALFORCE",
     "genre": "キーボード・マウス",
     "price": 28160,
-    "archived": true
-  },
-  "B0F3XFNHCW": {
-    "first_seen": "2026-11-01",
-    "first_seen_at": "2026-11-01T02:15:45+09:00",
-    "last_seen": "2026-11-28",
-    "title": "ソニー(SONY) WF-C710N ブラック ワイヤレスイヤホン 高性能ノイズキャンセリング Bluetoothロングバッテリー 外音取り込み IPX4防滴性能 軽量 コンパクト マルチポイント接続",
-    "percent_off": 27,
-    "brand": "Sony",
-    "genre": "ワイヤレスイヤホン",
-    "price": 12900,
     "archived": true
   },
   "B0DDKHF9XY": {
