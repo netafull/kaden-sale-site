@@ -4,10 +4,10 @@
     "first_seen_at": "2026-12-27T13:13:16+09:00",
     "last_seen": "2026-12-30",
     "title": "Apple Watch Band - Ocean Band - (49mm)ケース用 - アイスブルー - エクステンション",
-    "percent_off": 29,
+    "percent_off": 34,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 5538
+    "price": 5181
   },
   "B0FQFLWSWZ": {
     "first_seen": "2026-12-25",
@@ -533,16 +533,6 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0HKFBWBZL": {
-    "first_seen": "2026-12-30",
-    "first_seen_at": "2026-12-30T11:14:04+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN【福袋】持ち歩く発電所セット｜45W GaN充電器｜5000mAh MagSafe対応モバイルバッテリー｜100W USB-Cケーブル | 初詣や帰省、新年のお出かけにも大活躍！45W GaN充電器、5000mAh Qi2対応マグネット式モバイルバッテリー、100W USB-Cケーブルをセットに。毎日の充電から外出先でのバッテリー補給まで、これひとつで快適にサポート",
-    "percent_off": 34,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 7200
-  },
   "B0F6NC41DZ": {
     "first_seen": "2026-08-06",
     "first_seen_at": "2026-08-06T21:18:24+09:00",
@@ -686,6 +676,27 @@
     "genre": "充電器",
     "price": 3790
   },
+  "B0CYZ52VPX": {
+    "first_seen": "2026-12-30",
+    "first_seen_at": "2026-12-30T12:13:03+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode 65W PD充電器 USB-C*2+USB-A*1 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
+    "percent_off": 40,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 3600,
+    "past": [
+      {
+        "first_seen": "2026-11-10",
+        "last_seen": "2026-11-10",
+        "title": "UGREEN Nexode 65W PD充電器 USB-C*2+USB-A*1 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 42
+      }
+    ]
+  },
   "B0D53VJJ7F": {
     "first_seen": "2026-07-28",
     "first_seen_at": "2026-07-28T12:00:00+09:00",
@@ -706,15 +717,26 @@
     "genre": "充電器",
     "price": 6490
   },
-  "B0CMQK8CMJ": {
-    "first_seen": "2026-08-05",
-    "first_seen_at": "2026-08-05T21:15:31+09:00",
+  "B0GSVNFT8T": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T00:14:04+09:00",
     "last_seen": "2026-12-30",
-    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
-    "percent_off": 39,
+    "title": "UGREEN 100W充電器 USB-C×3+USB-A×1 4ポート充電器 タッチモニター搭載/画面切り替え可能 PD3.0/PPS/QC4対応 | ボタン一つで縦横表示/アニメ絵文字表示/リアルタイム充電状況 PD/PPS/QC対応, MacBook/iPhone18/17/16/15/Galaxy S26 ultra/Xperia他各種対応",
+    "percent_off": 37,
     "brand": "UGREEN",
     "genre": "充電器",
-    "price": 5430
+    "price": 6280,
+    "past": [
+      {
+        "first_seen": "2026-09-30",
+        "last_seen": "2026-11-20",
+        "title": "UGREEN 100W充電器 USB-C×3+USB-A×1 4ポート充電器 タッチモニター搭載/画面切り替え可能 PD3.0/PPS/QC4対応 | ボタン一つで縦横表示/アニメ絵文字表示/リアルタイム充電状況 PD/PPS/QC対応, MacBook/iPhone18/17/16/15/Galaxy S26 ultra/Xperia他各種対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 9980,
+        "percent_off": null
+      }
+    ]
   },
   "B0D53VKL36": {
     "first_seen": "2026-07-29",
@@ -746,36 +768,26 @@
     "genre": "充電器",
     "price": 2990
   },
-  "B0DL993DZB": {
-    "first_seen": "2026-12-18",
-    "first_seen_at": "2026-12-18T07:13:30+09:00",
+  "B0G7HPMG6C": {
+    "first_seen": "2026-12-11",
+    "first_seen_at": "2026-12-11T22:14:11+09:00",
     "last_seen": "2026-12-30",
-    "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
-    "percent_off": 32,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 9980,
-    "past": [
-      {
-        "first_seen": "2026-10-16",
-        "last_seen": "2026-11-17",
-        "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 11500,
-        "percent_off": 22
-      }
-    ]
-  },
-  "B0FYFDD1WW": {
-    "first_seen": "2026-11-14",
-    "first_seen_at": "2026-11-14T01:15:03+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN 160W 急速 充電器 カラーディスプレイ搭載 Type-C 4C1A 5ポート PD3.2/PPS5A/QC4対応 折り畳み式 | 5ポート USB-C*4とUSB-A*1 ワンタッチで縦横表示切替・アニメーション表示・リアルタイム充電状況確認 MacBook/iPhone18/17/16/15/14/13/Galaxy S26 Ultra/Xperia他各種対応 PSE適合",
+    "title": "UGREEN 急速充電器 65W TypeC 超薄型設計 2C1A 3ポート 当社比67%小型化 PD3.0/PPS 5A/QC4/SCP対応 | USB-C*2とUSB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
     "percent_off": 30,
     "brand": "UGREEN",
     "genre": "充電器",
-    "price": 9080
+    "price": 4180,
+    "past": [
+      {
+        "first_seen": "2026-11-18",
+        "last_seen": "2026-11-20",
+        "title": "UGREEN 急速充電器 65W TypeC 超薄型設計 2C1A 3ポート 当社比67%小型化 PD3.2/PPS 5A/QC4/SCP対応 | USB-C*2とUSB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5980,
+        "percent_off": null
+      }
+    ]
   },
   "B0CD1NVW7R": {
     "first_seen": "2026-12-22",
@@ -798,16 +810,6 @@
       }
     ]
   },
-  "B0G64NF1FQ": {
-    "first_seen": "2026-09-16",
-    "first_seen_at": "2026-09-16T01:14:30+09:00",
-    "last_seen": "2026-12-30",
-    "title": "UGREEN Air 急速充電器 45W Type-C 薄型設計 当社比67%小型化超薄モデル PD3.0/PPS/QC4/SCP対応 折り畳み式 | USB-C 新生代GaNInfinity™チップ＋UGREEN独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
-    "percent_off": 29,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2980
-  },
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -817,6 +819,88 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 1583
+  },
+  "B0B38TWKVR": {
+    "first_seen": "2026-12-13",
+    "first_seen_at": "2026-12-13T00:13:10+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Nexode 45W PD充電器 タイプc USB-C*2 PD3.0/PPS急速充電器 PSE適合 GaNII | PD/PPS/QC4+/SCP規格対応 タイプc充電器 iphone17/Galaxy/MacBook Pro/iPad Pro",
+    "percent_off": 25,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2980,
+    "past": [
+      {
+        "first_seen": "2026-11-17",
+        "last_seen": "2026-11-17",
+        "title": "UGREEN Nexode 45W PD充電器 タイプc USB-C*2 PD3.0/PPS急速充電器 PSE適合 GaNII | PD/PPS/QC4+/SCP規格対応 タイプc充電器 iphone17/Galaxy/MacBook Pro/iPad Pro",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 2785,
+        "percent_off": 30
+      }
+    ]
+  },
+  "B0GGGMH2M2": {
+    "first_seen": "2026-12-21",
+    "first_seen_at": "2026-12-21T22:13:17+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 PSE対応 | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
+    "percent_off": 24,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 3580,
+    "past": [
+      {
+        "first_seen": "2026-11-22",
+        "last_seen": "2026-11-29",
+        "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 GaNII | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 3370,
+        "percent_off": 28
+      }
+    ]
+  },
+  "B0G64K1H7N": {
+    "first_seen": "2026-12-17",
+    "first_seen_at": "2026-12-17T00:13:27+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応",
+    "percent_off": 21,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2580,
+    "past": [
+      {
+        "first_seen": "2026-10-04",
+        "last_seen": "2026-10-31",
+        "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 25
+      },
+      {
+        "first_seen": "2026-11-17",
+        "last_seen": "2026-11-20",
+        "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 2337,
+        "percent_off": 29
+      }
+    ]
+  },
+  "B0GLF7M97W": {
+    "first_seen": "2026-12-30",
+    "first_seen_at": "2026-12-30T12:13:03+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応 ホワイト",
+    "percent_off": 21,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2580
   },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
@@ -867,37 +951,6 @@
         "genre": "充電器",
         "price": 1990,
         "percent_off": 33
-      }
-    ]
-  },
-  "B0D3GG4M9N": {
-    "first_seen": "2026-10-17",
-    "first_seen_at": "2026-10-17T23:15:03+09:00",
-    "last_seen": "2026-12-30",
-    "title": "Anker Prime Charger (200W, 6 Ports, GaN) - 合計最大200W・6ポート(USB-C×4 USB-A×2) | 単ポート最大100W・合計最大200Wの超高出力で6台同時充電を実現。MacBook Pro 2台も同時に急速充電でき、デスク上の充電環境を1台に集約できる卓上充電器。Type-C PD対応 ActiveShield 3.0 PSE適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 12990
-  },
-  "B0DM8WZB8M": {
-    "first_seen": "2026-12-29",
-    "first_seen_at": "2026-12-29T22:13:58+09:00",
-    "last_seen": "2026-12-30",
-    "title": "バッファロー 充電器 65W 2ポート Type-C USB PD対応 GaN 折りたたみ式 PSE適合 BSACPD6505C2BK | USB充電器 USB-C 日本メーカー Windows / Chrome / Mac / iPhone / iPad / Android / スマートウォッチ / ワイヤレスイヤホン 対応",
-    "percent_off": 15,
-    "brand": "バッファロー",
-    "genre": "充電器",
-    "price": 2950,
-    "past": [
-      {
-        "first_seen": "2026-10-26",
-        "last_seen": "2026-11-26",
-        "title": "バッファロー 充電器 65W 2ポート Type-C USB PD対応 GaN 折りたたみ式 PSE適合 BSACPD6505C2BK | USB充電器 USB-C 日本メーカー Windows / Chrome / Mac / iPhone / iPad / Android / スマートウォッチ / ワイヤレスイヤホン 対応",
-        "brand": "バッファロー",
-        "genre": "充電器",
-        "price": 2950,
-        "percent_off": 15
       }
     ]
   },
@@ -1304,6 +1357,27 @@
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
     "price": 42986
+  },
+  "B0FS1DGRML": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T12:13:15+09:00",
+    "last_seen": "2026-12-30",
+    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 66187,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-16",
+        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
+        "brand": "ガーミン(GARMIN)",
+        "genre": "スマートウォッチ",
+        "price": 64972,
+        "percent_off": 19
+      }
+    ]
   },
   "B0B4JHS716": {
     "first_seen": "2026-09-25",
@@ -1980,6 +2054,98 @@
       }
     ]
   },
+  "B0HKFBWBZL": {
+    "first_seen": "2026-12-30",
+    "first_seen_at": "2026-12-30T11:14:04+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN【福袋】持ち歩く発電所セット｜45W GaN充電器｜5000mAh MagSafe対応モバイルバッテリー｜100W USB-Cケーブル | 初詣や帰省、新年のお出かけにも大活躍！45W GaN充電器、5000mAh Qi2対応マグネット式モバイルバッテリー、100W USB-Cケーブルをセットに。毎日の充電から外出先でのバッテリー補給まで、これひとつで快適にサポート",
+    "percent_off": 34,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 7200
+  },
+  "B0CMQK8CMJ": {
+    "first_seen": "2026-08-05",
+    "first_seen_at": "2026-08-05T21:15:31+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 5430
+  },
+  "B0DL993DZB": {
+    "first_seen": "2026-12-18",
+    "first_seen_at": "2026-12-18T07:13:30+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
+    "percent_off": 32,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 9980,
+    "past": [
+      {
+        "first_seen": "2026-10-16",
+        "last_seen": "2026-11-17",
+        "title": "UGREEN 卓上急速充電器 200W Type-C 6C2A 8ポート PPS 5A/PD3.0/QC4+規格対応 電源コード付き 縦型省スペース | 8ポート付き USB-C*6とUSB-A*2 充電保護システム iPhone18/17/16/15/14/MacBook/iPad/Galaxy/Android各種/その他USB-C機器対応 PSE技術基準適合 ベース付き",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 11500,
+        "percent_off": 22
+      }
+    ]
+  },
+  "B0FYFDD1WW": {
+    "first_seen": "2026-11-14",
+    "first_seen_at": "2026-11-14T01:15:03+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN 160W 急速 充電器 カラーディスプレイ搭載 Type-C 4C1A 5ポート PD3.2/PPS5A/QC4対応 折り畳み式 | 5ポート USB-C*4とUSB-A*1 ワンタッチで縦横表示切替・アニメーション表示・リアルタイム充電状況確認 MacBook/iPhone18/17/16/15/14/13/Galaxy S26 Ultra/Xperia他各種対応 PSE適合",
+    "percent_off": 30,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 9080
+  },
+  "B0G64NF1FQ": {
+    "first_seen": "2026-09-16",
+    "first_seen_at": "2026-09-16T01:14:30+09:00",
+    "last_seen": "2026-12-30",
+    "title": "UGREEN Air 急速充電器 45W Type-C 薄型設計 当社比67%小型化超薄モデル PD3.0/PPS/QC4/SCP対応 折り畳み式 | USB-C 新生代GaNInfinity™チップ＋UGREEN独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
+    "percent_off": 29,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2980
+  },
+  "B0D3GG4M9N": {
+    "first_seen": "2026-10-17",
+    "first_seen_at": "2026-10-17T23:15:03+09:00",
+    "last_seen": "2026-12-30",
+    "title": "Anker Prime Charger (200W, 6 Ports, GaN) - 合計最大200W・6ポート(USB-C×4 USB-A×2) | 単ポート最大100W・合計最大200Wの超高出力で6台同時充電を実現。MacBook Pro 2台も同時に急速充電でき、デスク上の充電環境を1台に集約できる卓上充電器。Type-C PD対応 ActiveShield 3.0 PSE適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 12990
+  },
+  "B0DM8WZB8M": {
+    "first_seen": "2026-12-29",
+    "first_seen_at": "2026-12-29T22:13:58+09:00",
+    "last_seen": "2026-12-30",
+    "title": "バッファロー 充電器 65W 2ポート Type-C USB PD対応 GaN 折りたたみ式 PSE適合 BSACPD6505C2BK | USB充電器 USB-C 日本メーカー Windows / Chrome / Mac / iPhone / iPad / Android / スマートウォッチ / ワイヤレスイヤホン 対応",
+    "percent_off": 15,
+    "brand": "バッファロー",
+    "genre": "充電器",
+    "price": 2950,
+    "past": [
+      {
+        "first_seen": "2026-10-26",
+        "last_seen": "2026-11-26",
+        "title": "バッファロー 充電器 65W 2ポート Type-C USB PD対応 GaN 折りたたみ式 PSE適合 BSACPD6505C2BK | USB充電器 USB-C 日本メーカー Windows / Chrome / Mac / iPhone / iPad / Android / スマートウォッチ / ワイヤレスイヤホン 対応",
+        "brand": "バッファロー",
+        "genre": "充電器",
+        "price": 2950,
+        "percent_off": 15
+      }
+    ]
+  },
   "B0DL6MTB5K": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T15:13:34+09:00",
@@ -2051,27 +2217,6 @@
     "brand": "KIOXIA",
     "genre": "SSD・メモリーカード",
     "price": 17905
-  },
-  "B0FS1DGRML": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T12:13:15+09:00",
-    "last_seen": "2026-12-30",
-    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 66187,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-16",
-        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
-        "brand": "ガーミン(GARMIN)",
-        "genre": "スマートウォッチ",
-        "price": 64972,
-        "percent_off": 19
-      }
-    ]
   },
   "B0GQWKGNFD": {
     "first_seen": "2026-12-22",
@@ -3161,36 +3306,6 @@
       }
     ]
   },
-  "B0G64K1H7N": {
-    "first_seen": "2026-12-17",
-    "first_seen_at": "2026-12-17T00:13:27+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応",
-    "percent_off": 21,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2580,
-    "past": [
-      {
-        "first_seen": "2026-10-04",
-        "last_seen": "2026-10-31",
-        "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 25
-      },
-      {
-        "first_seen": "2026-11-17",
-        "last_seen": "2026-11-20",
-        "title": "UGREEN Air 45W USB-C 当社最小充電器 GaNII 急速充電器 | 折畳みプラグ PSE認証済 iPhone18/17/16/15iPad MacBook Air GalaxyS25/S24/S23各種機器対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 2337,
-        "percent_off": 29
-      }
-    ]
-  },
   "B0BK9H1L4M": {
     "first_seen": "2026-12-28",
     "first_seen_at": "2026-12-28T22:13:04+09:00",
@@ -3866,27 +3981,6 @@
     "genre": "Apple製品",
     "price": 48800
   },
-  "B0GGGMH2M2": {
-    "first_seen": "2026-12-21",
-    "first_seen_at": "2026-12-21T22:13:17+09:00",
-    "last_seen": "2026-12-28",
-    "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 PSE対応 | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
-    "percent_off": 24,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3580,
-    "past": [
-      {
-        "first_seen": "2026-11-22",
-        "last_seen": "2026-11-29",
-        "title": "UGREEN Air 65W USB-C*2 type-c 急速充電器 【iPhone18 Pro/Pro Max AVS対応】PD3.1 GaNII | 【実測AVS対応】iPhone18 Pro/Pro Max AVS対応 超小型 折りたたみプラグ・PSE/TÜV iPhone18 Pro/Pro Max/17/16/MacBook Air/Galaxy/Switch対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 3370,
-        "percent_off": 28
-      }
-    ]
-  },
   "B0DT4CC313": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T22:13:57+09:00",
@@ -3968,27 +4062,6 @@
     "brand": "Anker",
     "genre": "モバイルバッテリー",
     "price": 3990
-  },
-  "B0GSVNFT8T": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T00:14:04+09:00",
-    "last_seen": "2026-12-27",
-    "title": "UGREEN 100W充電器 USB-C×3+USB-A×1 4ポート充電器 タッチモニター搭載/画面切り替え可能 PD3.0/PPS/QC4対応 | ボタン一つで縦横表示/アニメ絵文字表示/リアルタイム充電状況 PD/PPS/QC対応, MacBook/iPhone18/17/16/15/Galaxy S26 ultra/Xperia他各種対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 9980,
-    "past": [
-      {
-        "first_seen": "2026-09-30",
-        "last_seen": "2026-11-20",
-        "title": "UGREEN 100W充電器 USB-C×3+USB-A×1 4ポート充電器 タッチモニター搭載/画面切り替え可能 PD3.0/PPS/QC4対応 | ボタン一つで縦横表示/アニメ絵文字表示/リアルタイム充電状況 PD/PPS/QC対応, MacBook/iPhone18/17/16/15/Galaxy S26 ultra/Xperia他各種対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 9980,
-        "percent_off": null
-      }
-    ]
   },
   "B0DBL3TMRH": {
     "first_seen": "2026-12-08",
@@ -5947,27 +6020,6 @@
       }
     ]
   },
-  "B0B38TWKVR": {
-    "first_seen": "2026-12-13",
-    "first_seen_at": "2026-12-13T00:13:10+09:00",
-    "last_seen": "2026-12-22",
-    "title": "UGREEN Nexode 45W PD充電器 タイプc USB-C*2 PD3.0/PPS急速充電器 PSE適合 GaNII | PD/PPS/QC4+/SCP規格対応 タイプc充電器 iphone17/Galaxy/MacBook Pro/iPad Pro",
-    "percent_off": 20,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3180,
-    "past": [
-      {
-        "first_seen": "2026-11-17",
-        "last_seen": "2026-11-17",
-        "title": "UGREEN Nexode 45W PD充電器 タイプc USB-C*2 PD3.0/PPS急速充電器 PSE適合 GaNII | PD/PPS/QC4+/SCP規格対応 タイプc充電器 iphone17/Galaxy/MacBook Pro/iPad Pro",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 2785,
-        "percent_off": 30
-      }
-    ]
-  },
   "B0FJRGKP9F": {
     "first_seen": "2026-12-10",
     "first_seen_at": "2026-12-10T21:13:03+09:00",
@@ -6901,27 +6953,6 @@
     "brand": "Belkin",
     "genre": "充電器",
     "price": 7910
-  },
-  "B0G7HPMG6C": {
-    "first_seen": "2026-12-11",
-    "first_seen_at": "2026-12-11T22:14:11+09:00",
-    "last_seen": "2026-12-17",
-    "title": "UGREEN 急速充電器 65W TypeC 超薄型設計 2C1A 3ポート 当社比67%小型化 PD3.2/PPS 5A/QC4/SCP対応 | USB-C*2とUSB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
-    "percent_off": 33,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 3998,
-    "past": [
-      {
-        "first_seen": "2026-11-18",
-        "last_seen": "2026-11-20",
-        "title": "UGREEN 急速充電器 65W TypeC 超薄型設計 2C1A 3ポート 当社比67%小型化 PD3.2/PPS 5A/QC4/SCP対応 | USB-C*2とUSB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5980,
-        "percent_off": null
-      }
-    ]
   },
   "B0GN246NL5": {
     "first_seen": "2026-12-14",
@@ -14410,14 +14441,6 @@
     "last_seen": "2026-11-10",
     "title": "【アップグレード版】Anker 622 Magnetic Battery (MagGo) | モバイルバッテリー マグネット式ワイヤレス充電対応 5000mAh コンパクト【マグネット式/ワイヤレス出力 (7.5W) / USB-Cポート入出力/PSE技術基準適合】iPhone 18 / 17 /16 / 15 / 14 シリーズ対応",
     "percent_off": 24,
-    "archived": true
-  },
-  "B0CYZ52VPX": {
-    "first_seen": "2026-11-10",
-    "first_seen_at": "2026-11-10T02:15:08+09:00",
-    "last_seen": "2026-11-10",
-    "title": "UGREEN Nexode 65W PD充電器 USB-C*2+USB-A*1 急速充電器 PSE適合 PD/PPS/QC4+対応 | GaNチップ PD3.0/QC4+ 出張/旅行用 ノートPC iPad iphone17/Galaxy S26/Pixel8/Xperia5以降対応",
-    "percent_off": 42,
     "archived": true
   },
   "B0GL1WCYBY": {
