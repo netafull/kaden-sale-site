@@ -532,15 +532,15 @@
     "genre": "モバイルバッテリー",
     "price": 7990
   },
-  "B0F6NC41DZ": {
-    "first_seen": "2026-08-06",
-    "first_seen_at": "2026-08-06T21:18:24+09:00",
+  "B0F6NFHB31": {
+    "first_seen": "2026-07-25",
+    "first_seen_at": "2026-07-25T12:00:00+09:00",
     "last_seen": "2026-12-31",
-    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
-    "percent_off": 31,
+    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
+    "percent_off": 33,
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
-    "price": 5980
+    "price": 4580
   },
   "B0DSPVP337": {
     "first_seen": "2026-08-29",
@@ -582,16 +582,6 @@
         "percent_off": 40
       }
     ]
-  },
-  "B0DT4RGDSJ": {
-    "first_seen": "2026-11-21",
-    "first_seen_at": "2026-11-21T00:15:28+09:00",
-    "last_seen": "2026-12-31",
-    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
-    "percent_off": 22,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 13980
   },
   "B0GMX4WKYG": {
     "first_seen": "2026-11-23",
@@ -705,6 +695,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 6490
+  },
+  "B0CMQK8CMJ": {
+    "first_seen": "2026-08-05",
+    "first_seen_at": "2026-08-05T21:15:31+09:00",
+    "last_seen": "2026-12-31",
+    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 5430
   },
   "B0GSVNFT8T": {
     "first_seen": "2026-12-11",
@@ -1941,16 +1941,6 @@
       }
     ]
   },
-  "B07NDLNBQ2": {
-    "first_seen": "2026-12-19",
-    "first_seen_at": "2026-12-19T02:13:06+09:00",
-    "last_seen": "2026-12-31",
-    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
-  },
   "B07NDLQ5YY": {
     "first_seen": "2026-12-24",
     "first_seen_at": "2026-12-24T06:13:16+09:00",
@@ -2033,6 +2023,36 @@
       }
     ]
   },
+  "B0F6NC41DZ": {
+    "first_seen": "2026-08-06",
+    "first_seen_at": "2026-08-06T21:18:24+09:00",
+    "last_seen": "2026-12-31",
+    "title": "UGREEN Air モバイルバッテリー 10000mAh 薄型 Qi2 15W MagSafe ケーブル内蔵 iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 30W対応 ｜パススルー充電対応｜ iPhone18 Pro/17/16/15 シリーズ/Air対応｜PB570｜グレー",
+    "percent_off": 31,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 5980
+  },
+  "B0DT4RGDSJ": {
+    "first_seen": "2026-11-21",
+    "first_seen_at": "2026-11-21T00:15:28+09:00",
+    "last_seen": "2026-12-31",
+    "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
+    "percent_off": 22,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 13980
+  },
+  "B07NDLNBQ2": {
+    "first_seen": "2026-12-19",
+    "first_seen_at": "2026-12-19T02:13:06+09:00",
+    "last_seen": "2026-12-31",
+    "title": "エレコム キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ブラック TK-FDM106TXBK",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
+  },
   "B0C3ZC4QWG": {
     "first_seen": "2026-12-31",
     "first_seen_at": "2026-12-31T08:14:11+09:00",
@@ -2063,26 +2083,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2980
-  },
-  "B0CMQK8CMJ": {
-    "first_seen": "2026-08-05",
-    "first_seen_at": "2026-08-05T21:15:31+09:00",
-    "last_seen": "2026-12-31",
-    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
-    "percent_off": 39,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 5430
-  },
-  "B0F6NFHB31": {
-    "first_seen": "2026-07-25",
-    "first_seen_at": "2026-07-25T12:00:00+09:00",
-    "last_seen": "2026-12-31",
-    "title": "UGREEN Air モバイルバッテリー 5000mAh 8.6mm超薄型 Qi2 15W MagSafe iPhone18Pro対応 | 【ATL製セル×難燃技術】マグネット式ワイヤレス充電｜軽量・小型設計｜USB-C PD 20W対応 ｜パススルー充電対応｜iPhone18 Pro/17/16/15 シリーズ/ Air対応｜PB580｜ダークグレー",
-    "percent_off": 33,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 4580
   },
   "B0F6LBDFC7": {
     "first_seen": "2026-12-19",
