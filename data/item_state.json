@@ -612,27 +612,6 @@
     "genre": "充電器",
     "price": 4380
   },
-  "B0C3ZC4QWG": {
-    "first_seen": "2026-12-31",
-    "first_seen_at": "2026-12-31T08:14:11+09:00",
-    "last_seen": "2027-01-01",
-    "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
-    "percent_off": 34,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 2301,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-08",
-        "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 2269,
-        "percent_off": 35
-      }
-    ]
-  },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
     "first_seen_at": "2026-08-09T19:54:50+09:00",
@@ -1832,6 +1811,27 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0C3ZC4QWG": {
+    "first_seen": "2026-12-31",
+    "first_seen_at": "2026-12-31T08:14:11+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
+    "percent_off": 34,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 2301,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-08",
+        "title": "Belkin USB充電器 (30W + 30W) 2ポート iPhone17,16～12 PD急速充電対応 WCB010dqWHJP",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 2269,
+        "percent_off": 35
       }
     ]
   },
