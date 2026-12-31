@@ -347,7 +347,7 @@
     "percent_off": 28,
     "brand": "Sony",
     "genre": "ワイヤレスイヤホン",
-    "price": 12727,
+    "price": 12600,
     "past": [
       {
         "first_seen": "2026-11-01",
@@ -665,6 +665,16 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 6589
+  },
+  "B0CMQK8CMJ": {
+    "first_seen": "2026-08-05",
+    "first_seen_at": "2026-08-05T21:15:31+09:00",
+    "last_seen": "2026-12-31",
+    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
+    "percent_off": 39,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 5430
   },
   "B0GSVNFT8T": {
     "first_seen": "2026-12-11",
@@ -2011,16 +2021,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2980
-  },
-  "B0CMQK8CMJ": {
-    "first_seen": "2026-08-05",
-    "first_seen_at": "2026-08-05T21:15:31+09:00",
-    "last_seen": "2026-12-31",
-    "title": "UGREEN NexodeX 100W GaNII充電器 USB-C*2+USB-A タイプC Type-C 急速充電器 PD3.0/PPS/QC4+ | PSE認証済/MacBook/iPhone17/16/15/Galaxy S26 ultra/Xperia ノートPC 各種対応 折りたたみ式プラグ",
-    "percent_off": 39,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 5430
   },
   "B0GQWJCR4K": {
     "first_seen": "2026-09-23",
