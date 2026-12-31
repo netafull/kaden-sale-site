@@ -195,6 +195,16 @@
       }
     ]
   },
+  "B0HJB1CR9Q": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T00:13:28+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 41800
+  },
   "B0FWDBWC7F": {
     "first_seen": "2026-10-22",
     "first_seen_at": "2026-10-22T00:16:22+09:00",
@@ -214,16 +224,6 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 46800
-  },
-  "B0HJB1CR9Q": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T00:13:28+09:00",
-    "last_seen": "2027-01-01",
-    "title": "Apple Watch SE 3(GPSモデル) 40mmスターライトアルミニウムケースとサンドスポーツバンド - S/M | Fitness + 睡眠 + 周期記録、心拍数、バイタル、安全",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 41800
   },
   "B0FWDZRZK1": {
     "first_seen": "2026-12-30",
@@ -266,6 +266,16 @@
     "genre": "Apple製品",
     "price": 247749
   },
+  "B0HJB2HN1R": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T04:13:30+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Apple AirPods 5ワイヤレスイヤーバッド ワイヤレス充電ケース付き | Bluetoothヘッドフォン、アクティブノイズキャンセリング、パーソナライズされた空間オーディオ、ライブ翻訳、USB-C充電ケース、H2チップ",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 27800
+  },
   "B0HJB5CPZJ": {
     "first_seen": "2026-12-24",
     "first_seen_at": "2026-12-24T06:13:16+09:00",
@@ -297,16 +307,6 @@
       }
     ]
   },
-  "B0HJB2HN1R": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T04:13:30+09:00",
-    "last_seen": "2027-01-01",
-    "title": "Apple AirPods 5ワイヤレスイヤーバッド ワイヤレス充電ケース付き | Bluetoothヘッドフォン、アクティブノイズキャンセリング、パーソナライズされた空間オーディオ、ライブ翻訳、USB-C充電ケース、H2チップ",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 27800
-  },
   "B0F3XFNHCW": {
     "first_seen": "2026-12-30",
     "first_seen_at": "2026-12-30T21:14:06+09:00",
@@ -327,6 +327,16 @@
         "percent_off": 27
       }
     ]
+  },
+  "B0DPX7W84T": {
+    "first_seen": "2026-10-20",
+    "first_seen_at": "2026-10-20T15:15:01+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Anker Soundcore Q30i ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
+    "percent_off": 10,
+    "brand": "Soundcore",
+    "genre": "ワイヤレスイヤホン",
+    "price": 8990
   },
   "B0FCSGGHLL": {
     "first_seen": "2026-07-24",
@@ -479,36 +489,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 4980
-  },
-  "B0CCJJGP6Y": {
-    "first_seen": "2026-12-15",
-    "first_seen_at": "2026-12-15T22:13:06+09:00",
-    "last_seen": "2027-01-01",
-    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ホワイト | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "モバイルバッテリー",
-    "price": 3990,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-12",
-        "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ホワイト | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 25
-      },
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-11-27",
-        "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ホワイト | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
-        "brand": "Anker",
-        "genre": "モバイルバッテリー",
-        "price": 2790,
-        "percent_off": 30
-      }
-    ]
   },
   "B0D4F34SB4": {
     "first_seen": "2026-11-27",
@@ -678,7 +658,7 @@
     "first_seen": "2026-09-07",
     "first_seen_at": "2026-09-07T21:14:48+09:00",
     "last_seen": "2027-01-01",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 最大70W出力の充電器 / USB-C×2 USB-A×2 | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 充電器 急速充電 USB Type-C | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
     "percent_off": null,
     "brand": "Anker",
     "genre": "充電器",
@@ -797,16 +777,6 @@
         "percent_off": 15
       }
     ]
-  },
-  "B0FJMD3Y45": {
-    "first_seen": "2026-09-27",
-    "first_seen_at": "2026-09-27T21:15:00+09:00",
-    "last_seen": "2027-01-01",
-    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iPhone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応（ブルー）",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2180
   },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
@@ -943,32 +913,23 @@
       }
     ]
   },
-  "B0BN5ZG2T8": {
+  "B09Z68BVSK": {
     "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
     "last_seen": "2027-01-01",
-    "title": "SwitchBot LEDシーリングライト プロ 12畳 Alexa - 天井 照明器具 無段階 調光調色 リモコン付き 5499lm 省エネ 節電 | スマートリモコン機能付き スマートライト タイマー ハブ機能付き 照明 室内灯 リビング 電球色 昼白色 昼光色 おしゃれ スイッチボット 防虫 防塵 2.4GHzWi-Fi Bluetoothに対応 取付簡単 5年保証 W2612250",
+    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
     "percent_off": 35,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 9737,
+    "price": 4537,
     "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 15
-      },
       {
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
-        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
         "brand": "スイッチボット(SwitchBot)",
         "genre": "スマートホーム",
-        "price": 9737,
+        "price": 4537,
         "percent_off": 35
       }
     ]
@@ -1063,6 +1024,27 @@
         "brand": "スイッチボット(SwitchBot)",
         "genre": "スマートホーム",
         "price": 7980,
+        "percent_off": 20
+      }
+    ]
+  },
+  "B09KCF5Z79": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
+    "last_seen": "2027-01-01",
+    "title": "SwitchBot LED電球 スマートライト Alexa スマートホーム - スマート電球 E26 スイッチボット 調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTT イフト Siri SmartThings に対応(2個パック)",
+    "percent_off": 20,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 3024,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot LED電球 スマートライト Alexa スマートホーム - スマート電球 E26 スイッチボット 調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTT イフト Siri SmartThings に対応(2個パック)",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 3024,
         "percent_off": 20
       }
     ]
@@ -1292,48 +1274,6 @@
     "brand": "Meta",
     "genre": "XR・ARグラス",
     "price": 66819
-  },
-  "B0DRVPMT4T": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2027-01-01",
-    "title": "VITURE Pro Neckband ARグラス用XRストリーミングデバイス 12GB/256GB | VITURE ARグラスと組み合わせて、動画・リモートプレイ・マルチスクリーン・3D再生をスマホなしで楽しめるネックバンド型デバイス。",
-    "percent_off": 20,
-    "brand": "VITURE",
-    "genre": "XR・ARグラス",
-    "price": 47980,
-    "past": [
-      {
-        "first_seen": "2026-11-09",
-        "last_seen": "2026-12-07",
-        "title": "VITURE Pro Neckband ARグラス用XRストリーミングデバイス 12GB/256GB | VITURE ARグラスと組み合わせて、動画・リモートプレイ・マルチスクリーン・3D再生をスマホなしで楽しめるネックバンド型デバイス。",
-        "brand": "VITURE",
-        "genre": "XR・ARグラス",
-        "price": 47980,
-        "percent_off": 20
-      }
-    ]
-  },
-  "B0GCZMGP1T": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2027-01-01",
-    "title": "VITURE Luma Ultra AR/XRグラス VGP&BEST BUY受賞 フル6DoF対応 ARハンドジェスチャー 1500nit | 152型XRグラス 2D-3D変換対応 iPhone 15シリーズ以降（iPhone AirおよびiPhone eシリーズを除く）、DP出力Android、Mac/PC対応 PS5, Xbx, Switch/Switch 2は別売ドック必要",
-    "percent_off": 18,
-    "brand": "VITURE",
-    "genre": "XR・ARグラス",
-    "price": 73880,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "VITURE Luma Ultra AR/XRグラス VGP&BEST BUY受賞 フル6DoF対応 ARハンドジェスチャー 1500nit | 152型XRグラス 2D-3D変換対応 iPhone 15シリーズ以降（iPhone AirおよびiPhone eシリーズを除く）、DP出力Android、Mac/PC対応 PS5, Xbx, Switch/Switch 2は別売ドック必要",
-        "brand": "VITURE",
-        "genre": "XR・ARグラス",
-        "price": 73880,
-        "percent_off": 18
-      }
-    ]
   },
   "B0H8DXPFYD": {
     "first_seen": "2026-12-29",
@@ -1855,6 +1795,118 @@
       }
     ]
   },
+  "B0CCJJGP6Y": {
+    "first_seen": "2026-12-15",
+    "first_seen_at": "2026-12-15T22:13:06+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ホワイト | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "モバイルバッテリー",
+    "price": 3990,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-12",
+        "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ホワイト | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 25
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-11-27",
+        "title": "Anker Nano Power Bank (22.5W, Built-In USB-C Connector) ホワイト | モバイルバッテリー 5000mAh 軽量 小型 コンパクト【PowerIQ搭載/USB-C一体型】 iPhone 18 / 17 / 16 / 15 シリーズ/Switch 2対応",
+        "brand": "Anker",
+        "genre": "モバイルバッテリー",
+        "price": 2790,
+        "percent_off": 30
+      }
+    ]
+  },
+  "B0FJMD3Y45": {
+    "first_seen": "2026-09-27",
+    "first_seen_at": "2026-09-27T21:15:00+09:00",
+    "last_seen": "2027-01-01",
+    "title": "UGREEN 充電器 type-c 30W (2*USB-C+1*USB-A) 【PSE技術基準適合/PD3.0対応/30W急速充電/コンパクト】 | iPhone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPodsなどに対応（ブルー）",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2180
+  },
+  "B0BN5ZG2T8": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2027-01-01",
+    "title": "SwitchBot LEDシーリングライト プロ 12畳 Alexa - 天井 照明器具 無段階 調光調色 リモコン付き 5499lm 省エネ 節電 | スマートリモコン機能付き スマートライト タイマー ハブ機能付き 照明 室内灯 リビング 電球色 昼白色 昼光色 おしゃれ スイッチボット 防虫 防塵 2.4GHzWi-Fi Bluetoothに対応 取付簡単 5年保証 W2612250",
+    "percent_off": 35,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9737,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 15
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 9737,
+        "percent_off": 35
+      }
+    ]
+  },
+  "B0DRVPMT4T": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2027-01-01",
+    "title": "VITURE Pro Neckband ARグラス用XRストリーミングデバイス 12GB/256GB | VITURE ARグラスと組み合わせて、動画・リモートプレイ・マルチスクリーン・3D再生をスマホなしで楽しめるネックバンド型デバイス。",
+    "percent_off": 20,
+    "brand": "VITURE",
+    "genre": "XR・ARグラス",
+    "price": 47980,
+    "past": [
+      {
+        "first_seen": "2026-11-09",
+        "last_seen": "2026-12-07",
+        "title": "VITURE Pro Neckband ARグラス用XRストリーミングデバイス 12GB/256GB | VITURE ARグラスと組み合わせて、動画・リモートプレイ・マルチスクリーン・3D再生をスマホなしで楽しめるネックバンド型デバイス。",
+        "brand": "VITURE",
+        "genre": "XR・ARグラス",
+        "price": 47980,
+        "percent_off": 20
+      }
+    ]
+  },
+  "B0GCZMGP1T": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2027-01-01",
+    "title": "VITURE Luma Ultra AR/XRグラス VGP&BEST BUY受賞 フル6DoF対応 ARハンドジェスチャー 1500nit | 152型XRグラス 2D-3D変換対応 iPhone 15シリーズ以降（iPhone AirおよびiPhone eシリーズを除く）、DP出力Android、Mac/PC対応 PS5, Xbx, Switch/Switch 2は別売ドック必要",
+    "percent_off": 18,
+    "brand": "VITURE",
+    "genre": "XR・ARグラス",
+    "price": 73880,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "VITURE Luma Ultra AR/XRグラス VGP&BEST BUY受賞 フル6DoF対応 ARハンドジェスチャー 1500nit | 152型XRグラス 2D-3D変換対応 iPhone 15シリーズ以降（iPhone AirおよびiPhone eシリーズを除く）、DP出力Android、Mac/PC対応 PS5, Xbx, Switch/Switch 2は別売ドック必要",
+        "brand": "VITURE",
+        "genre": "XR・ARグラス",
+        "price": 73880,
+        "percent_off": 18
+      }
+    ]
+  },
   "B0F2F9L51W": {
     "first_seen": "2026-12-07",
     "first_seen_at": "2026-12-07T21:13:25+09:00",
@@ -2030,27 +2082,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3990
-  },
-  "B09Z68BVSK": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2027-01-01",
-    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-    "percent_off": 35,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4537,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 4537,
-        "percent_off": 35
-      }
-    ]
   },
   "B0F8VWZ2J6": {
     "first_seen": "2026-11-28",
@@ -2520,16 +2551,6 @@
       }
     ]
   },
-  "B0DPX7W84T": {
-    "first_seen": "2026-10-20",
-    "first_seen_at": "2026-10-20T15:15:01+09:00",
-    "last_seen": "2026-12-31",
-    "title": "Anker Soundcore Q30i ブラック (ワイヤレス ヘッドホン/ウルトラノイズキャンセリング) | （Bluetooth5.3 ワイヤレス ヘッドホン）【ウルトラノイズキャンセリング/外音取り込みモード/Bluetooth対応/ハイレゾ対応（AUX接続時） / 最大80時間音楽再生 / マイク内蔵/専用アプリ対応】",
-    "percent_off": 10,
-    "brand": "Soundcore",
-    "genre": "ワイヤレスイヤホン",
-    "price": 8990
-  },
   "B0FL2KNHYM": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T22:14:17+09:00",
@@ -2813,27 +2834,6 @@
         "brand": "Anker",
         "genre": "モバイルバッテリー",
         "price": 3990,
-        "percent_off": 20
-      }
-    ]
-  },
-  "B09KCF5Z79": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2026-12-31",
-    "title": "SwitchBot LED電球 スマートライト Alexa スマートホーム - スマート電球 E26 スイッチボット 調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTT イフト Siri SmartThings に対応(2個パック)",
-    "percent_off": 20,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 3024,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot LED電球 スマートライト Alexa スマートホーム - スマート電球 E26 スイッチボット 調光調色 広配光 800lm 60W形相当 電球色・昼白色対応 RGBCWマルチカラー 1600万色 間接照明 Google Home IFTTT イフト Siri SmartThings に対応(2個パック)",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 3024,
         "percent_off": 20
       }
     ]
