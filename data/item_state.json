@@ -819,6 +819,27 @@
     "genre": "充電器",
     "price": 3398
   },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
+  },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -923,32 +944,23 @@
       }
     ]
   },
-  "B0BN5ZG2T8": {
+  "B09Z68BVSK": {
     "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
     "last_seen": "2027-01-01",
-    "title": "SwitchBot LEDシーリングライト プロ 12畳 Alexa - 天井 照明器具 無段階 調光調色 リモコン付き 5499lm 省エネ 節電 | スマートリモコン機能付き スマートライト タイマー ハブ機能付き 照明 室内灯 リビング 電球色 昼白色 昼光色 おしゃれ スイッチボット 防虫 防塵 2.4GHzWi-Fi Bluetoothに対応 取付簡単 5年保証 W2612250",
+    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
     "percent_off": 35,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 9737,
+    "price": 4537,
     "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 15
-      },
       {
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
-        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
         "brand": "スイッチボット(SwitchBot)",
         "genre": "スマートホーム",
-        "price": 9737,
+        "price": 4537,
         "percent_off": 35
       }
     ]
@@ -1191,11 +1203,11 @@
     "genre": "スマートウォッチ",
     "price": 51082
   },
-  "B0F2HXTC8D": {
+  "B0F2HW8828": {
     "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "first_seen_at": "2026-12-03T20:13:26+09:00",
     "last_seen": "2027-01-01",
-    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "title": "GARMIN(ガーミン) vivoactive 6 Black/SlateフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
     "percent_off": 19,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
@@ -1690,6 +1702,27 @@
       }
     ]
   },
+  "B088P8QYWN": {
+    "first_seen": "2026-12-22",
+    "first_seen_at": "2026-12-22T01:13:55+09:00",
+    "last_seen": "2027-01-01",
+    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1150,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
+        "brand": "エレコム(ELECOM)",
+        "genre": "キーボード・マウス",
+        "price": 990,
+        "percent_off": 27
+      }
+    ]
+  },
   "B0FDQKRJJ3": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1814,6 +1847,46 @@
       }
     ]
   },
+  "B0BN5ZG2T8": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2027-01-01",
+    "title": "SwitchBot LEDシーリングライト プロ 12畳 Alexa - 天井 照明器具 無段階 調光調色 リモコン付き 5499lm 省エネ 節電 | スマートリモコン機能付き スマートライト タイマー ハブ機能付き 照明 室内灯 リビング 電球色 昼白色 昼光色 おしゃれ スイッチボット 防虫 防塵 2.4GHzWi-Fi Bluetoothに対応 取付簡単 5年保証 W2612250",
+    "percent_off": 35,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9737,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 15
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 9737,
+        "percent_off": 35
+      }
+    ]
+  },
+  "B0F2HXTC8D": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2027-01-01",
+    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 42986
+  },
   "B0C3ZC4QWG": {
     "first_seen": "2026-12-31",
     "first_seen_at": "2026-12-31T08:14:11+09:00",
@@ -1844,48 +1917,6 @@
     "brand": "UGREEN",
     "genre": "モバイルバッテリー",
     "price": 2980
-  },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2027-01-01",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
-  },
-  "B09Z68BVSK": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2027-01-01",
-    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-    "percent_off": 35,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4537,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 4537,
-        "percent_off": 35
-      }
-    ]
   },
   "B0CCJJGP6Y": {
     "first_seen": "2026-12-15",
@@ -2560,27 +2591,6 @@
     "brand": "Logicool(ロジクール)",
     "genre": "キーボード・マウス",
     "price": 6755
-  },
-  "B088P8QYWN": {
-    "first_seen": "2026-12-22",
-    "first_seen_at": "2026-12-22T01:13:55+09:00",
-    "last_seen": "2026-12-31",
-    "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1150,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "エレコム マウス ワイヤレス Mサイズ 5ボタン(戻る・進むボタン搭載) BlueLED 握りの極み ガンメタリック M-XGM10DBBK/EC",
-        "brand": "エレコム(ELECOM)",
-        "genre": "キーボード・マウス",
-        "price": 990,
-        "percent_off": 27
-      }
-    ]
   },
   "B0H33R37MZ": {
     "first_seen": "2026-12-31",
@@ -3814,16 +3824,6 @@
         "percent_off": 19
       }
     ]
-  },
-  "B0F2HW8828": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T20:13:26+09:00",
-    "last_seen": "2026-12-29",
-    "title": "GARMIN(ガーミン) vivoactive 6 Black/SlateフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 19,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 42985
   },
   "B0G2TXBSWJ": {
     "first_seen": "2026-11-13",
