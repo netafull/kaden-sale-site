@@ -102,16 +102,6 @@
     "genre": "Apple製品",
     "price": 4793
   },
-  "B0GJTXZHDX": {
-    "first_seen": "2026-08-07",
-    "first_seen_at": "2026-08-07T09:18:51+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Apple AirTag 4個入り(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
-    "percent_off": 12,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 16119
-  },
   "B0GQVFG3RD": {
     "first_seen": "2027-01-01",
     "first_seen_at": "2027-01-01T17:13:47+09:00",
@@ -275,6 +265,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 27800
+  },
+  "B0GJTXZHDX": {
+    "first_seen": "2026-08-07",
+    "first_seen_at": "2026-08-07T09:18:51+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Apple AirTag 4個入り(第2世代):紛失防止タグ、音で探せる、耐水 防塵 iPhone/iPad「探す」ネットワーク対応 | 探せる範囲が最大1.5 倍に広がった「正確な場所を見つける」機能搭載",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 17500
   },
   "B0HJB5CPZJ": {
     "first_seen": "2026-12-24",
@@ -766,27 +766,6 @@
       }
     ]
   },
-  "B0GBW6HF6Z": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T00:13:14+09:00",
-    "last_seen": "2027-01-02",
-    "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 7580,
-    "past": [
-      {
-        "first_seen": "2026-11-01",
-        "last_seen": "2026-11-19",
-        "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式PD3.0/PPS/QC4/SCP对应 新代GaNInfinity™芯片+UG独有Airpyra技术 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12系列 PSE认证",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5671,
-        "percent_off": 25
-      }
-    ]
-  },
   "B0DM8WZB8M": {
     "first_seen": "2026-12-29",
     "first_seen_at": "2026-12-29T22:13:58+09:00",
@@ -1273,11 +1252,11 @@
       }
     ]
   },
-  "B0FS1DRB32": {
-    "first_seen": "2027-01-01",
-    "first_seen_at": "2027-01-01T17:13:47+09:00",
+  "B0FS1DZL9N": {
+    "first_seen": "2027-01-02",
+    "first_seen_at": "2027-01-02T03:13:27+09:00",
     "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン)スマートウォッチInstinct Crossover AMOLED Sunburst/Cocoa AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト",
+    "title": "GARMIN(ガーミン)スマートウォッチInstinct Crossover AMOLED Charcoal Grey AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト",
     "percent_off": 15,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
@@ -1568,27 +1547,6 @@
       }
     ]
   },
-  "B08K2CHMWK": {
-    "first_seen": "2027-01-02",
-    "first_seen_at": "2027-01-02T01:14:15+09:00",
-    "last_seen": "2027-01-02",
-    "title": "ロジクール ワイヤレスキーボード K295GP 静音 耐水 キーボード 無線 Unifying K295 グラファイト 国内正規品 | 電池式（単4形乾電池x2）、電池寿命最大24ヶ月、Unifying USBレシーバー付属、テンキー、フルサイズ、8個のショートカットキー、windows10、Windows11以降、chromeOS、メーカー保証2年間",
-    "percent_off": 18,
-    "brand": "Logicool(ロジクール)",
-    "genre": "キーボード・マウス",
-    "price": 2709,
-    "past": [
-      {
-        "first_seen": "2026-08-04",
-        "last_seen": "2026-12-03",
-        "title": "ロジクール ワイヤレスキーボード K295GP 静音 耐水 キーボード 無線 Unifying K295 グラファイト 国内正規品 | 電池式（単4形乾電池x2）、電池寿命最大24ヶ月、Unifying USBレシーバー、テンキー、フルサイズ、8個のショートカットキー、windows10、Windows11以降、chromeOS",
-        "brand": "Logicool(ロジクール)",
-        "genre": "キーボード・マウス",
-        "price": 2709,
-        "percent_off": 18
-      }
-    ]
-  },
   "B07DVC25R2": {
     "first_seen": "2026-07-26",
     "first_seen_at": "2026-07-26T12:00:00+09:00",
@@ -1790,6 +1748,58 @@
         "genre": "エアフライヤー",
         "price": 17800,
         "percent_off": 28
+      }
+    ]
+  },
+  "B0GBW6HF6Z": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T00:13:14+09:00",
+    "last_seen": "2027-01-02",
+    "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式 新生代GaNInfinity™チップ＋UG独自Airpyra技術 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12シリーズ対応 PSE認証済",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 7580,
+    "past": [
+      {
+        "first_seen": "2026-11-01",
+        "last_seen": "2026-11-19",
+        "title": "UGREEN Air 急速充電器 100W Type-C 超薄型設計 2C1A 3ポート 当社比50%小型化 PD3.0/PPS/QC4/SCP対応 | USB-C*2和USB-A*1 折り畳み式PD3.0/PPS/QC4/SCP对应 新代GaNInfinity™芯片+UG独有Airpyra技术 MacBook/PC/iPad/iPhone18/17/16/15/14/13/12系列 PSE认证",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5671,
+        "percent_off": 25
+      }
+    ]
+  },
+  "B0FS1DRB32": {
+    "first_seen": "2027-01-01",
+    "first_seen_at": "2027-01-01T17:13:47+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン)スマートウォッチInstinct Crossover AMOLED Sunburst/Cocoa AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65191
+  },
+  "B08K2CHMWK": {
+    "first_seen": "2027-01-02",
+    "first_seen_at": "2027-01-02T01:14:15+09:00",
+    "last_seen": "2027-01-02",
+    "title": "ロジクール ワイヤレスキーボード K295GP 静音 耐水 キーボード 無線 Unifying K295 グラファイト 国内正規品 | 電池式（単4形乾電池x2）、電池寿命最大24ヶ月、Unifying USBレシーバー付属、テンキー、フルサイズ、8個のショートカットキー、windows10、Windows11以降、chromeOS、メーカー保証2年間",
+    "percent_off": 18,
+    "brand": "Logicool(ロジクール)",
+    "genre": "キーボード・マウス",
+    "price": 2709,
+    "past": [
+      {
+        "first_seen": "2026-08-04",
+        "last_seen": "2026-12-03",
+        "title": "ロジクール ワイヤレスキーボード K295GP 静音 耐水 キーボード 無線 Unifying K295 グラファイト 国内正規品 | 電池式（単4形乾電池x2）、電池寿命最大24ヶ月、Unifying USBレシーバー、テンキー、フルサイズ、8個のショートカットキー、windows10、Windows11以降、chromeOS",
+        "brand": "Logicool(ロジクール)",
+        "genre": "キーボード・マウス",
+        "price": 2709,
+        "percent_off": 18
       }
     ]
   },
