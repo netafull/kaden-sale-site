@@ -117,10 +117,10 @@
     "first_seen_at": "2026-12-03T09:13:39+09:00",
     "last_seen": "2027-01-01",
     "title": "Apple 2024 iMac 10 コア CPU、10 コア GPU の M4 チップ搭載オールインワンデスク トップコンピュータ: Apple Intelligence のために設計、24 インチ Retina ディスプレ イ、16GBユニファイドメモリ、512GBの SSD ストレージ、ボディと同じカラーのアクセサリ、iPhone や iPad との連係機能 - シルバー",
-    "percent_off": 12,
+    "percent_off": 10,
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
-    "price": 288057,
+    "price": 294604,
     "past": [
       {
         "first_seen": "2026-11-05",
@@ -778,16 +778,6 @@
       }
     ]
   },
-  "B0CM6BR4MR": {
-    "first_seen": "2026-11-25",
-    "first_seen_at": "2026-11-25T09:13:18+09:00",
-    "last_seen": "2027-01-01",
-    "title": "Anker MagGo Wireless Charger (Pad) ホワイト | 【Qi2対応 / マグネット式ワイヤレス充電器 / 15W】MagSafe対応 iPhone 16 / 15 / 14 / 13 シリーズ",
-    "percent_off": 15,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 3398
-  },
   "B0DG93MZCR": {
     "first_seen": "2026-07-27",
     "first_seen_at": "2026-07-27T12:00:00+09:00",
@@ -797,6 +787,16 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 2180
+  },
+  "B0CM6BR4MR": {
+    "first_seen": "2026-11-25",
+    "first_seen_at": "2026-11-25T09:13:18+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Anker MagGo Wireless Charger (Pad) ホワイト | 【Qi2対応 / マグネット式ワイヤレス充電器 / 15W】MagSafe対応 iPhone 16 / 15 / 14 / 13 シリーズ",
+    "percent_off": 15,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 3398
   },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
