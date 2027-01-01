@@ -552,6 +552,16 @@
       }
     ]
   },
+  "B0DZ1TGX6T": {
+    "first_seen": "2026-07-24",
+    "first_seen_at": "2026-07-24T12:00:00+09:00",
+    "last_seen": "2027-01-01",
+    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "モバイルバッテリー",
+    "price": 2980
+  },
   "B098SQSRRV": {
     "first_seen": "2026-07-31",
     "first_seen_at": "2026-07-31T12:00:00+09:00",
@@ -690,10 +700,10 @@
     "first_seen_at": "2027-01-01T01:13:07+09:00",
     "last_seen": "2027-01-01",
     "title": "【セット買い】【Amazon.co.jp限定】 パナソニック エネループ スタンダードモデル [最小容量2000mAh/くり返し回数600回] 単3形 充電池 4本パック BK-3MCD/4HA +【Amazon.co.jp限定】 パナソニック 単3形・単4形 USB入出力急速充電器 BQ-CC87LAM-K ブラック",
-    "percent_off": 21,
+    "percent_off": 22,
     "brand": "パナソニック(Panasonic)",
     "genre": "充電器",
-    "price": 5851
+    "price": 5829
   },
   "B0CM66LY5F": {
     "first_seen": "2026-10-17",
@@ -768,16 +778,6 @@
       }
     ]
   },
-  "B0DG93MZCR": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2027-01-01",
-    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 2180
-  },
   "B0CM6BR4MR": {
     "first_seen": "2026-11-25",
     "first_seen_at": "2026-11-25T09:13:18+09:00",
@@ -787,6 +787,16 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3398
+  },
+  "B0DG93MZCR": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2027-01-01",
+    "title": "UGREEN PD充電器 type-c 30W 2*USB-C+1*USB-A GaN PSE適合/PD3.0 タイプc充電器 GaNⅡ type c | iphone18/17/16/15/14/13/iPad/GalaxyS25-S10/Google Pixel/AirPods/タブレット その他各種機器対応などに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 2180
   },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
@@ -1275,15 +1285,15 @@
       }
     ]
   },
-  "B0GQZVG4MD": {
-    "first_seen": "2026-11-10",
-    "first_seen_at": "2026-11-10T15:15:03+09:00",
+  "B0FLYF8DDH": {
+    "first_seen": "2026-12-01",
+    "first_seen_at": "2026-12-01T14:13:19+09:00",
     "last_seen": "2027-01-01",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
     "percent_off": 25,
     "brand": "Meta",
     "genre": "XR・ARグラス",
-    "price": 66819
+    "price": 59400
   },
   "B0C9CS34KJ": {
     "first_seen": "2026-12-04",
@@ -1713,16 +1723,6 @@
       }
     ]
   },
-  "B07NDLQ5YY": {
-    "first_seen": "2026-12-24",
-    "first_seen_at": "2026-12-24T06:13:16+09:00",
-    "last_seen": "2027-01-01",
-    "title": "エレコム USB-A キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ホワイト TK-FDM106TXWH",
-    "percent_off": 15,
-    "brand": "エレコム(ELECOM)",
-    "genre": "キーボード・マウス",
-    "price": 1964
-  },
   "B0GJ97GNFT": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T00:13:17+09:00",
@@ -1816,6 +1816,26 @@
       }
     ]
   },
+  "B0GQZVG4MD": {
+    "first_seen": "2026-11-10",
+    "first_seen_at": "2026-11-10T15:15:03+09:00",
+    "last_seen": "2027-01-01",
+    "title": "Ray-Ban Meta スマートグラス WAYFARER 調光レンズ IPX4防水トランスP.グレー/サファイア 50mm 0RW4012",
+    "percent_off": 25,
+    "brand": "Meta",
+    "genre": "XR・ARグラス",
+    "price": 66819
+  },
+  "B07NDLQ5YY": {
+    "first_seen": "2026-12-24",
+    "first_seen_at": "2026-12-24T06:13:16+09:00",
+    "last_seen": "2027-01-01",
+    "title": "エレコム USB-A キーボード ワイヤレス (レシーバー付属) メンブレン フルキーボード ホワイト TK-FDM106TXWH",
+    "percent_off": 15,
+    "brand": "エレコム(ELECOM)",
+    "genre": "キーボード・マウス",
+    "price": 1964
+  },
   "B0DLGJCTPK": {
     "first_seen": "2026-11-30",
     "first_seen_at": "2026-11-30T21:13:11+09:00",
@@ -1825,16 +1845,6 @@
     "brand": "Soundcore",
     "genre": "ワイヤレスイヤホン",
     "price": 15324
-  },
-  "B0DZ1TGX6T": {
-    "first_seen": "2026-07-24",
-    "first_seen_at": "2026-07-24T12:00:00+09:00",
-    "last_seen": "2027-01-01",
-    "title": "UGREEN Zapix【小型・軽量／10000mAh／USB－C＆USB－A／PD20W／2台同時充電】モバイルバッテリー 灰色 PB507 | 急速充電／小電流モード／残量パーセント表示／コンパクト／PSE技術基準適合 iPhone18/Android/iPad 各種 USB-C 機器に対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "モバイルバッテリー",
-    "price": 2980
   },
   "B0FH29S7QN": {
     "first_seen": "2026-12-28",
@@ -2551,16 +2561,6 @@
         "percent_off": 20
       }
     ]
-  },
-  "B0FLYF8DDH": {
-    "first_seen": "2026-12-01",
-    "first_seen_at": "2026-12-01T14:13:19+09:00",
-    "last_seen": "2026-12-31",
-    "title": "Ray-Ban Meta スマートグラス WAYFARER 偏光レンズ IPX4防水マットブラック / グラファイト 53mm 0RW4012",
-    "percent_off": 25,
-    "brand": "Meta",
-    "genre": "XR・ARグラス",
-    "price": 59400
   },
   "B08TGXBGPG": {
     "first_seen": "2026-12-24",
