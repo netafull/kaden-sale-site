@@ -9,27 +9,6 @@
     "genre": "Apple製品",
     "price": 5181
   },
-  "B0FQFLWSWZ": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T06:14:06+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Apple iPhone Air 256GB (SIMフリー) - スペースブラック | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
-    "percent_off": 21,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 149800,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
-        "brand": "Apple(アップル)",
-        "genre": "Apple製品",
-        "price": 145900,
-        "percent_off": 23
-      }
-    ]
-  },
   "B0FQG1QPLW": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T01:13:59+09:00",
@@ -44,6 +23,27 @@
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
         "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スカイブルー",
+        "brand": "Apple(アップル)",
+        "genre": "Apple製品",
+        "price": 145900,
+        "percent_off": 23
+      }
+    ]
+  },
+  "B0FQFLWSWZ": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T06:14:06+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Apple iPhone Air 256GB (SIMフリー) - スペースブラック | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー",
+    "percent_off": 21,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 149800,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "Apple iPhone Air 256GB (SIMフリー) | 最大120HzのProMotionを採用した6.5インチディスプレイ、パワフルなA19 Proチップ、センターフレームフロントカメラ、一日中使えるバッテリー；スペースブラック",
         "brand": "Apple(アップル)",
         "genre": "Apple製品",
         "price": 145900,
@@ -143,16 +143,6 @@
       }
     ]
   },
-  "B0BJN7ZJF6": {
-    "first_seen": "2026-09-11",
-    "first_seen_at": "2026-09-11T22:14:45+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Apple iPad(A16と第10世代)用Magic Keyboard Folio - 日本語",
-    "percent_off": 8,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 43232
-  },
   "B0DL6PS74M": {
     "first_seen": "2026-12-03",
     "first_seen_at": "2026-12-03T09:13:39+09:00",
@@ -215,16 +205,6 @@
       }
     ]
   },
-  "B0FWDBWC7F": {
-    "first_seen": "2026-10-22",
-    "first_seen_at": "2026-10-22T00:16:22+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Apple 13インチiPad Air (M4) 用Magic Keyboard - 日本語 - ブラック",
-    "percent_off": 5,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 51919
-  },
   "B0HJB1CR9Q": {
     "first_seen": "2026-11-27",
     "first_seen_at": "2026-11-27T00:13:28+09:00",
@@ -234,6 +214,16 @@
     "brand": "Apple(アップル)",
     "genre": "Apple製品",
     "price": 41800
+  },
+  "B0FWDBWC7F": {
+    "first_seen": "2026-10-22",
+    "first_seen_at": "2026-10-22T00:16:22+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Apple 13インチiPad Air (M4) 用Magic Keyboard - 日本語 - ブラック",
+    "percent_off": 5,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 51919
   },
   "B0FWDZRZK1": {
     "first_seen": "2026-12-30",
@@ -276,6 +266,16 @@
     "genre": "Apple製品",
     "price": 247749
   },
+  "B0HJB2HN1R": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T04:13:30+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Apple AirPods 5ワイヤレスイヤーバッド ワイヤレス充電ケース付き | Bluetoothヘッドフォン、アクティブノイズキャンセリング、パーソナライズされた空間オーディオ、ライブ翻訳、USB-C充電ケース、H2チップ",
+    "percent_off": null,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 27800
+  },
   "B0HJB5CPZJ": {
     "first_seen": "2026-12-24",
     "first_seen_at": "2026-12-24T06:13:16+09:00",
@@ -306,16 +306,6 @@
         "percent_off": 5
       }
     ]
-  },
-  "B0HJB2HN1R": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T04:13:30+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Apple AirPods 5ワイヤレスイヤーバッド ワイヤレス充電ケース付き | Bluetoothヘッドフォン、アクティブノイズキャンセリング、パーソナライズされた空間オーディオ、ライブ翻訳、USB-C充電ケース、H2チップ",
-    "percent_off": null,
-    "brand": "Apple(アップル)",
-    "genre": "Apple製品",
-    "price": 27800
   },
   "B0DLGJCTPK": {
     "first_seen": "2026-11-30",
@@ -632,6 +622,16 @@
     "genre": "充電器",
     "price": 5480
   },
+  "B091BGMKYS": {
+    "first_seen": "2026-07-27",
+    "first_seen_at": "2026-07-27T12:00:00+09:00",
+    "last_seen": "2027-01-02",
+    "title": "UGREEN Nexode 65W 急速 充電器 最大65W出力 USB-C *2とUSB-A*1 PD3.0/PPS 5A/QC3.0 | 折り畳み式 GaNII iPhone18 Pro/Pro Max/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術[2022レッド・ドット・デザイン賞]",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 4380
+  },
   "B0B2QR8HN9": {
     "first_seen": "2026-08-09",
     "first_seen_at": "2026-08-09T19:54:50+09:00",
@@ -672,36 +672,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 8880
-  },
-  "B0DNT9Z2HS": {
-    "first_seen": "2027-01-02",
-    "first_seen_at": "2027-01-02T01:14:15+09:00",
-    "last_seen": "2027-01-02",
-    "title": "UGREEN 100W GaN 卓上急速充電器 (4*USB-C+2*USB-A) コンパクト【PSE技術基準適合/PD3.0/QC4.0/PPS対応】 複数台同時充電 iPhone17/16/15/14/13/Xperia/Pixel Pro/iPad/ノートPC MacBook Pro/Airなどに対応",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 7480,
-    "past": [
-      {
-        "first_seen": "2026-07-27",
-        "last_seen": "2026-11-15",
-        "title": "UGREEN 100W GaN 卓上急速充電器 (4*USB-C+2*USB-A) コンパクト【PSE技術基準適合/PD3.0/QC4.0/PPS対応】 複数台同時充電 iPhone17/16/15/14/13/Xperia/Pixel Pro/iPad/ノートPC MacBook Pro/Airなどに対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5290,
-        "percent_off": 27
-      },
-      {
-        "first_seen": "2026-11-30",
-        "last_seen": "2026-12-18",
-        "title": "UGREEN 100W GaN 卓上急速充電器 (4*USB-C+2*USB-A) コンパクト【PSE技術基準適合/PD3.0/QC4.0/PPS対応】 複数台同時充電 iPhone17/16/15/14/13/Xperia/Pixel Pro/iPad/ノートPC MacBook Pro/Airなどに対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 5235,
-        "percent_off": 28
-      }
-    ]
   },
   "B0CD1NVW7R": {
     "first_seen": "2026-12-22",
@@ -772,27 +742,6 @@
         "genre": null,
         "price": null,
         "percent_off": null
-      }
-    ]
-  },
-  "B0FH29S7QN": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T21:13:28+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 17,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 12905,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-01",
-        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 10879,
-        "percent_off": 33
       }
     ]
   },
@@ -879,26 +828,15 @@
     "genre": "充電器",
     "price": 3398
   },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
+  "B0FK4JGDPG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T06:13:27+09:00",
     "last_seen": "2027-01-02",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
     "percent_off": 14,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
+    "price": 13804
   },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
@@ -920,6 +858,16 @@
         "percent_off": 31
       }
     ]
+  },
+  "B0H8DQC566": {
+    "first_seen": "2026-12-29",
+    "first_seen_at": "2026-12-29T23:13:10+09:00",
+    "last_seen": "2027-01-02",
+    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE128G (× 5)",
+    "percent_off": 25,
+    "brand": "KIOXIA",
+    "genre": "SSD・メモリーカード",
+    "price": 17905
   },
   "B0F9WJLW45": {
     "first_seen": "2027-01-01",
@@ -1004,32 +952,23 @@
       }
     ]
   },
-  "B0BN5ZG2T8": {
+  "B09Z68BVSK": {
     "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
     "last_seen": "2027-01-02",
-    "title": "SwitchBot LEDシーリングライト プロ 12畳 Alexa - 天井 照明器具 無段階 調光調色 リモコン付き 5499lm 省エネ 節電 | スマートリモコン機能付き スマートライト タイマー ハブ機能付き 照明 室内灯 リビング 電球色 昼白色 昼光色 おしゃれ スイッチボット 防虫 防塵 2.4GHzWi-Fi Bluetoothに対応 取付簡単 5年保証 W2612250",
+    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
     "percent_off": 35,
     "brand": "スイッチボット(SwitchBot)",
     "genre": "スマートホーム",
-    "price": 9737,
+    "price": 4537,
     "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 15
-      },
       {
         "first_seen": "2026-11-27",
         "last_seen": "2026-12-07",
-        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
         "brand": "スイッチボット(SwitchBot)",
         "genre": "スマートホーム",
-        "price": 9737,
+        "price": 4537,
         "percent_off": 35
       }
     ]
@@ -1212,27 +1151,6 @@
       }
     ]
   },
-  "B0DBLVH7GX": {
-    "first_seen": "2026-12-27",
-    "first_seen_at": "2026-12-27T22:13:31+09:00",
-    "last_seen": "2027-01-02",
-    "title": "SwitchBot LED テープライト2 間接照明 SMD5050 - 高輝度 RGB 1600万色 マルチカラー 調光調色 5m 切断可 | Alexa Google Home Siriに対応 PUコーティング ハロウィン クリスマス パーティー 飾り Wi-Fi・Bluetooth",
-    "percent_off": 15,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4233,
-    "past": [
-      {
-        "first_seen": "2026-11-05",
-        "last_seen": "2026-11-12",
-        "title": "【2024年モデル】SwitchBot LED テープライト2 Alexa 間接照明 - SMD5050 高輝度 RGB 1600万色 マルチカラー 調光調色 Wi-Fi・Bluetooth 5m 切断可能 PUコーティング Google Home Siriに対応 ハロウィン クリスマス パーティー 飾り",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 15
-      }
-    ]
-  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -1253,15 +1171,15 @@
     "genre": "スマートウォッチ",
     "price": 8414
   },
-  "B0HF4S4TWD": {
-    "first_seen": "2027-01-02",
-    "first_seen_at": "2027-01-02T01:14:15+09:00",
+  "B0HF4M4B69": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T15:13:02+09:00",
     "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Pebble Gray",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
     "percent_off": 27,
     "brand": "ガーミン(GARMIN)",
     "genre": "スマートウォッチ",
-    "price": 6000
+    "price": 7200
   },
   "B0BWF162WJ": {
     "first_seen": "2026-09-21",
@@ -1875,6 +1793,149 @@
       }
     ]
   },
+  "B0BJN7ZJF6": {
+    "first_seen": "2026-09-11",
+    "first_seen_at": "2026-09-11T22:14:45+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Apple iPad(A16と第10世代)用Magic Keyboard Folio - 日本語",
+    "percent_off": 8,
+    "brand": "Apple(アップル)",
+    "genre": "Apple製品",
+    "price": 43232
+  },
+  "B0DNT9Z2HS": {
+    "first_seen": "2027-01-02",
+    "first_seen_at": "2027-01-02T01:14:15+09:00",
+    "last_seen": "2027-01-02",
+    "title": "UGREEN 100W GaN 卓上急速充電器 (4*USB-C+2*USB-A) コンパクト【PSE技術基準適合/PD3.0/QC4.0/PPS対応】 複数台同時充電 iPhone17/16/15/14/13/Xperia/Pixel Pro/iPad/ノートPC MacBook Pro/Airなどに対応",
+    "percent_off": null,
+    "brand": "UGREEN",
+    "genre": "充電器",
+    "price": 7480,
+    "past": [
+      {
+        "first_seen": "2026-07-27",
+        "last_seen": "2026-11-15",
+        "title": "UGREEN 100W GaN 卓上急速充電器 (4*USB-C+2*USB-A) コンパクト【PSE技術基準適合/PD3.0/QC4.0/PPS対応】 複数台同時充電 iPhone17/16/15/14/13/Xperia/Pixel Pro/iPad/ノートPC MacBook Pro/Airなどに対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5290,
+        "percent_off": 27
+      },
+      {
+        "first_seen": "2026-11-30",
+        "last_seen": "2026-12-18",
+        "title": "UGREEN 100W GaN 卓上急速充電器 (4*USB-C+2*USB-A) コンパクト【PSE技術基準適合/PD3.0/QC4.0/PPS対応】 複数台同時充電 iPhone17/16/15/14/13/Xperia/Pixel Pro/iPad/ノートPC MacBook Pro/Airなどに対応",
+        "brand": "UGREEN",
+        "genre": "充電器",
+        "price": 5235,
+        "percent_off": 28
+      }
+    ]
+  },
+  "B0FH29S7QN": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T21:13:28+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+    "percent_off": 17,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 12905,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-01",
+        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 10879,
+        "percent_off": 33
+      }
+    ]
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0BN5ZG2T8": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T21:13:13+09:00",
+    "last_seen": "2027-01-02",
+    "title": "SwitchBot LEDシーリングライト プロ 12畳 Alexa - 天井 照明器具 無段階 調光調色 リモコン付き 5499lm 省エネ 節電 | スマートリモコン機能付き スマートライト タイマー ハブ機能付き 照明 室内灯 リビング 電球色 昼白色 昼光色 おしゃれ スイッチボット 防虫 防塵 2.4GHzWi-Fi Bluetoothに対応 取付簡単 5年保証 W2612250",
+    "percent_off": 35,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 9737,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 15
+      },
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "SwitchBot LEDシーリングライトプロ 12畳 リモコン付き - 無段階 調光調色 スイッチボット 天井 照明器具 5499lm | スマートリモコン機能付き ハブ機能付き 電球色 昼白色 昼光色 取付簡単 防虫 防塵 省エネ 節電対策 2.4GHzWi-Fi Bluetoothに対応 5年保証 W2612250",
+        "brand": "スイッチボット(SwitchBot)",
+        "genre": "スマートホーム",
+        "price": 9737,
+        "percent_off": 35
+      }
+    ]
+  },
+  "B0DBLVH7GX": {
+    "first_seen": "2026-12-27",
+    "first_seen_at": "2026-12-27T22:13:31+09:00",
+    "last_seen": "2027-01-02",
+    "title": "SwitchBot LED テープライト2 間接照明 SMD5050 - 高輝度 RGB 1600万色 マルチカラー 調光調色 5m 切断可 | Alexa Google Home Siriに対応 PUコーティング ハロウィン クリスマス パーティー 飾り Wi-Fi・Bluetooth",
+    "percent_off": 15,
+    "brand": "スイッチボット(SwitchBot)",
+    "genre": "スマートホーム",
+    "price": 4233,
+    "past": [
+      {
+        "first_seen": "2026-11-05",
+        "last_seen": "2026-11-12",
+        "title": "【2024年モデル】SwitchBot LED テープライト2 Alexa 間接照明 - SMD5050 高輝度 RGB 1600万色 マルチカラー 調光調色 Wi-Fi・Bluetooth 5m 切断可能 PUコーティング Google Home Siriに対応 ハロウィン クリスマス パーティー 飾り",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0HF4S4TWD": {
+    "first_seen": "2027-01-02",
+    "first_seen_at": "2027-01-02T01:14:15+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Pebble Gray",
+    "percent_off": 27,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 6000
+  },
   "B0C3GTMX5M": {
     "first_seen": "2026-12-06",
     "first_seen_at": "2026-12-06T14:13:27+09:00",
@@ -1927,37 +1988,6 @@
     "genre": "充電器",
     "price": 6490
   },
-  "B0FK4JGDPG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T06:13:27+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 13804
-  },
-  "B09Z68BVSK": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
-    "last_seen": "2027-01-02",
-    "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | スマートライト アレクサ対応 室内灯 防虫 防塵 タイマー設定 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-    "percent_off": 35,
-    "brand": "スイッチボット(SwitchBot)",
-    "genre": "スマートホーム",
-    "price": 4537,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "SwitchBot LEDシーリングライト 6畳 Alexa 無段階 - 調光調色 天井 照明器具 3500lm リモコン付き 取付簡単 省エネ | アレクサ 防虫 防塵 ハブ機能付き スイッチボット 電球色 昼白色 昼光色 2.4GHzWi-Fi Bluetoothに対応 節電対策 5年保証 W2612230",
-        "brand": "スイッチボット(SwitchBot)",
-        "genre": "スマートホーム",
-        "price": 4537,
-        "percent_off": 35
-      }
-    ]
-  },
   "B0FB3L8M3Y": {
     "first_seen": "2027-01-01",
     "first_seen_at": "2027-01-01T22:13:32+09:00",
@@ -1978,16 +2008,6 @@
         "percent_off": 15
       }
     ]
-  },
-  "B0HF4M4B69": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T15:13:02+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
-    "percent_off": 27,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 7200
   },
   "B0F9L8D3CL": {
     "first_seen": "2027-01-01",
@@ -2254,16 +2274,6 @@
     "brand": "CIO",
     "genre": "充電器",
     "price": 6688
-  },
-  "B091BGMKYS": {
-    "first_seen": "2026-07-27",
-    "first_seen_at": "2026-07-27T12:00:00+09:00",
-    "last_seen": "2027-01-01",
-    "title": "UGREEN Nexode 65W 急速 充電器 最大65W出力 USB-C *2とUSB-A*1 PD3.0/PPS 5A/QC3.0 | 折り畳み式 GaNII iPhone18 Pro/Pro Max/17/16/15/14/MacBook/iPad/Galaxy/Android/その他USB-Cデバイス PSE技術[2022レッド・ドット・デザイン賞]",
-    "percent_off": null,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 4380
   },
   "B0CYZ52VPX": {
     "first_seen": "2026-12-30",
@@ -3873,16 +3883,6 @@
         "percent_off": 8
       }
     ]
-  },
-  "B0H8DQC566": {
-    "first_seen": "2026-12-29",
-    "first_seen_at": "2026-12-29T23:13:10+09:00",
-    "last_seen": "2026-12-30",
-    "title": "KIOXIA(キオクシア) 旧東芝メモリ microSD 128GB EXCERIA PLUS UHS-I U3 V30 Class10 Nintendo Switch動作確認済 microSDXC 最大読出100MB/s 最大書込60MB/s 4K対応 国内サポート正規品 メーカー保証5年 KLMPAE128G (× 5)",
-    "percent_off": 25,
-    "brand": "KIOXIA",
-    "genre": "SSD・メモリーカード",
-    "price": 17905
   },
   "B0GQWKGNFD": {
     "first_seen": "2026-12-22",

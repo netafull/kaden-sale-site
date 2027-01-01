@@ -794,8 +794,8 @@
    "members": {
     "B0BJN7ZJF6": {
      "last_seen": "2027-01-02",
-     "pct": 8,
-     "points_pct": 1
+     "pct": null,
+     "points_pct": null
     }
    },
    "no_variations": false,
@@ -3400,10 +3400,10 @@
    },
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載15インチノートブッ",
-   "last_sweep_at": "2027-01-01T19:07:13+09:00",
+   "last_sweep_at": "2027-01-02T02:07:12+09:00",
    "members": {
     "B0GR1JD976": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -3413,17 +3413,17 @@
      "points_pct": 1
     },
     "B0GR1K6TPF": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 2
     },
     "B0GR1PRMDS": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1Q5WHT": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -3433,12 +3433,12 @@
      "points_pct": 1
     },
     "B0GR1SSMXT": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 2
     },
     "B0GR1W6K3P": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -3453,7 +3453,7 @@
      "points_pct": 0
     },
     "B0GRTQ1GSS": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 2,
      "points_pct": 0
     },
@@ -3468,12 +3468,12 @@
      "points_pct": null
     },
     "B0GRTVRZWP": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 2,
      "points_pct": 0
     },
     "B0GRTZH3X2": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 2,
      "points_pct": 0
     },
@@ -3491,25 +3491,25 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple 2026 MacBook Air M5チップ搭載13インチノートブッ",
-   "last_sweep_at": "2027-01-01T19:07:13+09:00",
+   "last_sweep_at": "2027-01-02T02:07:12+09:00",
    "members": {
     "B0GR1LGT2H": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1LSZ8D": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1PWX8D": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1PZQ8G": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -3519,7 +3519,7 @@
      "points_pct": 0
     },
     "B0GR1QWF2V": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -3529,22 +3529,22 @@
      "points_pct": 1
     },
     "B0GR1RYD3C": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1T11D6": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1TB3TP": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0GR1VMZRD": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -3569,7 +3569,7 @@
      "points_pct": 0
     },
     "B0GRTPBBM9": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 2,
      "points_pct": 0
     },
@@ -3579,12 +3579,12 @@
      "points_pct": 0
     },
     "B0GRTQB52X": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 2,
      "points_pct": 0
     },
     "B0GRTSHX6G": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 2,
      "points_pct": 0
     },
@@ -4589,15 +4589,15 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone 18 Pro (256 GB) - シルバー",
-   "last_sweep_at": "2027-01-01T19:07:13+09:00",
+   "last_sweep_at": "2027-01-02T02:07:12+09:00",
    "members": {
     "B0HJ9TVNN6": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
     "B0HJ9VQ6Q8": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -4612,7 +4612,7 @@
      "points_pct": null
     },
     "B0HJ9ZN22R": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -4622,7 +4622,7 @@
      "points_pct": 1
     },
     "B0HJB462SW": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
@@ -4632,27 +4632,27 @@
      "points_pct": 1
     },
     "B0HJB93DHZ": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0HJB994T4": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0HJBCWLXC": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 1
     },
     "B0HM6LJMW7": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM6LQKYR": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4662,12 +4662,12 @@
      "points_pct": null
     },
     "B0HM6RR2PV": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM6TLPKR": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4677,12 +4677,12 @@
      "points_pct": null
     },
     "B0HM6TTHV9": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM6X41C1": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4692,12 +4692,12 @@
      "points_pct": 0
     },
     "B0HM6XGT9X": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM6XH7CB": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4707,7 +4707,7 @@
      "points_pct": 0
     },
     "B0HM6Z8SY8": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4722,7 +4722,7 @@
      "points_pct": 0
     },
     "B0HM6ZSLCR": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4737,12 +4737,12 @@
      "points_pct": 0
     },
     "B0HM745G5F": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM7465H9": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
@@ -4765,35 +4765,35 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "Apple iPhone Duo (256 GB) - スターホワイト | 7.",
-   "last_sweep_at": "2027-01-01T19:07:13+09:00",
+   "last_sweep_at": "2027-01-02T02:07:12+09:00",
    "members": {
     "B0HJ9S8FF9": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
     "B0HJB2HWSS": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
     "B0HJB5B189": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
     "B0HJB5K4JC": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
     "B0HJB7MNNX": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
     "B0HJBHQMR4": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": null,
      "points_pct": null
     },
@@ -4816,7 +4816,7 @@
    "aliases": {},
    "genre": "Apple製品",
    "label": "ワイヤレス充電ケース付きApple AirPods 5ワイヤレスイヤーバッド",
-   "last_sweep_at": "2027-01-01T19:07:13+09:00",
+   "last_sweep_at": "2027-01-02T02:07:12+09:00",
    "members": {
     "B0HJ9VNBZ8": {
      "last_seen": "2027-01-02",
@@ -4829,12 +4829,12 @@
      "points_pct": 5
     },
     "B0HM6ZLSD1": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     },
     "B0HM77ZVRC": {
-     "last_seen": "2027-01-01",
+     "last_seen": "2027-01-02",
      "pct": 0,
      "points_pct": 0
     }
