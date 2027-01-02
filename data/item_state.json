@@ -557,10 +557,10 @@
     "first_seen_at": "2026-11-21T00:15:28+09:00",
     "last_seen": "2027-01-02",
     "title": "Anker Power Bank (25000mAh, Built-In & 巻取り式USB-Cケーブル) ブラック PC充電に最適な大容量 | モバイルバッテリー 大容量/PD対応/PSE技術基準適合/機内持ち込み可/ 165W出力/ 一体型ケーブル MacBook Windows PC iPad Pro iPhone 18 / 17 / 16 / 15 Galaxy Android対応",
-    "percent_off": 17,
+    "percent_off": 16,
     "brand": "Anker",
     "genre": "モバイルバッテリー",
-    "price": 15000
+    "price": 15200
   },
   "B0DZ1TGX6T": {
     "first_seen": "2026-07-24",
@@ -692,7 +692,7 @@
     "percent_off": 22,
     "brand": "パナソニック(Panasonic)",
     "genre": "充電器",
-    "price": 5792
+    "price": 5793
   },
   "B0FJS3P8NT": {
     "first_seen": "2026-12-19",
@@ -743,27 +743,6 @@
         "genre": null,
         "price": null,
         "percent_off": null
-      }
-    ]
-  },
-  "B0FH29S7QN": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T21:13:28+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 17,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 12905,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-01",
-        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 10879,
-        "percent_off": 33
       }
     ]
   },
@@ -829,26 +808,15 @@
     "genre": "充電器",
     "price": 3398
   },
-  "B0CWN59C9H": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T00:13:17+09:00",
+  "B0FK4JGDPG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T06:13:27+09:00",
     "last_seen": "2027-01-02",
-    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
     "percent_off": 14,
     "brand": "Belkin",
     "genre": "充電器",
-    "price": 1881,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-12-07",
-        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
-        "brand": "Belkin",
-        "genre": "充電器",
-        "price": 1850,
-        "percent_off": 15
-      }
-    ]
+    "price": 13804
   },
   "B08P45YTTL": {
     "first_seen": "2026-12-25",
@@ -1764,6 +1732,27 @@
       }
     ]
   },
+  "B0F8F5QC82": {
+    "first_seen": "2027-01-01",
+    "first_seen_at": "2027-01-01T00:13:46+09:00",
+    "last_seen": "2027-01-02",
+    "title": "BRUNO ブルーノ エアフライヤー ガラスエアフライヤー ノンフライヤー フライヤー 家庭用 油なし 卓上 アジフライ 自宅用 ガラス 温度調節 コンパクト 一人暮らし ノンオイル ヘルシー カロリーオフ 油分カット 揚げ物 温め直し 簡単収納 レシピ アイボリー レシピ付き BOE122-IV",
+    "percent_off": 25,
+    "brand": "BRUNO",
+    "genre": "エアフライヤー",
+    "price": 10713,
+    "past": [
+      {
+        "first_seen": "2026-11-08",
+        "last_seen": "2026-11-21",
+        "title": "BRUNO ブルーノ エアフライヤー ガラスエアフライヤー ノンフライヤー フライヤー 家庭用 油なし 卓上 アジフライ 自宅用 ガラス 温度調節 コンパクト 一人暮らし ノンオイル ヘルシー カロリーオフ 油分カット 揚げ物 温め直し 簡単収納 レシピ アイボリー レシピ付き BOE122-IV",
+        "brand": "BRUNO",
+        "genre": "エアフライヤー",
+        "price": 12000,
+        "percent_off": 16
+      }
+    ]
+  },
   "B0D16ZYVPN": {
     "first_seen": "2026-11-28",
     "first_seen_at": "2026-11-28T20:13:29+09:00",
@@ -1782,6 +1771,48 @@
         "genre": null,
         "price": null,
         "percent_off": 18
+      }
+    ]
+  },
+  "B0FH29S7QN": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T21:13:28+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+    "percent_off": 17,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 12905,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-01",
+        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 10879,
+        "percent_off": 33
+      }
+    ]
+  },
+  "B0CWN59C9H": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T00:13:17+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 1881,
+    "past": [
+      {
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-12-07",
+        "title": "Belkin カーチャージャー 30W USB-C 車載充電器 PD/PPS対応 急速充電 ブラック | USB-C最大30W出力、PD/PPS対応、急速充電対応、iPhone 18シリーズ以下・iPad・Android対応、USB-IF認証、2年保証・最大2,500米ドルCEW",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 1850,
+        "percent_off": 15
       }
     ]
   },
@@ -2016,16 +2047,6 @@
         "percent_off": 31
       }
     ]
-  },
-  "B0FK4JGDPG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T06:13:27+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 13804
   },
   "B0HF4S4TWD": {
     "first_seen": "2027-01-02",
@@ -2659,27 +2680,6 @@
         "genre": "ワイヤレスイヤホン",
         "price": 12900,
         "percent_off": 27
-      }
-    ]
-  },
-  "B0F8F5QC82": {
-    "first_seen": "2027-01-01",
-    "first_seen_at": "2027-01-01T00:13:46+09:00",
-    "last_seen": "2027-01-01",
-    "title": "BRUNO ブルーノ エアフライヤー ガラスエアフライヤー ノンフライヤー フライヤー 家庭用 油なし 卓上 アジフライ 自宅用 ガラス 温度調節 コンパクト 一人暮らし ノンオイル ヘルシー カロリーオフ 油分カット 揚げ物 温め直し 簡単収納 レシピ アイボリー レシピ付き BOE122-IV",
-    "percent_off": 25,
-    "brand": "BRUNO",
-    "genre": "エアフライヤー",
-    "price": 10713,
-    "past": [
-      {
-        "first_seen": "2026-11-08",
-        "last_seen": "2026-11-21",
-        "title": "BRUNO ブルーノ エアフライヤー ガラスエアフライヤー ノンフライヤー フライヤー 家庭用 油なし 卓上 アジフライ 自宅用 ガラス 温度調節 コンパクト 一人暮らし ノンオイル ヘルシー カロリーオフ 油分カット 揚げ物 温め直し 簡単収納 レシピ アイボリー レシピ付き BOE122-IV",
-        "brand": "BRUNO",
-        "genre": "エアフライヤー",
-        "price": 12000,
-        "percent_off": 16
       }
     ]
   },
