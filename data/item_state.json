@@ -683,6 +683,16 @@
     "genre": "充電器",
     "price": 8880
   },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 充電器 急速充電 USB Type-C | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
   "B0CD1NVW7R": {
     "first_seen": "2026-12-22",
     "first_seen_at": "2026-12-22T23:14:10+09:00",
@@ -1192,16 +1202,6 @@
       }
     ]
   },
-  "B0BWF4JPWS": {
-    "first_seen": "2026-10-22",
-    "first_seen_at": "2026-10-22T13:15:00+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music Aqua 【日本正規品】",
-    "percent_off": 31,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 43418
-  },
   "B0DQ7MJ8P3": {
     "first_seen": "2026-08-22",
     "first_seen_at": "2026-08-22T00:50:58+09:00",
@@ -1221,118 +1221,6 @@
     "brand": "HUAWEI(ファーウェイ)",
     "genre": "スマートウォッチ",
     "price": 8414
-  },
-  "B0HF4M4B69": {
-    "first_seen": "2026-12-14",
-    "first_seen_at": "2026-12-14T15:13:02+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
-    "percent_off": 27,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 7200
-  },
-  "B0BWF162WJ": {
-    "first_seen": "2026-09-21",
-    "first_seen_at": "2026-09-21T17:14:46+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
-    "percent_off": 23,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 65000
-  },
-  "B0F9LB5PQF": {
-    "first_seen": "2026-12-07",
-    "first_seen_at": "2026-12-07T00:13:37+09:00",
-    "last_seen": "2027-01-02",
-    "title": "【Forerunner265後継モデル】GARMIN(ガーミン) GPSランニングウォッチ Forerunner 570 47mm Black 【ロングバッテリー/超軽量/高精度GPS/色鮮やかなAMOLEDタッチディスプレイ/スピーカー＆マイク内蔵/ボイスコントロール/睡眠スコア・Body Battery計測/Music保存機能 有・無/Android/iOS対応/Suica機能搭載/防水】",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 63674
-  },
-  "B0F2HXTC8D": {
-    "first_seen": "2026-12-03",
-    "first_seen_at": "2026-12-03T22:14:13+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
-    "percent_off": 19,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 42986
-  },
-  "B0FS1DGRML": {
-    "first_seen": "2026-12-02",
-    "first_seen_at": "2026-12-02T12:13:15+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 66187,
-    "past": [
-      {
-        "first_seen": "2026-10-25",
-        "last_seen": "2026-11-16",
-        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
-        "brand": "ガーミン(GARMIN)",
-        "genre": "スマートウォッチ",
-        "price": 64972,
-        "percent_off": 19
-      }
-    ]
-  },
-  "B0B4JHS716": {
-    "first_seen": "2026-09-25",
-    "first_seen_at": "2026-09-25T10:14:58+09:00",
-    "last_seen": "2027-01-02",
-    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
-    "percent_off": 17,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 24800
-  },
-  "B0HJH291KS": {
-    "first_seen": "2026-12-26",
-    "first_seen_at": "2026-12-26T17:13:37+09:00",
-    "last_seen": "2027-01-02",
-    "title": "HUAWEI WATCH FIT 4 NEW サファイアガラス スマートウォッチ 薄型軽量 10日間バッテリー GPS 通知 心拍数 睡眠 ブラック | 文字盤ダウンロード付き iPhone android対応 1.82インチ大画面 2000nits高輝度 アウトドアに適した気圧計 ランニング フィットネス ヘルストラッカー 健康管理 情緒測定",
-    "percent_off": 15,
-    "brand": "HUAWEI(ファーウェイ)",
-    "genre": "スマートウォッチ",
-    "price": 16830,
-    "past": [
-      {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-07",
-        "title": "HUAWEI WATCH FIT 4 NEW サファイアガラス スマートウォッチ 薄型軽量 10日間バッテリー GPS 通知 心拍数 睡眠 ブラック | 文字盤ダウンロード付き iPhone android対応 1.82インチ大画面 2000nits高輝度 アウトドアに適した気圧計 ランニング フィットネス ヘルストラッカー 健康管理 情緒測定",
-        "brand": "HUAWEI(ファーウェイ)",
-        "genre": "スマートウォッチ",
-        "price": 16830,
-        "percent_off": 15
-      }
-    ]
-  },
-  "B0FS1DZL9N": {
-    "first_seen": "2027-01-02",
-    "first_seen_at": "2027-01-02T03:13:27+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン)スマートウォッチInstinct Crossover AMOLED Charcoal Grey AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 65191
-  },
-  "B094VSZPPP": {
-    "first_seen": "2026-10-07",
-    "first_seen_at": "2026-10-07T13:15:11+09:00",
-    "last_seen": "2027-01-02",
-    "title": "GARMIN(ガーミン) スマートウォッチ GPS Venu 2 Black/Slate【日本正規品】 010-02430-61 小",
-    "percent_off": 15,
-    "brand": "ガーミン(GARMIN)",
-    "genre": "スマートウォッチ",
-    "price": 46800
   },
   "B0FFT61X6F": {
     "first_seen": "2026-12-25",
@@ -1946,6 +1834,128 @@
       }
     ]
   },
+  "B0BWF4JPWS": {
+    "first_seen": "2026-10-22",
+    "first_seen_at": "2026-10-22T13:15:00+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 265 Music Aqua 【日本正規品】",
+    "percent_off": 31,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 43418
+  },
+  "B0HF4M4B69": {
+    "first_seen": "2026-12-14",
+    "first_seen_at": "2026-12-14T15:13:02+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン)スマートウォッチ QuickFit 26mm F9 Autumn Orange ComfortFit Fabric (Short)",
+    "percent_off": 27,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 7200
+  },
+  "B0BWF162WJ": {
+    "first_seen": "2026-09-21",
+    "first_seen_at": "2026-09-21T17:14:46+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN（ガーミン）GPSランニングウォッチ Forerunner 965 White 【日本正規品】",
+    "percent_off": 23,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65000
+  },
+  "B0F9LB5PQF": {
+    "first_seen": "2026-12-07",
+    "first_seen_at": "2026-12-07T00:13:37+09:00",
+    "last_seen": "2027-01-02",
+    "title": "【Forerunner265後継モデル】GARMIN(ガーミン) GPSランニングウォッチ Forerunner 570 47mm Black 【ロングバッテリー/超軽量/高精度GPS/色鮮やかなAMOLEDタッチディスプレイ/スピーカー＆マイク内蔵/ボイスコントロール/睡眠スコア・Body Battery計測/Music保存機能 有・無/Android/iOS対応/Suica機能搭載/防水】",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 63674
+  },
+  "B0F2HXTC8D": {
+    "first_seen": "2026-12-03",
+    "first_seen_at": "2026-12-03T22:14:13+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン) vivoactive 6 Jasper Green/J. Green MetallicフィットネスGPSウォッチ AMOLEDディスプレイ 36gの軽量設計 睡眠管理/フィットネス年齢/お昼寝検出/Suica対応/心拍センサー/ストレスレベル測定/iOS・アンドロイド対応 / 11日間のバッテリー持続時間 / スマートウォッチ 【日本正規品】",
+    "percent_off": 19,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 42986
+  },
+  "B0FS1DGRML": {
+    "first_seen": "2026-12-02",
+    "first_seen_at": "2026-12-02T12:13:15+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 66187,
+    "past": [
+      {
+        "first_seen": "2026-10-25",
+        "last_seen": "2026-11-16",
+        "title": "GARMIN(ガーミン)Venu 4 Silver/Gray 45mm スマートウォッチ AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト Suica対応/心拍センサー/ストレスレベル・睡眠時間測定/iOS・アンドロイド対応/心電図(ECG)アプリ対応モデル【日本正規品】",
+        "brand": "ガーミン(GARMIN)",
+        "genre": "スマートウォッチ",
+        "price": 64972,
+        "percent_off": 19
+      }
+    ]
+  },
+  "B0B4JHS716": {
+    "first_seen": "2026-09-25",
+    "first_seen_at": "2026-09-25T10:14:58+09:00",
+    "last_seen": "2027-01-02",
+    "title": "ガーミン vivomove Sport Peach Gold/Cocoa ハイブリッドスマートウォッチ 【日本正規品】 ユニセックス",
+    "percent_off": 17,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 24800
+  },
+  "B0HJH291KS": {
+    "first_seen": "2026-12-26",
+    "first_seen_at": "2026-12-26T17:13:37+09:00",
+    "last_seen": "2027-01-02",
+    "title": "HUAWEI WATCH FIT 4 NEW サファイアガラス スマートウォッチ 薄型軽量 10日間バッテリー GPS 通知 心拍数 睡眠 ブラック | 文字盤ダウンロード付き iPhone android対応 1.82インチ大画面 2000nits高輝度 アウトドアに適した気圧計 ランニング フィットネス ヘルストラッカー 健康管理 情緒測定",
+    "percent_off": 15,
+    "brand": "HUAWEI(ファーウェイ)",
+    "genre": "スマートウォッチ",
+    "price": 16830,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-07",
+        "title": "HUAWEI WATCH FIT 4 NEW サファイアガラス スマートウォッチ 薄型軽量 10日間バッテリー GPS 通知 心拍数 睡眠 ブラック | 文字盤ダウンロード付き iPhone android対応 1.82インチ大画面 2000nits高輝度 アウトドアに適した気圧計 ランニング フィットネス ヘルストラッカー 健康管理 情緒測定",
+        "brand": "HUAWEI(ファーウェイ)",
+        "genre": "スマートウォッチ",
+        "price": 16830,
+        "percent_off": 15
+      }
+    ]
+  },
+  "B0FS1DZL9N": {
+    "first_seen": "2027-01-02",
+    "first_seen_at": "2027-01-02T03:13:27+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン)スマートウォッチInstinct Crossover AMOLED Charcoal Grey AMOLED ディスプレイ ロングバッテリー 健康 フィットネス ワークアウト",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 65191
+  },
+  "B094VSZPPP": {
+    "first_seen": "2026-10-07",
+    "first_seen_at": "2026-10-07T13:15:11+09:00",
+    "last_seen": "2027-01-02",
+    "title": "GARMIN(ガーミン) スマートウォッチ GPS Venu 2 Black/Slate【日本正規品】 010-02430-61 小",
+    "percent_off": 15,
+    "brand": "ガーミン(GARMIN)",
+    "genre": "スマートウォッチ",
+    "price": 46800
+  },
   "B0D9QP375K": {
     "first_seen": "2026-12-25",
     "first_seen_at": "2026-12-25T01:13:59+09:00",
@@ -1975,16 +1985,6 @@
         "percent_off": 31
       }
     ]
-  },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 充電器 急速充電 USB Type-C | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0FK4JGDPG": {
     "first_seen": "2026-11-27",
