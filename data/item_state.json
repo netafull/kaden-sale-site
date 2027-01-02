@@ -652,36 +652,6 @@
     "genre": "充電器",
     "price": 2790
   },
-  "B0D9QP375K": {
-    "first_seen": "2026-12-25",
-    "first_seen_at": "2026-12-25T01:13:59+09:00",
-    "last_seen": "2027-01-02",
-    "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-    "percent_off": 31,
-    "brand": "UGREEN",
-    "genre": "充電器",
-    "price": 952,
-    "past": [
-      {
-        "first_seen": "2026-11-04",
-        "last_seen": "2026-11-12",
-        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-        "brand": null,
-        "genre": null,
-        "price": null,
-        "percent_off": 31
-      },
-      {
-        "first_seen": "2026-12-07",
-        "last_seen": "2026-12-07",
-        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
-        "brand": "UGREEN",
-        "genre": "充電器",
-        "price": 958,
-        "percent_off": 31
-      }
-    ]
-  },
   "B0DL993DZB": {
     "first_seen": "2026-12-18",
     "first_seen_at": "2026-12-18T07:13:30+09:00",
@@ -712,16 +682,6 @@
     "brand": "UGREEN",
     "genre": "充電器",
     "price": 8880
-  },
-  "B0FL1SH21C": {
-    "first_seen": "2026-09-07",
-    "first_seen_at": "2026-09-07T21:14:48+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 充電器 急速充電 USB Type-C | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
-    "percent_off": null,
-    "brand": "Anker",
-    "genre": "充電器",
-    "price": 6490
   },
   "B0CD1NVW7R": {
     "first_seen": "2026-12-22",
@@ -816,6 +776,27 @@
       }
     ]
   },
+  "B0FH29S7QN": {
+    "first_seen": "2026-12-28",
+    "first_seen_at": "2026-12-28T21:13:28+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+    "percent_off": 17,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 12905,
+    "past": [
+      {
+        "first_seen": "2026-11-27",
+        "last_seen": "2026-12-01",
+        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+        "brand": "Belkin",
+        "genre": "充電器",
+        "price": 10879,
+        "percent_off": 33
+      }
+    ]
+  },
   "B08W1VZRY7": {
     "first_seen": "2026-12-29",
     "first_seen_at": "2026-12-29T07:13:17+09:00",
@@ -877,16 +858,6 @@
     "brand": "Anker",
     "genre": "充電器",
     "price": 3398
-  },
-  "B0FK4JGDPG": {
-    "first_seen": "2026-11-27",
-    "first_seen_at": "2026-11-27T06:13:27+09:00",
-    "last_seen": "2027-01-02",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 14,
-    "brand": "Belkin",
-    "genre": "充電器",
-    "price": 13804
   },
   "B0CWN59C9H": {
     "first_seen": "2026-12-25",
@@ -1975,26 +1946,55 @@
       }
     ]
   },
-  "B0FH29S7QN": {
-    "first_seen": "2026-12-28",
-    "first_seen_at": "2026-12-28T21:13:28+09:00",
+  "B0D9QP375K": {
+    "first_seen": "2026-12-25",
+    "first_seen_at": "2026-12-25T01:13:59+09:00",
     "last_seen": "2027-01-02",
-    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-    "percent_off": 17,
-    "brand": "Belkin",
+    "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+    "percent_off": 31,
+    "brand": "UGREEN",
     "genre": "充電器",
-    "price": 12905,
+    "price": 952,
     "past": [
       {
-        "first_seen": "2026-11-27",
-        "last_seen": "2026-12-01",
-        "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
-        "brand": "Belkin",
+        "first_seen": "2026-11-04",
+        "last_seen": "2026-11-12",
+        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+        "brand": null,
+        "genre": null,
+        "price": null,
+        "percent_off": 31
+      },
+      {
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-07",
+        "title": "UGREEN USB 充電器 20W,USB-A+USB-C コンセント アダプターPSE技術基準適合 PD3.0 急速充電iphone17/15/14/13/iPad/Android/GalaxyS24-S10/各種機器対応",
+        "brand": "UGREEN",
         "genre": "充電器",
-        "price": 10879,
-        "percent_off": 33
+        "price": 958,
+        "percent_off": 31
       }
     ]
+  },
+  "B0FL1SH21C": {
+    "first_seen": "2026-09-07",
+    "first_seen_at": "2026-09-07T21:14:48+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Anker Zolo Charger (70W, 4 Ports) ホワイト - 充電器 急速充電 USB Type-C | 70W USB-C/Type-C 急速充電器 4台同時充電対応。USB-C3ポートとUSB-A1ポートを搭載しPCとスマホをまとめて充電。MacBook Pro MacBook Air iPhone iPad Galaxy対応 PSE技術基準適合",
+    "percent_off": null,
+    "brand": "Anker",
+    "genre": "充電器",
+    "price": 6490
+  },
+  "B0FK4JGDPG": {
+    "first_seen": "2026-11-27",
+    "first_seen_at": "2026-11-27T06:13:27+09:00",
+    "last_seen": "2027-01-02",
+    "title": "Belkin Qi2 25W 3in1 ワイヤレス充電器 iPhone18対応 折りたたみ式充電スタンド MagSafe/急速充電対応 3台同時充電 | 【アマゾン限定】MagSafe充電器 Qi2公式認証、最大25W急速充電 パッシブ冷却設計、iPhone18/17〜12、Apple Watch・AirPods対応、折りたたみ可能 持ち運びにも最適 旅行・出張に便利、 2年保証 ブラック",
+    "percent_off": 14,
+    "brand": "Belkin",
+    "genre": "充電器",
+    "price": 13804
   },
   "B0HF4S4TWD": {
     "first_seen": "2027-01-02",
